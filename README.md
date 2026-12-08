@@ -12,6 +12,8 @@
 
 <p align="center"><b>The Nord Drum 3P, from code.</b></p>
 
+<!-- mcp-name: io.github.vkorf/nordwire -->
+
 **nordwire** is open source control for the Nord Drum 3P over MIDI: kits as text files, a sequencer for a drum
 synth that has none, audition and pad balance by measured loudness, and a library of 83 kits in 15 styles, from techno and jazz to math rock and footwork.
 Three ways in:
@@ -88,6 +90,15 @@ your Nord over Web MIDI (Chrome or Edge). `kits/index.json` lists them all, and
 ## Install
 
 You need Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
+
+From PyPI, as a command (the parameter table, schemas and every kit come with it; the MP3 previews do not):
+
+```sh
+uv tool install nordwire          # or: pip install nordwire
+nordwire kits --style techno
+```
+
+Or clone it, for the previews, the patterns and the tests:
 
 ```sh
 git clone https://github.com/vkorf/nordwire.git
@@ -189,12 +200,19 @@ message lists the ports this computer sees). `audition --record` and `balance` n
 
 ## MCP server
 
-`nordwire-mcp` is a stdio MCP server with the same operations as the command line, so an AI agent can design,
-apply and audition kits. It takes the same `--config FILE` option.
+`nordwire mcp` (also installed as `nordwire-mcp`) is a stdio MCP server with the same operations as the command
+line, so an AI agent can design, apply and audition kits. It takes the same `--config FILE` option. It is listed
+in the [MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.vkorf/nordwire`.
 
 ### Claude Code
 
-From the repository folder:
+Straight from PyPI, no clone:
+
+```sh
+claude mcp add nordwire -- uvx nordwire mcp
+```
+
+From a clone, in the repository folder:
 
 ```sh
 claude mcp add nordwire -- uv --directory "$PWD" run nordwire-mcp
@@ -202,26 +220,27 @@ claude mcp add nordwire -- uv --directory "$PWD" run nordwire-mcp
 
 ### Claude Desktop
 
-Add this to `claude_desktop_config.json` (Settings, Developer, Edit Config) and restart the app. Use the full
-path to your clone:
+Add this to `claude_desktop_config.json` (Settings, Developer, Edit Config) and restart the app:
 
 ```json
 {
   "mcpServers": {
     "nordwire": {
-      "command": "uv",
-      "args": ["--directory", "/path/to/nordwire", "run", "nordwire-mcp"]
+      "command": "uvx",
+      "args": ["nordwire", "mcp"]
     }
   }
 }
 ```
 
-If the app cannot find `uv`, put its full path in `command` (`which uv` on macOS and Linux, `where uv` on
+From a clone instead: `"command": "uv"`, `"args": ["--directory", "/path/to/nordwire", "run", "nordwire-mcp"]`.
+
+If the app cannot find `uvx` or `uv`, put its full path in `command` (`which uv` on macOS and Linux, `where uv` on
 Windows).
 
 ### Other MCP clients
 
-Any client that launches stdio servers works: `uv --directory /path/to/nordwire run nordwire-mcp`, or the
+Any client that launches stdio servers works: `uvx nordwire mcp`, `uv --directory /path/to/nordwire run nordwire-mcp`, or the
 `nordwire-mcp` executable inside the virtual environment when you installed with pip.
 
 Tools: `list_ports`, `status`, `find_params`, `describe_param`, `kit_schema`, `list_kits`, `show_kit`,

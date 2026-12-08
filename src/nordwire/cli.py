@@ -396,7 +396,8 @@ def _add_lookup_commands(commands) -> None:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="nordwire", description="Control a Nord Drum 3P over MIDI. " + STORE_KIT_NOTE)
+        prog="nordwire", description="Control a Nord Drum 3P over MIDI. " + STORE_KIT_NOTE,
+        epilog="`nordwire mcp` starts the MCP server (stdio).")
     parser.add_argument("--config", type=Path, help="config file (default: ./nordwire.yaml, then "
                                                     "~/.config/nordwire/config.yaml)")
     parser.add_argument("--json", action="store_true", help="print JSON instead of readable text")

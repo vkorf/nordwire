@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1 (2026-12-08)
+
+- **On PyPI.** `uv tool install nordwire` or `pip install nordwire`; kits, schemas and the parameter table come
+  with the package.
+- **`nordwire mcp`** starts the MCP server, so `uvx nordwire mcp` runs it with no clone.
+- **MCP Registry.** Listed as `io.github.vkorf/nordwire` (`server.json`). A pushed version tag publishes to PyPI
+  and the registry from GitHub Actions (`.github/workflows/publish.yml`), with no stored tokens.
+
 ## 0.1.0 (2026-12-08)
 
 First public release.

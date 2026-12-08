@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.vkorf/nordwire",
+  "title": "nordwire",
+  "description": "Design, send and audition Nord Drum 3P kits over MIDI. 83 ready kits, sequencer, pad balance.",
+  "repository": {
+    "url": "https://github.com/vkorf/nordwire",
+    "source": "github"
+  },
+  "websiteUrl": "https://nordwire.korf.us",
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "nordwire",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

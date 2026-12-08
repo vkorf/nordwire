@@ -1,6 +1,6 @@
 [project]
 name = "nordwire"
-version = "0.1.0"
+version = "0.1.1"
 description = "The Nord Drum 3P, from code: kits as text files, a sequencer, audition and pad balance, a kit library, Python library, CLI and MCP server"
 readme = "README.md"
 license = "MIT"
@@ -48,7 +48,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project.scripts]
-nordwire = "nordwire.cli:main"
+nordwire = "nordwire.__main__:main"
 nordwire-mcp = "nordwire.mcp_server:main"
 
 [tool.hatch.build.targets.wheel]
