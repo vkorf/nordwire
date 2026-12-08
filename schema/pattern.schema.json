@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nord Drum 3P pattern",
+  "description": "Steps of sixteenth notes for the six Nord pads, played from the computer. A lock sets a Nord parameter on the loaded kit just before its hit and the value stays until something changes it; nothing is kept in a slot without STORE KIT on the Nord.",
+  "type": "object",
+  "required": ["name", "length", "hits"],
+  "additionalProperties": false,
+  "properties": {
+    "name": {"type": "string", "minLength": 1},
+    "length": {"type": "integer", "minimum": 1, "maximum": 256, "description": "steps; one step is a sixteenth note"},
+    "tempo": {"type": "number", "exclusiveMinimum": 0, "description": "beats per minute"},
+    "style": {"type": "string"},
+    "notes": {"type": "string"},
+    "hits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["step", "pad"],
+        "additionalProperties": false,
+        "properties": {
+          "step": {"type": "integer", "minimum": 0, "description": "0 .. length - 1"},
+          "pad": {"type": "integer", "minimum": 1, "maximum": 6, "description": "Nord channel 1-6, played with its pad note"},
+          "velocity": {"type": "integer", "minimum": 1, "maximum": 127, "default": 100},
+          "length": {"type": "number", "exclusiveMinimum": 0, "default": 1, "description": "steps until the note off"},
+          "probability": {"type": "number", "minimum": 0, "maximum": 1, "default": 1},
+          "micro": {"type": "integer", "minimum": -5, "maximum": 5, "default": 0, "description": "shift in MIDI clock ticks; a step is 6 ticks"},
+          "locks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "value"],
+              "additionalProperties": false,
+              "properties": {
+                "name": {"type": "string", "description": "Nord parameter name, as in data/nord_drum_3p/params.yaml, for example 'tone decay'"},
+                "value": {"type": ["integer", "string"], "description": "display value as the Nord shows it"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

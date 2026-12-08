@@ -1,0 +1,185 @@
+# Afrobeat kit: afrobeat drive. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: afrobeat drive
+style: afrobeat
+tempo_bpm: 112
+channels:
+  1:  # kick: tight skin
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 38
+    tone decay: 12
+    tone decay mode: E2
+    tone bend amount: 6
+    tone bend time: 4
+    tone level: 42
+    click type: P1
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # snare: dry crack
+    noise filter type: B2
+    noise filter freq: 34
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E2
+    noise level: 38
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 64
+    tone decay: 6
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: n1
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # closed hat: busy and crisp
+    noise filter type: H2
+    noise filter freq: 42
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 32
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "on"
+  4:  # open hat: choked by the closed hat
+    noise filter type: H2
+    noise filter freq: 40
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 12
+    noise decay mode: E1
+    noise level: 30
+    tone wave: C1
+    tone spectra: 44
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 92
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 10
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "on"
+  5:  # shekere: beaded rattle
+    noise filter type: B1
+    noise filter freq: 46
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 6
+    noise decay mode: L
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  6:  # clave: bright wood
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 84
+    tone decay: 4
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P3
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+kit:
+  reverb type: r1
+  reverb color: 0
+  delay rate: 60
+  delay feedback: 2

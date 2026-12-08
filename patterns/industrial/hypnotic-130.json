@@ -1,0 +1,196 @@
+{
+ "name": "hypnotic industrial",
+ "style": "industrial",
+ "tempo": 130,
+ "length": 32,
+ "notes": "Pad 1 kick on every beat, pad 6 metal on the two sixteenths after it, pad 3 joins in bar 2, pad 5 a stray accent. Pad 2 throws its delay on the last snare (lock) and step 4 sets it back to 0; both change the loaded kit, nothing is stored without STORE KIT.",
+ "hits": [
+  {
+   "step": 0,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 2,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 3,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 4,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 4,
+   "pad": 2,
+   "velocity": 96,
+   "locks": [
+    {
+     "name": "delay amount",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "step": 6,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 7,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 8,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 10,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 11,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 12,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 12,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 14,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 15,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 16,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 18,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 18,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 19,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 20,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 20,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 22,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 22,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 23,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 24,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 26,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 27,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 27,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 28,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 28,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 30,
+   "pad": 2,
+   "velocity": 120,
+   "locks": [
+    {
+     "name": "delay amount",
+     "value": 30
+    }
+   ]
+  },
+  {
+   "step": 30,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 30,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 31,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 31,
+   "pad": 6,
+   "velocity": 50
+  }
+ ]
+}

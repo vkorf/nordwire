@@ -1,0 +1,174 @@
+{
+ "name": "motorik",
+ "style": "krautrock",
+ "tempo": 140,
+ "length": 32,
+ "notes": "The straight motorik beat: pad 1 kick on one and three with a push, pad 2 snare on 2 and 4, pad 3 even eighths, pad 6 tambourine with the snare, an open hat and a small floor tom fill in bar two.",
+ "hits": [
+  {
+   "step": 0,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 0,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 2,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 4,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 4,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 4,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 6,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 8,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 8,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 10,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 10,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 12,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 12,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 12,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 14,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 16,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 16,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 18,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 20,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 20,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 20,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 22,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 24,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 24,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 28,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 28,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 28,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 29,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 30,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 30,
+   "pad": 4,
+   "velocity": 96
+  }
+ ]
+}

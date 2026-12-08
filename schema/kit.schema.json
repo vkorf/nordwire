@@ -1,0 +1,312 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nord Drum 3P kit",
+  "description": "Display values per Nord channel 1-6 and kit-wide values. Applying a kit edits the kit loaded on the Nord; STORE KIT on the device keeps it in a slot.",
+  "type": "object",
+  "required": [
+    "name",
+    "channels"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "slot": {
+      "type": "string",
+      "pattern": "^[A-Ha-h]0*([1-9]|[1-4][0-9]|50)$",
+      "description": "kit address the kit is meant for, A1 .. H50"
+    },
+    "tempo_bpm": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "style": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "channels": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[1-6]$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "noise filter type": {
+            "enum": [
+              "L1",
+              "L2",
+              "B1",
+              "B2",
+              "H1",
+              "H2",
+              "H3"
+            ],
+            "description": "L = low pass 12/24 dB, B = band pass 6/12 dB, H = high pass 12/24 dB, H3 high pass high cut"
+          },
+          "noise filter freq": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "noise filter cutoff"
+          },
+          "noise filter res": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 20,
+            "description": "noise filter resonance"
+          },
+          "noise dyn filter": {
+            "type": "integer",
+            "minimum": -9,
+            "maximum": 9,
+            "description": "velocity amount on the filter envelope; negative closes"
+          },
+          "noise decay": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "noise length"
+          },
+          "noise decay mode": {
+            "enum": [
+              "E1",
+              "E2",
+              "E3",
+              "L",
+              "G",
+              "dyn"
+            ],
+            "description": "E exponential, L linear, G gate, dyn = dynamic decay (decay at zero velocity), number not selectable yet"
+          },
+          "noise level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "noise part volume"
+          },
+          "tone wave": {
+            "enum": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "t1",
+              "t2",
+              "F1",
+              "F2",
+              "F3",
+              "F4",
+              "H1",
+              "H2",
+              "H3",
+              "H4",
+              "H5",
+              "H6",
+              "d1",
+              "d2",
+              "d3",
+              "d4",
+              "d5",
+              "d6",
+              "d7",
+              "P1",
+              "P2",
+              "P3",
+              "P4",
+              "C1",
+              "C2",
+              "C3",
+              "r1",
+              "r2"
+            ],
+            "description": "A analog, t T-bridge, F FM, H harmonic resonance, d drum head, P tuned percussion, C cymbal, r ring mod. List order not verified"
+          },
+          "tone spectra": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 99,
+            "description": "stretches the wave's spectral parts; FM modulator frequency"
+          },
+          "tone freq": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "harmonic content (FM amount on F waves)"
+          },
+          "tone dyn filter": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9,
+            "description": "velocity amount on Freq. Range read from a garbled manual line, not verified"
+          },
+          "tone pitch": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 127,
+            "description": "pitch in semitones as a MIDI note number (69 = A440). CC 63 is the half-step LSB"
+          },
+          "tone decay": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "tone length"
+          },
+          "tone decay mode": {
+            "enum": [
+              "E1",
+              "E2",
+              "E3",
+              "L",
+              "P",
+              "dyn"
+            ],
+            "description": "E exponential, L linear, P punch, dyn = dynamic decay, number not selectable yet"
+          },
+          "tone bend amount": {
+            "type": "integer",
+            "minimum": -9,
+            "maximum": 50,
+            "description": "pitch bend by velocity; positive bends down. Range not verified"
+          },
+          "tone bend time": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "how fast the bend reaches the pitch"
+          },
+          "tone level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "tone part volume"
+          },
+          "click type": {
+            "enum": [
+              "n1",
+              "n2",
+              "n3",
+              "P1",
+              "P2",
+              "P3",
+              "H1",
+              "H2",
+              "H3",
+              "C1",
+              "C2",
+              "C3"
+            ],
+            "description": "n noise, P pulse, H high-passed pulse, C chirpy"
+          },
+          "click level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "click volume"
+          },
+          "eq freq": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "EQ band frequency (no effect when gain is 0)"
+          },
+          "eq gain": {
+            "type": "integer",
+            "minimum": -9,
+            "maximum": 9,
+            "description": "boost or cut up to 24 dB"
+          },
+          "dist amount": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "distortion amount"
+          },
+          "dist type": {
+            "enum": [
+              "dr",
+              "SA",
+              "rn"
+            ],
+            "description": "dr tube drive, SA sample-rate reduction, rn ring mod"
+          },
+          "reverb amount": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "wet/dry: 25 = 50/50, 50 = only wet"
+          },
+          "delay amount": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "delay wet level"
+          },
+          "pan": {
+            "type": "integer",
+            "minimum": -9,
+            "maximum": 9,
+            "description": "L9 .. C .. r9"
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "channel level (CH LEVEL)"
+          },
+          "mono group": {
+            "enum": [
+              "off",
+              "on"
+            ],
+            "description": "channels in one group choke each other"
+          }
+        }
+      }
+    },
+    "kit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "reverb type": {
+          "enum": [
+            "ti",
+            "r1",
+            "r2",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "st",
+            "ha"
+          ],
+          "description": "tiled room, room 1-2, plate 1-4, stage, hall"
+        },
+        "reverb color": {
+          "type": "integer",
+          "minimum": -9,
+          "maximum": 9,
+          "description": "negative cuts highs, positive cuts lows"
+        },
+        "delay rate": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 99,
+          "description": "0 = 1.15 s .. 99 = 10 ms"
+        },
+        "delay feedback": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 20,
+          "description": "number of repeats"
+        }
+      }
+    }
+  }
+}

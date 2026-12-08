@@ -1,0 +1,34 @@
+# nordwire configuration. Copy to ./nordwire.yaml or ~/.config/nordwire/config.yaml and edit.
+# nordwire looks for: the path given with --config, then ./nordwire.yaml, then
+# ~/.config/nordwire/config.yaml. Every key is optional; missing keys use the defaults shown here.
+
+# MIDI output that reaches the Nord Drum 3P. Any part of the port name works (case-insensitive),
+# for example a USB-MIDI adapter, or another device whose MIDI THRU is wired to the Nord.
+# Required to send anything. The list_ports operation shows the names your computer sees.
+output_port: null
+
+# MIDI input that carries what the Nord sends (pad hits, knob moves, SysEx dumps).
+# Leave it null when no cable comes back from the Nord: nordwire then works output only,
+# and listen, learn and SysEx receive are not available.
+input_port: null
+
+# Global MIDI channel of the Nord (1-16), as set on the Nord under SHIFT + MIDI. Nord default: 10.
+channel: 10
+
+# The note each of the six pads plays, pad 1 to pad 6 (MIDI notes 0-127). These are the Nord defaults.
+pad_notes: [60, 62, 64, 65, 67, 69]
+
+# Tempo in beats per minute for the audition groove and patterns, when a kit or pattern gives none.
+tempo_bpm: 120
+
+# Audio input to record the Nord from (audition recordings and kit balance).
+# Needs the audio extra: pip install "nordwire[audio]". Every key is optional.
+audio:
+  # Part of the input device name; null uses the system default input.
+  device: null
+  # How many channels to open on the device; null uses the device default.
+  channels: null
+  # Sample rate in Hz; null uses the device default.
+  rate: null
+  # Which of those channels (1 = first) carries the Nord; null uses channel 1.
+  nord_channel: null

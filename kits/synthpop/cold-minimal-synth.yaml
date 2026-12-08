@@ -1,0 +1,186 @@
+# Synthpop kit: cold minimal synth. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: cold minimal synth
+style: synthpop
+slot: E27
+tempo_bpm: 116
+channels:
+  1:  # thin cold kick: high-ish sine, fast decay, no weight
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 44
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 10
+    tone bend time: 4
+    tone level: 46
+    click type: P3
+    click level: 14
+    eq freq: 14
+    eq gain: -1
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 44
+    mono group: "off"
+  2:  # rimshot snare: short noise burst with a woody tone
+    noise filter type: B1
+    noise filter freq: 34
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 7
+    noise decay mode: E2
+    noise level: 34
+    tone wave: t2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 66
+    tone decay: 6
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: H1
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 42
+    mono group: "off"
+  3:  # handclap: dry and thin
+    noise filter type: B2
+    noise filter freq: 33
+    noise filter res: 3
+    noise dyn filter: 0
+    noise decay: 9
+    noise decay mode: E1
+    noise level: 36
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: n2
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 6
+    delay amount: 0
+    pan: 3
+    level: 36
+    mono group: "off"
+  4:  # closed hat: tiny tick
+    noise filter type: H3
+    noise filter freq: 44
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 2
+    noise decay mode: E3
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H2
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: -3
+    level: 30
+    mono group: "off"
+  5:  # analog zap: filtered noise sweep with sine, dive
+    noise filter type: H1
+    noise filter freq: 20
+    noise filter res: 8
+    noise dyn filter: 0
+    noise decay: 14
+    noise decay mode: E1
+    noise level: 22
+    tone wave: A3
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 76
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 34
+    tone bend time: 16
+    tone level: 34
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 14
+    delay amount: 10
+    pan: -6
+    level: 34
+    mono group: "off"
+  6:  # pad hit: soft harmonic tone with a long tail, cold hall
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E1
+    noise level: 0
+    tone wave: H2
+    tone spectra: 30
+    tone freq: 18
+    tone dyn filter: 0
+    tone pitch: 72
+    tone decay: 30
+    tone decay mode: L
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 26
+    delay amount: 14
+    pan: 6
+    level: 30
+    mono group: "off"
+kit:
+  reverb type: st
+  reverb color: -1
+  delay rate: 64
+  delay feedback: 5

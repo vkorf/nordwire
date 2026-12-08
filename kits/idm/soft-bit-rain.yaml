@@ -1,0 +1,185 @@
+# IDM kit: soft bit rain. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: soft bit rain
+style: idm
+tempo_bpm: 88
+channels:
+  1:  # soft kick: round sine
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 33
+    tone decay: 20
+    tone decay mode: E1
+    tone bend amount: 8
+    tone bend time: 10
+    tone level: 42
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # rain snare: grainy noise, slightly crushed
+    noise filter type: B1
+    noise filter freq: 34
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 14
+    noise decay mode: L
+    noise level: 34
+    tone wave: F1
+    tone spectra: 20
+    tone freq: 8
+    tone dyn filter: 0
+    tone pitch: 69
+    tone decay: 6
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 14
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 14
+    reverb amount: 22
+    delay amount: 12
+    pan: 0
+    level: 34
+    mono group: "off"
+  3:  # drops: tiny sine and air
+    noise filter type: H3
+    noise filter freq: 46
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 2
+    noise decay mode: E3
+    noise level: 18
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 100
+    tone decay: 2
+    tone decay mode: E3
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 26
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 14
+    delay amount: 20
+    pan: 0
+    level: 26
+    mono group: "off"
+  4:  # bell G: soft FM
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F1
+    tone spectra: 30
+    tone freq: 12
+    tone dyn filter: 0
+    tone pitch: 79
+    tone decay: 26
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 32
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 26
+    delay amount: 18
+    pan: 0
+    level: 28
+    mono group: "off"
+  5:  # bell D: a fifth up
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F1
+    tone spectra: 30
+    tone freq: 12
+    tone dyn filter: 0
+    tone pitch: 86
+    tone decay: 26
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 26
+    delay amount: 18
+    pan: 0
+    level: 26
+    mono group: "off"
+  6:  # hiss swell: low-passed noise
+    noise filter type: L2
+    noise filter freq: 32
+    noise filter res: 4
+    noise dyn filter: 0
+    noise decay: 30
+    noise decay mode: L
+    noise level: 26
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 30
+    delay amount: 0
+    pan: 0
+    level: 26
+    mono group: "off"
+kit:
+  reverb type: ha
+  reverb color: -4
+  delay rate: 44
+  delay feedback: 10

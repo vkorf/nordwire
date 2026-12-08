@@ -1,0 +1,186 @@
+# Jazz kit: jazz latin afro-cuban. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: jazz latin afro-cuban
+style: jazz
+slot: E34
+tempo_bpm: 112
+channels:
+  1:  # bombo: tight kick feathering the downbeat
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d1
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 45
+    tone decay: 14
+    tone decay mode: E1
+    tone bend amount: 8
+    tone bend time: 6
+    tone level: 40
+    click type: P1
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  2:  # high conga: open tone slap, bright head
+    noise filter type: B2
+    noise filter freq: 36
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 4
+    noise decay mode: E1
+    noise level: 12
+    tone wave: d6
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 68
+    tone decay: 14
+    tone decay mode: E1
+    tone bend amount: 4
+    tone bend time: 4
+    tone level: 40
+    click type: n2
+    click level: 12
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # low conga: deep open tone
+    noise filter type: B2
+    noise filter freq: 28
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 4
+    noise decay mode: E1
+    noise level: 8
+    tone wave: d6
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 55
+    tone decay: 18
+    tone decay mode: E1
+    tone bend amount: 5
+    tone bend time: 6
+    tone level: 40
+    click type: n2
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  4:  # cowbell: metallic tuned cowbell, clipped
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 80
+    tone decay: 9
+    tone decay mode: P
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 36
+    click type: H3
+    click level: 10
+    eq freq: 36
+    eq gain: 2
+    dist type: dr
+    dist amount: 0
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  5:  # clave: dry wood click, very short
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P1
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 92
+    tone decay: 3
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 40
+    click type: P3
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 4
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  6:  # shaker: maraca-like high noise burst
+    noise filter type: H2
+    noise filter freq: 40
+    noise filter res: 1
+    noise dyn filter: 0
+    noise decay: 7
+    noise decay mode: E2
+    noise level: 32
+    tone wave: C2
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 100
+    tone decay: 3
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 4
+    click type: n1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+kit:
+  reverb type: r2
+  reverb color: 0
+  delay rate: 75
+  delay feedback: 1

@@ -1,0 +1,28 @@
+# Changelog
+
+## 0.1.0 (2026-12-08)
+
+First public release.
+
+- **Kits as text.** YAML kits with display values per Nord channel 1-6 and the kit-wide effects, checked against
+  the full Nord Drum 3P parameter table (`data/nord_drum_3p/params.yaml`) and a JSON schema
+  (`schema/kit.schema.json`). Apply a kit, select a slot (A1 to H50), set one parameter.
+- **Device control.** A `Nord` object with `select_kit`, `apply_kit`, `set_param`, `play_pads`, `play_groove` and
+  `panic`; output-only mode when no input port is set; `listen` and `learn` (knob moves back to parameter names
+  and display values); SysEx `receive` into `.syx` and `send`.
+- **Sequencer.** Pattern JSON with pads 1-6, velocity, probability, micro timing and parameter locks by Nord
+  parameter name (`schema/pattern.schema.json`). Plays on its own clock or follows an external MIDI clock;
+  `export_midi` writes a standard MIDI file.
+- **Audition and balance** (`audio` extra). Record the Nord from any audio input, measure each pad and even them
+  out, levels written back into the kit file with its comments kept.
+- **Kit variations.** Seeded `mutate`: the same seed gives the same kit.
+- **Command line** `nordwire` and **MCP server** `nordwire-mcp` with the same operations.
+- **Web kit player** in `web/player/`: hear a kit's preview and send it to the Nord over Web MIDI.
+- **Kit library.** 83 kits in 15 styles (industrial, techno, synthpop, jazz, reggae, post-punk, krautrock,
+  noise rock, math rock, IDM, drum and bass, footwork, trip-hop, afrobeat, experimental), 60 with a 10 second
+  MP3 preview recorded from the drum, and grooves per style in `patterns/`, odd meters included.
+- The wheel carries the parameter table, schemas, kits (without previews) and the kit design guide, so an
+  installed nordwire works outside a clone.
+- MIDI output matches messages captured from a hardware-tested implementation byte for byte
+  (`tests/fixtures/rig/`).
+- Known gap: which CC values pick a dynamic decay number is not verified yet.

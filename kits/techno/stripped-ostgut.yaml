@@ -1,0 +1,186 @@
+# Techno kit: stripped ostgut. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: stripped ostgut
+style: techno
+slot: E18
+tempo_bpm: 130
+channels:
+  1:  # kick: dry tight low kick, short tail
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 37
+    tone decay: 14
+    tone decay mode: E2
+    tone bend amount: 24
+    tone bend time: 5
+    tone level: 50
+    click type: P1
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 12
+    reverb amount: 2
+    delay amount: 0
+    pan: 0
+    level: 35
+    mono group: "off"
+  2:  # clap: tight single clap, short plate
+    noise filter type: B2
+    noise filter freq: 31
+    noise filter res: 4
+    noise dyn filter: 0
+    noise decay: 9
+    noise decay mode: E1
+    noise level: 44
+    tone wave: t1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 56
+    tone decay: 4
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 8
+    click type: n1
+    click level: 14
+    eq freq: 33
+    eq gain: 2
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 46
+    mono group: "off"
+  3:  # closed hat: crisp tight hat
+    noise filter type: H2
+    noise filter freq: 45
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 2
+    noise decay mode: E3
+    noise level: 38
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H1
+    click level: 8
+    eq freq: 45
+    eq gain: 2
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: -3
+    level: 44
+    mono group: "on"
+  4:  # ride: cymbal, steady offbeat wash
+    noise filter type: H3
+    noise filter freq: 40
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 10
+    tone wave: C3
+    tone spectra: 44
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 82
+    tone decay: 18
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 28
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 4
+    level: 32
+    mono group: "off"
+  5:  # tom: mid tom, tuned hollow
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 52
+    tone decay: 12
+    tone decay mode: E2
+    tone bend amount: 12
+    tone bend time: 8
+    tone level: 42
+    click type: P2
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 8
+    pan: -5
+    level: 33
+    mono group: "off"
+  6:  # shaker: noise shaker for groove
+    noise filter type: B2
+    noise filter freq: 38
+    noise filter res: 3
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E2
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 4
+    delay amount: 0
+    pan: 5
+    level: 28
+    mono group: "off"
+kit:
+  reverb type: r1
+  reverb color: 0
+  delay rate: 56
+  delay feedback: 4

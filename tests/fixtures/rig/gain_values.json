@@ -1,0 +1,26 @@
+[
+ {
+  "channel": {
+   "noise level": 20,
+   "tone level": 0
+  },
+  "gain": 33,
+  "values": {
+   "level": 33,
+   "noise level": 20
+  }
+ },
+ {
+  "channel": {
+   "noise level": 20,
+   "tone level": 0,
+   "click level": 48
+  },
+  "gain": 56,
+  "values": {
+   "level": 50,
+   "noise level": 26,
+   "click level": 50
+  }
+ }
+]

@@ -1,0 +1,185 @@
+# Trip-hop kit: dusty break. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: dusty break
+style: trip-hop
+tempo_bpm: 88
+channels:
+  1:  # kick: crushed skin
+    noise filter type: L1
+    noise filter freq: 14
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 6
+    noise decay mode: E1
+    noise level: 8
+    tone wave: d4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 35
+    tone decay: 14
+    tone decay mode: E2
+    tone bend amount: 8
+    tone bend time: 6
+    tone level: 42
+    click type: n3
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 26
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # snare: dusty, crushed
+    noise filter type: B1
+    noise filter freq: 30
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 14
+    noise decay mode: E1
+    noise level: 40
+    tone wave: d7
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 58
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 28
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 30
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # hat: low-fi hiss
+    noise filter type: H1
+    noise filter freq: 38
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E2
+    noise level: 28
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 22
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  4:  # crackle: gated noise speck
+    noise filter type: H3
+    noise filter freq: 46
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 1
+    noise decay mode: G
+    noise level: 24
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: n1
+    click level: 18
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 40
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 22
+    mono group: "off"
+  5:  # rim: crushed knock
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: t2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 72
+    tone decay: 3
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 16
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  6:  # vibes: soft mallet A
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 69
+    tone decay: 20
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 10
+    reverb amount: 16
+    delay amount: 0
+    pan: 0
+    level: 26
+    mono group: "off"
+kit:
+  reverb type: r2
+  reverb color: -5
+  delay rate: 46
+  delay feedback: 3

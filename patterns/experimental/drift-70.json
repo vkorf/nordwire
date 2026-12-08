@@ -1,0 +1,100 @@
+{
+ "name": "drift",
+ "style": "experimental",
+ "tempo": 70,
+ "length": 32,
+ "notes": "Slow and open: pad 1 a heartbeat, pad 2 one swell, pads 3 to 6 scattered, some at random.",
+ "hits": [
+  {
+   "step": 0,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 2,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 3,
+   "pad": 1,
+   "velocity": 50
+  },
+  {
+   "step": 4,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 6,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 8,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 12,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 12,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 14,
+   "pad": 6,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 16,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 18,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 19,
+   "pad": 1,
+   "velocity": 50
+  },
+  {
+   "step": 20,
+   "pad": 6,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 22,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 26,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 30,
+   "pad": 5,
+   "velocity": 96
+  }
+ ]
+}

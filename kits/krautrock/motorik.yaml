@@ -1,0 +1,185 @@
+# Krautrock kit: motorik. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: motorik
+style: krautrock
+tempo_bpm: 140
+channels:
+  1:  # kick: dry and even, short punch
+    noise filter type: L2
+    noise filter freq: 8
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E1
+    noise level: 4
+    tone wave: d4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 38
+    tone decay: 12
+    tone decay mode: P
+    tone bend amount: 8
+    tone bend time: 4
+    tone level: 44
+    click type: P1
+    click level: 12
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 4
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # snare: dry, short, steady
+    noise filter type: B2
+    noise filter freq: 30
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 9
+    noise decay mode: E2
+    noise level: 34
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 62
+    tone decay: 6
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: n1
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # closed hat: straight eighths
+    noise filter type: H2
+    noise filter freq: 42
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 34
+    tone wave: C2
+    tone spectra: 40
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 98
+    tone decay: 2
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 6
+    click type: H1
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 32
+    mono group: "on"
+  4:  # open hat: choked by the closed hat
+    noise filter type: H2
+    noise filter freq: 40
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 12
+    noise decay mode: E1
+    noise level: 30
+    tone wave: C1
+    tone spectra: 40
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 92
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 10
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "on"
+  5:  # floor tom: short dry skin
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d5
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 43
+    tone decay: 20
+    tone decay mode: E1
+    tone bend amount: 4
+    tone bend time: 8
+    tone level: 40
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  6:  # tambourine: jingle on two and four
+    noise filter type: H3
+    noise filter freq: 40
+    noise filter res: 4
+    noise dyn filter: 0
+    noise decay: 7
+    noise decay mode: E2
+    noise level: 30
+    tone wave: P4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 104
+    tone decay: 3
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 14
+    click type: H3
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+kit:
+  reverb type: r1
+  reverb color: -1
+  delay rate: 58
+  delay feedback: 2

@@ -1,0 +1,185 @@
+# Post-punk kit: cold floor tom. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: cold floor tom
+style: post-punk
+tempo_bpm: 132
+channels:
+  1:  # kick: tight skin, short bend
+    noise filter type: L2
+    noise filter freq: 10
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 4
+    noise decay mode: E1
+    noise level: 4
+    tone wave: d4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 33
+    tone decay: 18
+    tone decay mode: E2
+    tone bend amount: 14
+    tone bend time: 6
+    tone level: 44
+    click type: P2
+    click level: 12
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 42
+    mono group: "off"
+  2:  # snare: dry crack, small room
+    noise filter type: B2
+    noise filter freq: 33
+    noise filter res: 4
+    noise dyn filter: 0
+    noise decay: 13
+    noise decay mode: E1
+    noise level: 38
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 8
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 26
+    click type: n2
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 14
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  3:  # closed hat: tight tick
+    noise filter type: H2
+    noise filter freq: 43
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 4
+    noise decay mode: E3
+    noise level: 34
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H2
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 4
+    delay amount: 0
+    pan: 0
+    level: 32
+    mono group: "on"
+  4:  # floor tom: low and long, the beat's engine
+    noise filter type: L2
+    noise filter freq: 12
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E1
+    noise level: 6
+    tone wave: d5
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 41
+    tone decay: 30
+    tone decay mode: E1
+    tone bend amount: 8
+    tone bend time: 12
+    tone level: 44
+    click type: P1
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 18
+    delay amount: 0
+    pan: 0
+    level: 42
+    mono group: "off"
+  5:  # rack tom: answers the floor tom
+    noise filter type: L2
+    noise filter freq: 14
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 6
+    noise decay mode: E1
+    noise level: 5
+    tone wave: d5
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 49
+    tone decay: 24
+    tone decay mode: E1
+    tone bend amount: 8
+    tone bend time: 10
+    tone level: 40
+    click type: P1
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 16
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  6:  # cold rim: high knock into a short echo
+    noise filter type: B2
+    noise filter freq: 36
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 14
+    tone wave: t1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 76
+    tone decay: 4
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P3
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 20
+    delay amount: 12
+    pan: 0
+    level: 34
+    mono group: "off"
+kit:
+  reverb type: r2
+  reverb color: -2
+  delay rate: 60
+  delay feedback: 4

@@ -1,0 +1,185 @@
+# Post-punk kit: no wave clatter. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: no wave clatter
+style: post-punk
+tempo_bpm: 118
+channels:
+  1:  # junk kick: driven box thump
+    noise filter type: L1
+    noise filter freq: 16
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 6
+    noise decay mode: E1
+    noise level: 10
+    tone wave: t2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 38
+    tone decay: 12
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 44
+    click type: n3
+    click level: 18
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 30
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # tin snare: crushed, ringing band
+    noise filter type: B1
+    noise filter freq: 42
+    noise filter res: 12
+    noise dyn filter: 0
+    noise decay: 9
+    noise decay mode: E3
+    noise level: 36
+    tone wave: P2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 78
+    tone decay: 6
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 26
+    click type: n2
+    click level: 16
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 22
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  3:  # can hat: tiny tin hit
+    noise filter type: H2
+    noise filter freq: 44
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 22
+    tone wave: P4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 100
+    tone decay: 3
+    tone decay mode: E3
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 28
+    click type: H3
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  4:  # scrape: resonant rasp through the ring mod
+    noise filter type: B2
+    noise filter freq: 30
+    noise filter res: 16
+    noise dyn filter: -4
+    noise decay: 14
+    noise decay mode: L
+    noise level: 30
+    tone wave: r2
+    tone spectra: 40
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 70
+    tone decay: 8
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 16
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 18
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 32
+    mono group: "off"
+  5:  # honk: ring mod bleat, horn-like
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: r2
+    tone spectra: 66
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 58
+    tone decay: 12
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P3
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 26
+    reverb amount: 0
+    delay amount: 10
+    pan: 0
+    level: 30
+    mono group: "off"
+  6:  # cowbell: dented, crushed
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P3
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 81
+    tone decay: 9
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 36
+    click type: P2
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 10
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 32
+    mono group: "off"
+kit:
+  reverb type: ti
+  reverb color: 2
+  delay rate: 80
+  delay feedback: 2

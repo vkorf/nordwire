@@ -1,0 +1,339 @@
+{
+ "name": "glitch",
+ "style": "idm",
+ "tempo": 100,
+ "length": 32,
+ "notes": "Stuttered grid: half the ghost hits play at random (probability 0.5), some land 3 ticks late. Pad 1 sub kick, pad 2 snap, pad 3 micro ticks, pads 4 to 6 blips and bursts.",
+ "hits": [
+  {
+   "step": 0,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 0,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 0,
+   "pad": 6,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 2,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 2,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 3,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 3,
+   "pad": 6,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 4,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 4,
+   "pad": 3,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 5,
+   "pad": 6,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 6,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 6,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 6,
+   "pad": 5,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 7,
+   "pad": 2,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 8,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 9,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 10,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 10,
+   "pad": 4,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 10,
+   "pad": 6,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 11,
+   "pad": 3,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 12,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 13,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 13,
+   "pad": 6,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 14,
+   "pad": 1,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 14,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 14,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 15,
+   "pad": 2,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 15,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 16,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 16,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 17,
+   "pad": 3,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 17,
+   "pad": 4,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 18,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 18,
+   "pad": 5,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 19,
+   "pad": 1,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 19,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 19,
+   "pad": 6,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 20,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 21,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 22,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 22,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 22,
+   "pad": 6,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 24,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 24,
+   "pad": 6,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 26,
+   "pad": 2,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 26,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 27,
+   "pad": 3,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 27,
+   "pad": 4,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 28,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 28,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 29,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 29,
+   "pad": 6,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 30,
+   "pad": 2,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 30,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 31,
+   "pad": 2,
+   "velocity": 60,
+   "micro": 3
+  },
+  {
+   "step": 31,
+   "pad": 3,
+   "velocity": 80,
+   "probability": 0.5
+  },
+  {
+   "step": 31,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 31,
+   "pad": 6,
+   "velocity": 80,
+   "probability": 0.5
+  }
+ ]
+}

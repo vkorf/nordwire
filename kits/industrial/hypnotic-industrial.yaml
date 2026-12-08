@@ -1,0 +1,95 @@
+# Industrial kit: hypnotic industrial. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: hypnotic industrial
+style: industrial
+tempo_bpm: 130
+channels:
+  1:  # kick: sine with a fast downward bend, a pulse click, tube drive
+    tone wave: A1
+    tone pitch: 33
+    tone bend amount: 22
+    tone bend time: 7
+    tone decay: 24
+    tone decay mode: E2
+    tone level: 50
+    noise level: 0
+    click type: P1
+    click level: 14
+    dist type: dr
+    dist amount: 20
+    reverb amount: 4
+    delay amount: 0
+    pan: 0
+  2:  # industrial clap: band-passed noise, crushed by sample-rate reduction, plate-ish tail
+    noise filter type: B2
+    noise filter freq: 30
+    noise filter res: 6
+    noise decay: 15
+    noise decay mode: E1
+    noise level: 46
+    tone wave: t1
+    tone pitch: 52
+    tone decay: 6
+    tone level: 12
+    dist type: SA
+    dist amount: 26
+    reverb amount: 16
+    delay amount: 8
+    pan: 0
+  3:  # closed hat: high-passed noise, short
+    noise filter type: H2
+    noise filter freq: 44
+    noise filter res: 2
+    noise decay: 4
+    noise decay mode: E3
+    noise level: 40
+    tone level: 0
+    click type: H2
+    click level: 8
+    dist amount: 0
+    reverb amount: 2
+    delay amount: 0
+    pan: -3
+  4:  # metallic perc: cymbal model through ring mod, into the delay
+    tone wave: C2
+    tone pitch: 74
+    tone spectra: 63
+    tone decay: 9
+    tone level: 44
+    noise level: 0
+    dist type: rn
+    dist amount: 18
+    reverb amount: 6
+    delay amount: 20
+    pan: 4
+  5:  # rumble: low drum head, long, drowned in hall
+    tone wave: d3
+    tone pitch: 31
+    tone decay: 34
+    tone level: 40
+    noise level: 6
+    noise filter type: L2
+    noise filter freq: 12
+    dist type: dr
+    dist amount: 30
+    reverb amount: 34
+    delay amount: 0
+    pan: 0
+  6:  # texture: FM tone, long, delayed and reverbed
+    tone wave: F3
+    tone pitch: 81
+    tone spectra: 58
+    tone freq: 36
+    tone decay: 32
+    tone level: 34
+    noise level: 0
+    dist type: rn
+    dist amount: 10
+    reverb amount: 26
+    delay amount: 30
+    pan: -5
+kit:
+  reverb type: ha
+  reverb color: -3
+  delay rate: 46
+  delay feedback: 8

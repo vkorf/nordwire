@@ -1,0 +1,185 @@
+# Trip-hop kit: smoky plate. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: smoky plate
+style: trip-hop
+tempo_bpm: 80
+channels:
+  1:  # kick: round analog
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A3
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 32
+    tone decay: 24
+    tone decay mode: E2
+    tone bend amount: 10
+    tone bend time: 8
+    tone level: 44
+    click type: P3
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 42
+    mono group: "off"
+  2:  # snare: long dark plate
+    noise filter type: B2
+    noise filter freq: 30
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 20
+    noise decay mode: E1
+    noise level: 38
+    tone wave: t1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 56
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 26
+    click type: n1
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 30
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # brush hat: soft linear hiss
+    noise filter type: B1
+    noise filter freq: 40
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: L
+    noise level: 28
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  4:  # rim: echo into the dark
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: t1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 70
+    tone decay: 4
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 16
+    delay amount: 28
+    pan: 0
+    level: 28
+    mono group: "off"
+  5:  # shaker
+    noise filter type: B2
+    noise filter freq: 42
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 6
+    noise decay mode: L
+    noise level: 26
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 26
+    mono group: "off"
+  6:  # spring hit: hollow tone and noise
+    noise filter type: L2
+    noise filter freq: 26
+    noise filter res: 10
+    noise dyn filter: 0
+    noise decay: 20
+    noise decay mode: E1
+    noise level: 20
+    tone wave: H1
+    tone spectra: 30
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 52
+    tone decay: 20
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 20
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 34
+    delay amount: 18
+    pan: 0
+    level: 26
+    mono group: "off"
+kit:
+  reverb type: p4
+  reverb color: -6
+  delay rate: 38
+  delay feedback: 9

@@ -1,0 +1,185 @@
+# Experimental kit: free improv. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: free improv
+style: experimental
+tempo_bpm: 90
+channels:
+  1:  # skin flex: low drum that bends up
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d7
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 44
+    tone decay: 22
+    tone decay mode: E1
+    tone bend amount: -8
+    tone bend time: 20
+    tone level: 40
+    click type: n1
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 18
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  2:  # snare scrape: resonant rasp
+    noise filter type: B2
+    noise filter freq: 36
+    noise filter res: 12
+    noise dyn filter: 5
+    noise decay: 20
+    noise decay mode: L
+    noise level: 32
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 64
+    tone decay: 8
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 18
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 20
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  3:  # bowed metal: long dense cymbal
+    noise filter type: H1
+    noise filter freq: 34
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 40
+    noise decay mode: E1
+    noise level: 10
+    tone wave: C2
+    tone spectra: 70
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 82
+    tone decay: 48
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 28
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 28
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  4:  # pebbles: gated grit
+    noise filter type: H2
+    noise filter freq: 46
+    noise filter res: 6
+    noise dyn filter: 0
+    noise decay: 2
+    noise decay mode: G
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H3
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  5:  # wood: dry block
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 68
+    tone decay: 5
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P3
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 18
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  6:  # cymbal edge: thin, scraped
+    noise filter type: H3
+    noise filter freq: 44
+    noise filter res: 8
+    noise dyn filter: 0
+    noise decay: 16
+    noise decay mode: E1
+    noise level: 16
+    tone wave: C3
+    tone spectra: 90
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 100
+    tone decay: 20
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 36
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 24
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+kit:
+  reverb type: st
+  reverb color: -1
+  delay rate: 32
+  delay feedback: 4

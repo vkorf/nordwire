@@ -1,0 +1,164 @@
+{
+ "name": "seven eight",
+ "style": "math-rock",
+ "tempo": 138,
+ "length": 28,
+ "notes": "Two bars of 7/8 (14 sixteenths each): pad 1 kick and pad 2 snare in a 4+3 grouping, pad 3 ride on the eighths, toms on pads 4 and 5, pad 6 splash on the first downbeat.",
+ "hits": [
+  {
+   "step": 0,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 0,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 0,
+   "pad": 6,
+   "velocity": 120
+  },
+  {
+   "step": 2,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 4,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 4,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 6,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 6,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 8,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 8,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 8,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 10,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 10,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 12,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 12,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 14,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 14,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 16,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 18,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 18,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 20,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 20,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 22,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 22,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 24,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 24,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 25,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 27,
+   "pad": 2,
+   "velocity": 120
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+# Noise rock kit: fuzz pound. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: fuzz pound
+style: noise-rock
+tempo_bpm: 86
+channels:
+  1:  # kick: crushed analog boom
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A3
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 29
+    tone decay: 26
+    tone decay mode: E2
+    tone bend amount: 20
+    tone bend time: 8
+    tone level: 46
+    click type: n3
+    click level: 16
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 30
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # snare: bitcrushed slab
+    noise filter type: B1
+    noise filter freq: 30
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 20
+    noise decay mode: E1
+    noise level: 42
+    tone wave: d7
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 54
+    tone decay: 12
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 38
+    reverb amount: 18
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # hat: crushed hiss
+    noise filter type: H1
+    noise filter freq: 38
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E2
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H2
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 26
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  4:  # fuzz tom: low skin in heavy drive
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 46
+    tone decay: 28
+    tone decay mode: E1
+    tone bend amount: 10
+    tone bend time: 12
+    tone level: 42
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 44
+    reverb amount: 12
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  5:  # gong: crushed FM metal
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F3
+    tone spectra: 62
+    tone freq: 30
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 40
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 20
+    reverb amount: 24
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  6:  # static: gated noise burst
+    noise filter type: L2
+    noise filter freq: 50
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 12
+    noise decay mode: G
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 44
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 26
+    mono group: "off"
+kit:
+  reverb type: p1
+  reverb color: -2
+  delay rate: 50
+  delay feedback: 3

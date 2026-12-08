@@ -1,0 +1,186 @@
+# Reggae kit: syndrum rockers. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: syndrum rockers
+style: reggae
+slot: E45
+tempo_bpm: 76
+channels:
+  1:  # kick: round analog kick, supports the syn toms
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 41
+    tone decay: 18
+    tone decay mode: E2
+    tone bend amount: 14
+    tone bend time: 7
+    tone level: 48
+    click type: P1
+    click level: 10
+    eq freq: 10
+    eq gain: 2
+    dist type: dr
+    dist amount: 0
+    reverb amount: 3
+    delay amount: 0
+    pan: 0
+    level: 45
+    mono group: "off"
+  2:  # syndrum snare: laser zap, noisy burst, fast pitch dive
+    noise filter type: B2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E1
+    noise level: 22
+    tone wave: A5
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 70
+    tone decay: 14
+    tone decay mode: E1
+    tone bend amount: 36
+    tone bend time: 14
+    tone level: 40
+    click type: C1
+    click level: 18
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 6
+    reverb amount: 14
+    delay amount: 8
+    pan: 0
+    level: 46
+    mono group: "off"
+  3:  # syndrum tom high: classic pew, deep downward bend
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A6
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 72
+    tone decay: 20
+    tone decay mode: E2
+    tone bend amount: 42
+    tone bend time: 18
+    tone level: 42
+    click type: C2
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 12
+    delay amount: 10
+    pan: -4
+    level: 42
+    mono group: "off"
+  4:  # syndrum tom low: same dive an octave lower, longer
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A6
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 58
+    tone decay: 26
+    tone decay mode: E2
+    tone bend amount: 44
+    tone bend time: 22
+    tone level: 44
+    click type: C2
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 14
+    delay amount: 10
+    pan: 4
+    level: 42
+    mono group: "off"
+  5:  # hat: thin electronic hat
+    noise filter type: H3
+    noise filter freq: 45
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 34
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 15
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: H3
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: -5
+    level: 30
+    mono group: "off"
+  6:  # rim zap: short ring-mod blip, a dub accent
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: r1
+    tone spectra: 50
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 84
+    tone decay: 5
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 34
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 8
+    reverb amount: 10
+    delay amount: 20
+    pan: 6
+    level: 34
+    mono group: "off"
+kit:
+  reverb type: p3
+  reverb color: -1
+  delay rate: 38
+  delay feedback: 7

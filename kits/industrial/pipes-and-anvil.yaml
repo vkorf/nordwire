@@ -1,0 +1,186 @@
+# Industrial kit: pipes and anvil. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: pipes and anvil
+style: industrial
+slot: E3
+tempo_bpm: 84
+channels:
+  1:  # anvil: huge struck steel with bright ring
+    noise filter type: H2
+    noise filter freq: 36
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 16
+    tone wave: P4
+    tone spectra: 45
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 34
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 46
+    click type: H3
+    click level: 30
+    eq freq: 34
+    eq gain: 3
+    dist amount: 28
+    dist type: dr
+    reverb amount: 18
+    delay amount: 0
+    pan: 0
+    level: 35
+    mono group: "off"
+  2:  # low pipe: deep boomy tube
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: H1
+    tone spectra: 40
+    tone freq: 22
+    tone dyn filter: 0
+    tone pitch: 40
+    tone decay: 36
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 46
+    click type: P1
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist amount: 33
+    dist type: dr
+    reverb amount: 24
+    delay amount: 4
+    pan: 0
+    level: 34
+    mono group: "off"
+  3:  # mid pipe: hollow clang
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P1
+    tone spectra: 50
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 62
+    tone decay: 30
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 44
+    click type: P2
+    click level: 20
+    eq freq: 25
+    eq gain: 0
+    dist amount: 25
+    dist type: dr
+    reverb amount: 22
+    delay amount: 10
+    pan: 0
+    level: 44
+    mono group: "off"
+  4:  # high pipe: thin pinging tube
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: t2
+    tone spectra: 60
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 82
+    tone decay: 26
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 38
+    click type: H2
+    click level: 16
+    eq freq: 25
+    eq gain: 0
+    dist amount: 15
+    dist type: dr
+    reverb amount: 26
+    delay amount: 18
+    pan: 0
+    level: 33
+    mono group: "off"
+  5:  # hammer tap: short wooden-metal knock
+    noise filter type: B2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 4
+    noise decay mode: E3
+    noise level: 33
+    tone wave: d6
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 58
+    tone decay: 7
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 50
+    click type: P3
+    click level: 37
+    eq freq: 25
+    eq gain: 0
+    dist amount: 31
+    dist type: dr
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 50
+    mono group: "off"
+  6:  # chain: rattling noise with ring
+    noise filter type: H1
+    noise filter freq: 34
+    noise filter res: 5
+    noise dyn filter: 0
+    noise decay: 20
+    noise decay mode: E1
+    noise level: 50
+    tone wave: C2
+    tone spectra: 75
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 92
+    tone decay: 12
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 35
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 36
+    dist type: rn
+    reverb amount: 16
+    delay amount: 12
+    pan: 0
+    level: 50
+    mono group: "off"
+kit:
+  reverb type: st
+  reverb color: -2
+  delay rate: 40
+  delay feedback: 6

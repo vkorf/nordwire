@@ -1,0 +1,185 @@
+# IDM kit: drill zap. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: drill zap
+style: idm
+tempo_bpm: 150
+channels:
+  1:  # kick: hard punch, a little drive
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d6
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 33
+    tone decay: 12
+    tone decay mode: P
+    tone bend amount: 18
+    tone bend time: 3
+    tone level: 46
+    click type: P2
+    click level: 16
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 16
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # roll snare: short, crushed
+    noise filter type: B2
+    noise filter freq: 36
+    noise filter res: 6
+    noise dyn filter: 0
+    noise decay: 6
+    noise decay mode: E3
+    noise level: 40
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 66
+    tone decay: 4
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 24
+    click type: n2
+    click level: 12
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 18
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  3:  # hat: needle tick
+    noise filter type: H2
+    noise filter freq: 44
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 2
+    noise decay mode: E3
+    noise level: 32
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  4:  # zap: resonant snap and a falling sine
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 20
+    noise dyn filter: 9
+    noise decay: 5
+    noise decay mode: E3
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 90
+    tone decay: 4
+    tone decay mode: E2
+    tone bend amount: 40
+    tone bend time: 4
+    tone level: 20
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  5:  # ring snare: metallic answer
+    noise filter type: B1
+    noise filter freq: 38
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E3
+    noise level: 24
+    tone wave: r2
+    tone spectra: 60
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 68
+    tone decay: 5
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 32
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 20
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 32
+    mono group: "off"
+  6:  # laser tom: falling sweep
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 64
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 36
+    tone bend time: 8
+    tone level: 36
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 16
+    pan: 0
+    level: 30
+    mono group: "off"
+kit:
+  reverb type: r2
+  reverb color: 0
+  delay rate: 88
+  delay feedback: 4

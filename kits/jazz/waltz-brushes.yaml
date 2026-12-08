@@ -1,0 +1,186 @@
+# Jazz kit: jazz waltz 3/4 brushes. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: jazz waltz 3/4 brushes
+style: jazz
+slot: E38
+tempo_bpm: 150
+channels:
+  1:  # soft kick on one, round and warm
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d1
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 44
+    tone decay: 16
+    tone decay mode: E1
+    tone bend amount: 7
+    tone bend time: 7
+    tone level: 36
+    click type: n3
+    click level: 3
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  2:  # brush sweep: noise swish for the circular pattern
+    noise filter type: B1
+    noise filter freq: 38
+    noise filter res: 2
+    noise dyn filter: -2
+    noise decay: 26
+    noise decay mode: L
+    noise level: 32
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: n1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 12
+    delay amount: 0
+    pan: -3
+    level: 32
+    mono group: "off"
+  3:  # brush tap: light snare tap on beat three
+    noise filter type: B2
+    noise filter freq: 32
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 9
+    noise decay mode: E2
+    noise level: 30
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 62
+    tone decay: 7
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 16
+    click type: n1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 12
+    delay amount: 0
+    pan: 3
+    level: 34
+    mono group: "off"
+  4:  # hat: foot hat on two and three
+    noise filter type: H1
+    noise filter freq: 39
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 22
+    tone wave: C2
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 94
+    tone decay: 3
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 6
+    click type: n1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 5
+    delay amount: 0
+    pan: -6
+    level: 28
+    mono group: "on"
+  5:  # ride bell: small bell cup on the downbeat
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P3
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 90
+    tone decay: 18
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: H3
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 14
+    delay amount: 0
+    pan: 6
+    level: 30
+    mono group: "off"
+  6:  # tom: round tom for one-bar fills
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d4
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 54
+    tone decay: 24
+    tone decay mode: E1
+    tone bend amount: 6
+    tone bend time: 9
+    tone level: 36
+    click type: n1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 14
+    delay amount: 0
+    pan: -1
+    level: 34
+    mono group: "off"
+kit:
+  reverb type: r2
+  reverb color: -1
+  delay rate: 65
+  delay feedback: 2

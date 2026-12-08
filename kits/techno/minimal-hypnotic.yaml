@@ -1,0 +1,186 @@
+# Techno kit: minimal hypnotic. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: minimal hypnotic
+style: techno
+slot: E9
+tempo_bpm: 126
+channels:
+  1:  # kick: clean mid sine, short, almost no tail
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 38
+    tone decay: 16
+    tone decay mode: E2
+    tone bend amount: 18
+    tone bend time: 6
+    tone level: 50
+    click type: P1
+    click level: 12
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 8
+    reverb amount: 2
+    delay amount: 0
+    pan: 0
+    level: 37
+    mono group: "off"
+  2:  # click: tiny noise tick as ghost percussion
+    noise filter type: H2
+    noise filter freq: 36
+    noise filter res: 6
+    noise dyn filter: 0
+    noise decay: 2
+    noise decay mode: E3
+    noise level: 34
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H1
+    click level: 12
+    eq freq: 40
+    eq gain: 2
+    dist type: dr
+    dist amount: 0
+    reverb amount: 6
+    delay amount: 10
+    pan: 0
+    level: 50
+    mono group: "off"
+  3:  # closed hat: ticking offbeat hat
+    noise filter type: H2
+    noise filter freq: 44
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 36
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H2
+    click level: 6
+    eq freq: 44
+    eq gain: 1
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 43
+    mono group: "on"
+  4:  # low conga: pitched hollow tom, loops hypnotically
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 55
+    tone decay: 9
+    tone decay mode: E2
+    tone bend amount: 8
+    tone bend time: 8
+    tone level: 42
+    click type: P2
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 14
+    pan: 0
+    level: 40
+    mono group: "off"
+  5:  # high conga: shorter, higher answer to the low one
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 67
+    tone decay: 6
+    tone decay mode: E2
+    tone bend amount: 6
+    tone bend time: 6
+    tone level: 38
+    click type: P2
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 18
+    pan: 0
+    level: 48
+    mono group: "off"
+  6:  # pulse stab: one tuned ping, dotted delay
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 24
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 69
+    tone decay: 7
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 14
+    delay amount: 24
+    pan: 0
+    level: 50
+    mono group: "off"
+kit:
+  reverb type: r1
+  reverb color: -1
+  delay rate: 58
+  delay feedback: 7

@@ -1,0 +1,186 @@
+# Jazz kit: jazz trip dub echo. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: jazz trip dub echo
+style: jazz
+slot: E40
+tempo_bpm: 85
+channels:
+  1:  # kick: round boomy kick, light tube warmth
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 40
+    tone decay: 22
+    tone decay mode: E1
+    tone bend amount: 12
+    tone bend time: 9
+    tone level: 42
+    click type: P1
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 5
+    reverb amount: 5
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # rimshot snare: cracking rim, thrown into the echo
+    noise filter type: B2
+    noise filter freq: 36
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E1
+    noise level: 24
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 72
+    tone decay: 8
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: n2
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 18
+    delay amount: 26
+    pan: 2
+    level: 40
+    mono group: "off"
+  3:  # hat: shuffled closed hat, dry
+    noise filter type: H2
+    noise filter freq: 42
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 4
+    noise decay mode: E3
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H2
+    click level: 5
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 3
+    delay amount: 0
+    pan: -5
+    level: 32
+    mono group: "on"
+  4:  # ride: long ride sent into the delay
+    noise filter type: H1
+    noise filter freq: 38
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 20
+    noise decay mode: E1
+    noise level: 6
+    tone wave: C1
+    tone spectra: 38
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 90
+    tone decay: 40
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: n1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 14
+    delay amount: 18
+    pan: 6
+    level: 32
+    mono group: "off"
+  5:  # vibes hit: tuned percussion mallet note, echoing
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P4
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 72
+    tone decay: 30
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P3
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 16
+    delay amount: 22
+    pan: -4
+    level: 32
+    mono group: "off"
+  6:  # dub tom: mid tom with delay tails for fills
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d4
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 53
+    tone decay: 22
+    tone decay mode: E1
+    tone bend amount: 10
+    tone bend time: 10
+    tone level: 38
+    click type: n1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 12
+    delay amount: 24
+    pan: -2
+    level: 36
+    mono group: "off"
+kit:
+  reverb type: p3
+  reverb color: -2
+  delay rate: 44
+  delay feedback: 9

@@ -1,0 +1,185 @@
+# Footwork kit: juke boom. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: juke boom
+style: footwork
+tempo_bpm: 160
+channels:
+  1:  # long kick: sine boom with a bend
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 31
+    tone decay: 30
+    tone decay mode: E1
+    tone bend amount: 12
+    tone bend time: 8
+    tone level: 46
+    click type: P1
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 42
+    mono group: "off"
+  2:  # clap: band noise
+    noise filter type: B1
+    noise filter freq: 32
+    noise filter res: 6
+    noise dyn filter: 0
+    noise decay: 13
+    noise decay mode: E1
+    noise level: 42
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: n2
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # hat: short tick
+    noise filter type: H2
+    noise filter freq: 43
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 32
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  4:  # rim: high click
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: t1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 77
+    tone decay: 3
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 32
+    click type: P3
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  5:  # low tom: sine tom
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 18
+    tone decay mode: E1
+    tone bend amount: 8
+    tone bend time: 8
+    tone level: 40
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  6:  # cowbell
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P3
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 80
+    tone decay: 8
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 32
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+kit:
+  reverb type: r1
+  reverb color: 0
+  delay rate: 66
+  delay feedback: 2

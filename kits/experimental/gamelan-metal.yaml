@@ -1,0 +1,185 @@
+# Experimental kit: gamelan metal. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: gamelan metal
+style: experimental
+tempo_bpm: 100
+channels:
+  1:  # gong: deep FM metal, long
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F3
+    tone spectra: 54
+    tone freq: 24
+    tone dyn filter: 0
+    tone pitch: 38
+    tone decay: 50
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 42
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 26
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # kempul: hanging gong
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F2
+    tone spectra: 48
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 34
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 36
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 20
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  3:  # bonang C sharp: struck kettle
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F1
+    tone spectra: 40
+    tone freq: 18
+    tone dyn filter: 0
+    tone pitch: 73
+    tone decay: 16
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P1
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 16
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  4:  # bonang E: interlocks with C sharp
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F1
+    tone spectra: 40
+    tone freq: 18
+    tone dyn filter: 0
+    tone pitch: 76
+    tone decay: 16
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P1
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 16
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  5:  # saron G sharp: metal bar
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 80
+    tone decay: 14
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P2
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 16
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  6:  # saron high C sharp
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 85
+    tone decay: 12
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 32
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 16
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+kit:
+  reverb type: st
+  reverb color: -2
+  delay rate: 50
+  delay feedback: 3

@@ -1,0 +1,186 @@
+# Reggae kit: dub spring. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: dub spring
+style: reggae
+slot: E42
+tempo_bpm: 70
+channels:
+  1:  # kick: deep dub boom, round and long, mostly dry
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 34
+    tone decay: 30
+    tone decay mode: E2
+    tone bend amount: 12
+    tone bend time: 10
+    tone level: 50
+    click type: P1
+    click level: 6
+    eq freq: 8
+    eq gain: 3
+    dist type: dr
+    dist amount: 6
+    reverb amount: 3
+    delay amount: 0
+    pan: 0
+    level: 46
+    mono group: "off"
+  2:  # snare thrown into the spring: sharp crack, then a giant reverb splash
+    noise filter type: H1
+    noise filter freq: 28
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 14
+    noise decay mode: E1
+    noise level: 36
+    tone wave: t2
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 66
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 38
+    click type: n1
+    click level: 16
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 34
+    delay amount: 18
+    pan: -2
+    level: 44
+    mono group: "off"
+  3:  # rim knock: wooden tick fed to long echoes
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 82
+    tone decay: 4
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 36
+    click type: P2
+    click level: 16
+    eq freq: 36
+    eq gain: 2
+    dist type: dr
+    dist amount: 0
+    reverb amount: 22
+    delay amount: 32
+    pan: 4
+    level: 38
+    mono group: "off"
+  4:  # hat: thin and crisp, a little delay smear
+    noise filter type: H3
+    noise filter freq: 44
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E3
+    noise level: 32
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 15
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: H2
+    click level: 5
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 10
+    pan: -5
+    level: 30
+    mono group: "off"
+  5:  # echo tom: pitched down drum head, a delay throw voice
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d4
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 55
+    tone decay: 18
+    tone decay mode: E2
+    tone bend amount: 14
+    tone bend time: 8
+    tone level: 42
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 20
+    delay amount: 38
+    pan: -4
+    level: 38
+    mono group: "off"
+  6:  # spring crash: filtered noise burst for reverb abuse
+    noise filter type: B2
+    noise filter freq: 22
+    noise filter res: 8
+    noise dyn filter: 0
+    noise decay: 22
+    noise decay mode: E2
+    noise level: 32
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 15
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 20
+    eq gain: -2
+    dist type: dr
+    dist amount: 0
+    reverb amount: 44
+    delay amount: 26
+    pan: 5
+    level: 28
+    mono group: "off"
+kit:
+  reverb type: p4
+  reverb color: -4
+  delay rate: 34
+  delay feedback: 14

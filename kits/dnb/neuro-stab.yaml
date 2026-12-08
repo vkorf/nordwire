@@ -1,0 +1,185 @@
+# Drum and bass kit: neuro stab. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: neuro stab
+style: dnb
+tempo_bpm: 172
+channels:
+  1:  # kick: hard, driven
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d6
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 31
+    tone decay: 12
+    tone decay mode: P
+    tone bend amount: 20
+    tone bend time: 4
+    tone level: 46
+    click type: P1
+    click level: 18
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 34
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # metal snare: noise and ring mod
+    noise filter type: B2
+    noise filter freq: 38
+    noise filter res: 10
+    noise dyn filter: 0
+    noise decay: 12
+    noise decay mode: E2
+    noise level: 38
+    tone wave: r2
+    tone spectra: 50
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 62
+    tone decay: 8
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: n3
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 22
+    reverb amount: 12
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  3:  # hat: crushed needle
+    noise filter type: H3
+    noise filter freq: 44
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 2
+    noise decay mode: E3
+    noise level: 32
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 20
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  4:  # growl: low analog tone, heavy drive
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A5
+    tone spectra: 40
+    tone freq: 36
+    tone dyn filter: 0
+    tone pitch: 31
+    tone decay: 14
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 38
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 40
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 32
+    mono group: "off"
+  5:  # sweep: resonant filter rise
+    noise filter type: L2
+    noise filter freq: 18
+    noise filter res: 18
+    noise dyn filter: 9
+    noise decay: 18
+    noise decay mode: L
+    noise level: 28
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 20
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  6:  # stab: hard FM hit
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F4
+    tone spectra: 60
+    tone freq: 34
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 6
+    tone decay mode: E3
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 32
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 20
+    reverb amount: 0
+    delay amount: 18
+    pan: 0
+    level: 28
+    mono group: "off"
+kit:
+  reverb type: st
+  reverb color: -2
+  delay rate: 72
+  delay feedback: 5

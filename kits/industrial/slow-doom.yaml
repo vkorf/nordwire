@@ -1,0 +1,186 @@
+# Industrial kit: slow doom. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: slow doom
+style: industrial
+slot: E5
+tempo_bpm: 58
+channels:
+  1:  # doom kick: very low, long, heavy drive
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 28
+    tone decay: 36
+    tone decay mode: E2
+    tone bend amount: 20
+    tone bend time: 14
+    tone level: 50
+    click type: P1
+    click level: 10
+    eq freq: 6
+    eq gain: 4
+    dist amount: 50
+    dist type: dr
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 43
+    mono group: "off"
+  2:  # slow snare: fat noise and body, huge tail
+    noise filter type: B2
+    noise filter freq: 24
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 30
+    noise decay mode: E1
+    noise level: 42
+    tone wave: d4
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 46
+    tone decay: 22
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 40
+    click type: n1
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist amount: 50
+    dist type: dr
+    reverb amount: 34
+    delay amount: 6
+    pan: 0
+    level: 45
+    mono group: "off"
+  3:  # floor tom: deep rumbling toll
+    noise filter type: L2
+    noise filter freq: 10
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 20
+    noise decay mode: E1
+    noise level: 10
+    tone wave: d5
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 34
+    tone decay: 42
+    tone decay mode: E1
+    tone bend amount: 10
+    tone bend time: 18
+    tone level: 46
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 46
+    dist type: dr
+    reverb amount: 30
+    delay amount: 0
+    pan: 0
+    level: 43
+    mono group: "off"
+  4:  # bell: slow tolling low metal
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P3
+    tone spectra: 45
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 55
+    tone decay: 46
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 36
+    click type: C2
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist amount: 25
+    dist type: dr
+    reverb amount: 38
+    delay amount: 18
+    pan: 0
+    level: 35
+    mono group: "off"
+  5:  # cymbal wash: slow dark noise swell
+    noise filter type: B1
+    noise filter freq: 32
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 44
+    noise decay mode: E1
+    noise level: 26
+    tone wave: C1
+    tone spectra: 60
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 70
+    tone decay: 40
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 12
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 28
+    dist type: dr
+    reverb amount: 36
+    delay amount: 14
+    pan: 0
+    level: 27
+    mono group: "off"
+  6:  # drone: low FM growl, long
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F1
+    tone spectra: 30
+    tone freq: 24
+    tone dyn filter: 0
+    tone pitch: 33
+    tone decay: 50
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 34
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 38
+    dist type: rn
+    reverb amount: 30
+    delay amount: 22
+    pan: 0
+    level: 38
+    mono group: "off"
+kit:
+  reverb type: ha
+  reverb color: -5
+  delay rate: 28
+  delay feedback: 12

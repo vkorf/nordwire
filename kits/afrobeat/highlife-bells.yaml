@@ -1,0 +1,185 @@
+# Afrobeat kit: highlife bells. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: highlife bells
+style: afrobeat
+tempo_bpm: 100
+channels:
+  1:  # kick: soft low skin
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d6
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 40
+    tone decay: 14
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 40
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  2:  # conga slap
+    noise filter type: B2
+    noise filter freq: 38
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 4
+    noise decay mode: E3
+    noise level: 20
+    tone wave: d7
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 62
+    tone decay: 6
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 32
+    click type: n2
+    click level: 12
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  3:  # bell high: agogo
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P3
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 83
+    tone decay: 8
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P2
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  4:  # bell low: agogo
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P3
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 76
+    tone decay: 9
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  5:  # conga open tone
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d7
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 55
+    tone decay: 14
+    tone decay mode: E1
+    tone bend amount: 2
+    tone bend time: 4
+    tone level: 38
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  6:  # shaker
+    noise filter type: B1
+    noise filter freq: 44
+    noise filter res: 2
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: L
+    noise level: 28
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 26
+    mono group: "off"
+kit:
+  reverb type: r2
+  reverb color: 0
+  delay rate: 64
+  delay feedback: 2

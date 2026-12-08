@@ -1,0 +1,186 @@
+# Techno kit: warehouse industrial. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: warehouse industrial
+style: techno
+slot: E10
+tempo_bpm: 136
+channels:
+  1:  # kick: boomy kick in a big room, distorted tail
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A3
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 34
+    tone decay: 28
+    tone decay mode: E2
+    tone bend amount: 20
+    tone bend time: 8
+    tone level: 50
+    click type: P1
+    click level: 16
+    eq freq: 10
+    eq gain: 3
+    dist type: dr
+    dist amount: 34
+    reverb amount: 12
+    delay amount: 0
+    pan: 0
+    level: 46
+    mono group: "off"
+  2:  # snare-clap: noise and drum head, metallic crack
+    noise filter type: H1
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 14
+    noise decay mode: E1
+    noise level: 42
+    tone wave: d5
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 57
+    tone decay: 8
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 26
+    click type: n2
+    click level: 18
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 22
+    reverb amount: 18
+    delay amount: 0
+    pan: 0
+    level: 39
+    mono group: "off"
+  3:  # closed hat: dirty hat with sample-rate crunch
+    noise filter type: H2
+    noise filter freq: 42
+    noise filter res: 5
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 47
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H2
+    click level: 17
+    eq freq: 44
+    eq gain: 2
+    dist type: SA
+    dist amount: 14
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 50
+    mono group: "on"
+  4:  # anvil: ring-modulated cymbal, hard metal hit
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: r1
+    tone spectra: 70
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 66
+    tone decay: 11
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 40
+    click type: C1
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 26
+    reverb amount: 16
+    delay amount: 14
+    pan: 0
+    level: 49
+    mono group: "off"
+  5:  # pipe tom: hollow low tom with a ringing tail
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: H3
+    tone spectra: 20
+    tone freq: 12
+    tone dyn filter: 0
+    tone pitch: 44
+    tone decay: 20
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 42
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 14
+    reverb amount: 24
+    delay amount: 0
+    pan: 0
+    level: 33
+    mono group: "off"
+  6:  # drone hit: low FM growl in the hall
+    noise filter type: L1
+    noise filter freq: 12
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 30
+    noise decay mode: E1
+    noise level: 6
+    tone wave: F3
+    tone spectra: 50
+    tone freq: 30
+    tone dyn filter: 0
+    tone pitch: 40
+    tone decay: 36
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 30
+    reverb amount: 32
+    delay amount: 12
+    pan: 0
+    level: 28
+    mono group: "off"
+kit:
+  reverb type: ti
+  reverb color: -2
+  delay rate: 48
+  delay feedback: 8

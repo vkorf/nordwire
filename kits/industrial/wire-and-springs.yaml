@@ -1,0 +1,186 @@
+# Industrial kit: wire and springs. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: wire and springs
+style: industrial
+slot: E8
+tempo_bpm: 92
+channels:
+  1:  # spring boing kick: bent low sine, springy
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A4
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 40
+    tone decay: 18
+    tone decay mode: E2
+    tone bend amount: 28
+    tone bend time: 16
+    tone level: 46
+    click type: P2
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist amount: 38
+    dist type: dr
+    reverb amount: 12
+    delay amount: 0
+    pan: 0
+    level: 45
+    mono group: "off"
+  2:  # wire snap: whip crack
+    noise filter type: H2
+    noise filter freq: 36
+    noise filter res: 6
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E3
+    noise level: 44
+    tone wave: t2
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 72
+    tone decay: 5
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 24
+    click type: H2
+    click level: 26
+    eq freq: 25
+    eq gain: 0
+    dist amount: 41
+    dist type: dr
+    reverb amount: 14
+    delay amount: 6
+    pan: 0
+    level: 42
+    mono group: "off"
+  3:  # steel string: plucked tuned wire
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 67
+    tone decay: 34
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 42
+    click type: P3
+    click level: 22
+    eq freq: 25
+    eq gain: 0
+    dist amount: 23
+    dist type: dr
+    reverb amount: 24
+    delay amount: 20
+    pan: -5
+    level: 31
+    mono group: "off"
+  4:  # spring tom: sproingy mid drop
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d7
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 56
+    tone decay: 20
+    tone decay mode: E1
+    tone bend amount: 26
+    tone bend time: 20
+    tone level: 42
+    click type: P1
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist amount: 33
+    dist type: dr
+    reverb amount: 18
+    delay amount: 8
+    pan: 4
+    level: 38
+    mono group: "off"
+  5:  # fence rattle: rough metallic noise
+    noise filter type: B1
+    noise filter freq: 38
+    noise filter res: 8
+    noise dyn filter: 0
+    noise decay: 15
+    noise decay mode: E1
+    noise level: 36
+    tone wave: C2
+    tone spectra: 68
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 86
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 16
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 36
+    dist type: SA
+    reverb amount: 10
+    delay amount: 10
+    pan: -2
+    level: 48
+    mono group: "off"
+  6:  # tension: rising ring-mod squeal
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: r2
+    tone spectra: 60
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 78
+    tone decay: 30
+    tone decay mode: E1
+    tone bend amount: -6
+    tone bend time: 30
+    tone level: 30
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 38
+    dist type: rn
+    reverb amount: 28
+    delay amount: 24
+    pan: 6
+    level: 49
+    mono group: "off"
+kit:
+  reverb type: p4
+  reverb color: -1
+  delay rate: 48
+  delay feedback: 10

@@ -1,0 +1,185 @@
+# Footwork kit: sub flutter. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: sub flutter
+style: footwork
+tempo_bpm: 160
+channels:
+  1:  # sub kick: very long sine
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 28
+    tone decay: 40
+    tone decay mode: E1
+    tone bend amount: 8
+    tone bend time: 10
+    tone level: 48
+    click type: C1
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 42
+    mono group: "off"
+  2:  # snap: high-passed noise and chirp
+    noise filter type: H1
+    noise filter freq: 36
+    noise filter res: 4
+    noise dyn filter: 0
+    noise decay: 6
+    noise decay mode: E3
+    noise level: 38
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: C2
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  3:  # flutter hat: tick into a fast delay
+    noise filter type: H2
+    noise filter freq: 44
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 2
+    noise decay mode: E3
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 22
+    pan: 0
+    level: 28
+    mono group: "off"
+  4:  # chirp: falling blip
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 92
+    tone decay: 2
+    tone decay mode: E2
+    tone bend amount: 30
+    tone bend time: 2
+    tone level: 20
+    click type: C3
+    click level: 30
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  5:  # laser: falling sine
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 76
+    tone decay: 8
+    tone decay mode: E2
+    tone bend amount: 40
+    tone bend time: 10
+    tone level: 32
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 16
+    pan: 0
+    level: 28
+    mono group: "off"
+  6:  # swell: resonant noise
+    noise filter type: B1
+    noise filter freq: 30
+    noise filter res: 8
+    noise dyn filter: 0
+    noise decay: 20
+    noise decay mode: L
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 10
+    pan: 0
+    level: 28
+    mono group: "off"
+kit:
+  reverb type: p1
+  reverb color: 0
+  delay rate: 86
+  delay feedback: 7

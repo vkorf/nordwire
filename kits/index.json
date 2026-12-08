@@ -1,0 +1,583 @@
+[
+  {
+    "name": "bell and chain",
+    "style": "industrial",
+    "tempo": 72,
+    "file": "industrial/bell-and-chain.yaml",
+    "preview": "industrial/bell-and-chain.mp3"
+  },
+  {
+    "name": "broken machine",
+    "style": "industrial",
+    "tempo": 126,
+    "file": "industrial/broken-machine.yaml",
+    "preview": "industrial/broken-machine.mp3"
+  },
+  {
+    "name": "industrial crushed 909",
+    "style": "industrial",
+    "tempo": 118,
+    "file": "industrial/crushed-909.yaml",
+    "preview": "industrial/crushed-909.mp3"
+  },
+  {
+    "name": "drill and grinder",
+    "style": "industrial",
+    "tempo": 110,
+    "file": "industrial/drill-and-grinder.yaml",
+    "preview": "industrial/drill-and-grinder.mp3"
+  },
+  {
+    "name": "factory floor",
+    "style": "industrial",
+    "tempo": 132,
+    "file": "industrial/factory-floor.yaml",
+    "preview": "industrial/factory-floor.mp3"
+  },
+  {
+    "name": "gated noise snare",
+    "style": "industrial",
+    "tempo": 100,
+    "file": "industrial/gated-noise-snare.yaml",
+    "preview": "industrial/gated-noise-snare.mp3"
+  },
+  {
+    "name": "hypnotic industrial",
+    "style": "industrial",
+    "tempo": 130,
+    "file": "industrial/hypnotic-industrial.yaml",
+    "preview": null
+  },
+  {
+    "name": "pipes and anvil",
+    "style": "industrial",
+    "tempo": 84,
+    "file": "industrial/pipes-and-anvil.yaml",
+    "preview": "industrial/pipes-and-anvil.mp3"
+  },
+  {
+    "name": "scrap metal",
+    "style": "industrial",
+    "tempo": 96,
+    "file": "industrial/scrap-metal.yaml",
+    "preview": "industrial/scrap-metal.mp3"
+  },
+  {
+    "name": "slow doom",
+    "style": "industrial",
+    "tempo": 58,
+    "file": "industrial/slow-doom.yaml",
+    "preview": "industrial/slow-doom.mp3"
+  },
+  {
+    "name": "wire and springs",
+    "style": "industrial",
+    "tempo": 92,
+    "file": "industrial/wire-and-springs.yaml",
+    "preview": "industrial/wire-and-springs.mp3"
+  },
+  {
+    "name": "jazz afro polyrhythm toms",
+    "style": "jazz",
+    "tempo": 125,
+    "file": "jazz/afro-jazz-toms.yaml",
+    "preview": null
+  },
+  {
+    "name": "jazz bebop swing",
+    "style": "jazz",
+    "tempo": 190,
+    "file": "jazz/bebop-swing.yaml",
+    "preview": "jazz/bebop-swing.mp3"
+  },
+  {
+    "name": "jazz brush ballad",
+    "style": "jazz",
+    "tempo": 62,
+    "file": "jazz/brush-ballad.yaml",
+    "preview": "jazz/brush-ballad.mp3"
+  },
+  {
+    "name": "jazz cool west coast trio",
+    "style": "jazz",
+    "tempo": 120,
+    "file": "jazz/cool-trio.yaml",
+    "preview": null
+  },
+  {
+    "name": "jazz trip dub echo",
+    "style": "jazz",
+    "tempo": 85,
+    "file": "jazz/dub-jazz-echo.yaml",
+    "preview": null
+  },
+  {
+    "name": "jazz free space",
+    "style": "jazz",
+    "tempo": 90,
+    "file": "jazz/free-space.yaml",
+    "preview": null
+  },
+  {
+    "name": "jazz latin afro-cuban",
+    "style": "jazz",
+    "tempo": 112,
+    "file": "jazz/latin-jazz.yaml",
+    "preview": "jazz/latin-jazz.mp3"
+  },
+  {
+    "name": "jazz nu-jazz broken beat",
+    "style": "jazz",
+    "tempo": 100,
+    "file": "jazz/nu-jazz-broken.yaml",
+    "preview": null
+  },
+  {
+    "name": "jazz spiritual bells gongs",
+    "style": "jazz",
+    "tempo": 70,
+    "file": "jazz/spiritual-bells.yaml",
+    "preview": "jazz/spiritual-bells.mp3"
+  },
+  {
+    "name": "jazz waltz 3/4 brushes",
+    "style": "jazz",
+    "tempo": 150,
+    "file": "jazz/waltz-brushes.yaml",
+    "preview": null
+  },
+  {
+    "name": "dub siren fx",
+    "style": "reggae",
+    "tempo": 66,
+    "file": "reggae/dub-siren-fx.yaml",
+    "preview": null
+  },
+  {
+    "name": "dub spring",
+    "style": "reggae",
+    "tempo": 70,
+    "file": "reggae/dub-spring.yaml",
+    "preview": null
+  },
+  {
+    "name": "lovers rock velvet",
+    "style": "reggae",
+    "tempo": 78,
+    "file": "reggae/lovers-rock-velvet.yaml",
+    "preview": null
+  },
+  {
+    "name": "nyabinghi hands",
+    "style": "reggae",
+    "tempo": 65,
+    "file": "reggae/nyabinghi-hands.yaml",
+    "preview": null
+  },
+  {
+    "name": "rockers rolling",
+    "style": "reggae",
+    "tempo": 76,
+    "file": "reggae/rockers-rolling.yaml",
+    "preview": null
+  },
+  {
+    "name": "roots one drop",
+    "style": "reggae",
+    "tempo": 72,
+    "file": "reggae/roots-one-drop.yaml",
+    "preview": "reggae/roots-one-drop.mp3"
+  },
+  {
+    "name": "ska offbeat upbeat",
+    "style": "reggae",
+    "tempo": 160,
+    "file": "reggae/ska-offbeat-upbeat.yaml",
+    "preview": null
+  },
+  {
+    "name": "sleng teng digital",
+    "style": "reggae",
+    "tempo": 100,
+    "file": "reggae/sleng-teng-digital.yaml",
+    "preview": "reggae/sleng-teng-digital.mp3"
+  },
+  {
+    "name": "steppers drive",
+    "style": "reggae",
+    "tempo": 140,
+    "file": "reggae/steppers-drive.yaml",
+    "preview": "reggae/steppers-drive.mp3"
+  },
+  {
+    "name": "syndrum rockers",
+    "style": "reggae",
+    "tempo": 76,
+    "file": "reggae/syndrum-rockers.yaml",
+    "preview": null
+  },
+  {
+    "name": "cold minimal synth",
+    "style": "synthpop",
+    "tempo": 116,
+    "file": "synthpop/cold-minimal-synth.yaml",
+    "preview": null
+  },
+  {
+    "name": "808 synthpop",
+    "style": "synthpop",
+    "tempo": 120,
+    "file": "synthpop/drum-machine-808.yaml",
+    "preview": null
+  },
+  {
+    "name": "gated 80s",
+    "style": "synthpop",
+    "tempo": 108,
+    "file": "synthpop/gated-80s.yaml",
+    "preview": "synthpop/gated-80s.mp3"
+  },
+  {
+    "name": "linn pop",
+    "style": "synthpop",
+    "tempo": 118,
+    "file": "synthpop/linn-pop.yaml",
+    "preview": null
+  },
+  {
+    "name": "metallic synthpop",
+    "style": "synthpop",
+    "tempo": 122,
+    "file": "synthpop/metallic-synthpop.yaml",
+    "preview": null
+  },
+  {
+    "name": "new wave drive",
+    "style": "synthpop",
+    "tempo": 126,
+    "file": "synthpop/newwave-bass-drive.yaml",
+    "preview": null
+  },
+  {
+    "name": "simmons toms",
+    "style": "synthpop",
+    "tempo": 112,
+    "file": "synthpop/simmons-toms.yaml",
+    "preview": "synthpop/simmons-toms.mp3"
+  },
+  {
+    "name": "syndrum electro",
+    "style": "synthpop",
+    "tempo": 128,
+    "file": "synthpop/syndrum-electro.yaml",
+    "preview": null
+  },
+  {
+    "name": "synth disco",
+    "style": "synthpop",
+    "tempo": 124,
+    "file": "synthpop/synth-disco.yaml",
+    "preview": "synthpop/synth-disco.mp3"
+  },
+  {
+    "name": "warm synth duo",
+    "style": "synthpop",
+    "tempo": 114,
+    "file": "synthpop/warm-synth-duo.yaml",
+    "preview": null
+  },
+  {
+    "name": "afterhours sub",
+    "style": "techno",
+    "tempo": 124,
+    "file": "techno/afterhours-sub.yaml",
+    "preview": null
+  },
+  {
+    "name": "berlin berghain rumble",
+    "style": "techno",
+    "tempo": 132,
+    "file": "techno/berghain-rumble.yaml",
+    "preview": "techno/berghain-rumble.mp3"
+  },
+  {
+    "name": "deep chord dub",
+    "style": "techno",
+    "tempo": 118,
+    "file": "techno/deep-chord-dub.yaml",
+    "preview": "techno/deep-chord-dub.mp3"
+  },
+  {
+    "name": "dub techno",
+    "style": "techno",
+    "tempo": 120,
+    "file": "techno/dub-techno.yaml",
+    "preview": "techno/dub-techno.mp3"
+  },
+  {
+    "name": "metal percussion",
+    "style": "techno",
+    "tempo": 128,
+    "file": "techno/metal-percussion.yaml",
+    "preview": null
+  },
+  {
+    "name": "minimal hypnotic",
+    "style": "techno",
+    "tempo": 126,
+    "file": "techno/minimal-hypnotic.yaml",
+    "preview": "techno/minimal-hypnotic.mp3"
+  },
+  {
+    "name": "peak time hard",
+    "style": "techno",
+    "tempo": 142,
+    "file": "techno/peak-time-hard.yaml",
+    "preview": "techno/peak-time-hard.mp3"
+  },
+  {
+    "name": "stripped ostgut",
+    "style": "techno",
+    "tempo": 130,
+    "file": "techno/stripped-ostgut.yaml",
+    "preview": "techno/stripped-ostgut.mp3"
+  },
+  {
+    "name": "tresor raw",
+    "style": "techno",
+    "tempo": 138,
+    "file": "techno/tresor-raw.yaml",
+    "preview": "techno/tresor-raw.mp3"
+  },
+  {
+    "name": "warehouse industrial",
+    "style": "techno",
+    "tempo": 136,
+    "file": "techno/warehouse-industrial.yaml",
+    "preview": "techno/warehouse-industrial.mp3"
+  },
+  {
+    "name": "basement echo",
+    "style": "post-punk",
+    "tempo": 104,
+    "file": "post-punk/basement-echo.yaml",
+    "preview": "post-punk/basement-echo.mp3"
+  },
+  {
+    "name": "chorus snare drive",
+    "style": "post-punk",
+    "tempo": 152,
+    "file": "post-punk/chorus-snare-drive.yaml",
+    "preview": "post-punk/chorus-snare-drive.mp3"
+  },
+  {
+    "name": "cold floor tom",
+    "style": "post-punk",
+    "tempo": 132,
+    "file": "post-punk/cold-floor-tom.yaml",
+    "preview": "post-punk/cold-floor-tom.mp3"
+  },
+  {
+    "name": "no wave clatter",
+    "style": "post-punk",
+    "tempo": 118,
+    "file": "post-punk/no-wave-clatter.yaml",
+    "preview": "post-punk/no-wave-clatter.mp3"
+  },
+  {
+    "name": "cosmic pulse",
+    "style": "krautrock",
+    "tempo": 112,
+    "file": "krautrock/cosmic-pulse.yaml",
+    "preview": "krautrock/cosmic-pulse.mp3"
+  },
+  {
+    "name": "motorik",
+    "style": "krautrock",
+    "tempo": 140,
+    "file": "krautrock/motorik.yaml",
+    "preview": "krautrock/motorik.mp3"
+  },
+  {
+    "name": "tape loop drift",
+    "style": "krautrock",
+    "tempo": 96,
+    "file": "krautrock/tape-loop-drift.yaml",
+    "preview": "krautrock/tape-loop-drift.mp3"
+  },
+  {
+    "name": "blown speaker",
+    "style": "noise-rock",
+    "tempo": 150,
+    "file": "noise-rock/blown-speaker.yaml",
+    "preview": "noise-rock/blown-speaker.mp3"
+  },
+  {
+    "name": "fuzz pound",
+    "style": "noise-rock",
+    "tempo": 86,
+    "file": "noise-rock/fuzz-pound.yaml",
+    "preview": "noise-rock/fuzz-pound.mp3"
+  },
+  {
+    "name": "ring mod trash",
+    "style": "noise-rock",
+    "tempo": 120,
+    "file": "noise-rock/ring-mod-trash.yaml",
+    "preview": "noise-rock/ring-mod-trash.mp3"
+  },
+  {
+    "name": "seven eight",
+    "style": "math-rock",
+    "tempo": 138,
+    "file": "math-rock/seven-eight.yaml",
+    "preview": "math-rock/seven-eight.mp3"
+  },
+  {
+    "name": "stop start",
+    "style": "math-rock",
+    "tempo": 160,
+    "file": "math-rock/stop-start.yaml",
+    "preview": "math-rock/stop-start.mp3"
+  },
+  {
+    "name": "tapped bells",
+    "style": "math-rock",
+    "tempo": 126,
+    "file": "math-rock/tapped-bells.yaml",
+    "preview": "math-rock/tapped-bells.mp3"
+  },
+  {
+    "name": "broken clockwork",
+    "style": "idm",
+    "tempo": 132,
+    "file": "idm/broken-clockwork.yaml",
+    "preview": "idm/broken-clockwork.mp3"
+  },
+  {
+    "name": "drill zap",
+    "style": "idm",
+    "tempo": 150,
+    "file": "idm/drill-zap.yaml",
+    "preview": "idm/drill-zap.mp3"
+  },
+  {
+    "name": "glitch grains",
+    "style": "idm",
+    "tempo": 100,
+    "file": "idm/glitch-grains.yaml",
+    "preview": "idm/glitch-grains.mp3"
+  },
+  {
+    "name": "soft bit rain",
+    "style": "idm",
+    "tempo": 88,
+    "file": "idm/soft-bit-rain.yaml",
+    "preview": "idm/soft-bit-rain.mp3"
+  },
+  {
+    "name": "chopped break",
+    "style": "dnb",
+    "tempo": 174,
+    "file": "dnb/chopped-break.yaml",
+    "preview": "dnb/chopped-break.mp3"
+  },
+  {
+    "name": "liquid roller",
+    "style": "dnb",
+    "tempo": 174,
+    "file": "dnb/liquid-roller.yaml",
+    "preview": "dnb/liquid-roller.mp3"
+  },
+  {
+    "name": "neuro stab",
+    "style": "dnb",
+    "tempo": 172,
+    "file": "dnb/neuro-stab.yaml",
+    "preview": "dnb/neuro-stab.mp3"
+  },
+  {
+    "name": "juke boom",
+    "style": "footwork",
+    "tempo": 160,
+    "file": "footwork/juke-boom.yaml",
+    "preview": "footwork/juke-boom.mp3"
+  },
+  {
+    "name": "sub flutter",
+    "style": "footwork",
+    "tempo": 160,
+    "file": "footwork/sub-flutter.yaml",
+    "preview": "footwork/sub-flutter.mp3"
+  },
+  {
+    "name": "triplet toms",
+    "style": "footwork",
+    "tempo": 160,
+    "file": "footwork/triplet-toms.yaml",
+    "preview": "footwork/triplet-toms.mp3"
+  },
+  {
+    "name": "cinematic hall",
+    "style": "trip-hop",
+    "tempo": 76,
+    "file": "trip-hop/cinematic-hall.yaml",
+    "preview": "trip-hop/cinematic-hall.mp3"
+  },
+  {
+    "name": "dusty break",
+    "style": "trip-hop",
+    "tempo": 88,
+    "file": "trip-hop/dusty-break.yaml",
+    "preview": "trip-hop/dusty-break.mp3"
+  },
+  {
+    "name": "smoky plate",
+    "style": "trip-hop",
+    "tempo": 80,
+    "file": "trip-hop/smoky-plate.yaml",
+    "preview": "trip-hop/smoky-plate.mp3"
+  },
+  {
+    "name": "ambient percussion",
+    "style": "experimental",
+    "tempo": 70,
+    "file": "experimental/ambient-percussion.yaml",
+    "preview": "experimental/ambient-percussion.mp3"
+  },
+  {
+    "name": "free improv",
+    "style": "experimental",
+    "tempo": 90,
+    "file": "experimental/free-improv.yaml",
+    "preview": "experimental/free-improv.mp3"
+  },
+  {
+    "name": "gamelan metal",
+    "style": "experimental",
+    "tempo": 100,
+    "file": "experimental/gamelan-metal.yaml",
+    "preview": "experimental/gamelan-metal.mp3"
+  },
+  {
+    "name": "afrobeat drive",
+    "style": "afrobeat",
+    "tempo": 112,
+    "file": "afrobeat/afrobeat-drive.yaml",
+    "preview": "afrobeat/afrobeat-drive.mp3"
+  },
+  {
+    "name": "highlife bells",
+    "style": "afrobeat",
+    "tempo": 100,
+    "file": "afrobeat/highlife-bells.yaml",
+    "preview": "afrobeat/highlife-bells.mp3"
+  },
+  {
+    "name": "talking drum",
+    "style": "afrobeat",
+    "tempo": 104,
+    "file": "afrobeat/talking-drum.yaml",
+    "preview": "afrobeat/talking-drum.mp3"
+  }
+]

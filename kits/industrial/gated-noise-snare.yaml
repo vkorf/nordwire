@@ -1,0 +1,186 @@
+# Industrial kit: gated noise snare. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: gated noise snare
+style: industrial
+slot: E4
+tempo_bpm: 100
+channels:
+  1:  # kick: short punchy, tight for gate room
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A2
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 40
+    tone decay: 12
+    tone decay mode: E3
+    tone bend amount: 16
+    tone bend time: 5
+    tone level: 50
+    click type: P2
+    click level: 18
+    eq freq: 25
+    eq gain: 0
+    dist amount: 41
+    dist type: dr
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # gated snare: big noise cut off by gate decay
+    noise filter type: L2
+    noise filter freq: 40
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 24
+    noise decay mode: G
+    noise level: 50
+    tone wave: d1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 52
+    tone decay: 10
+    tone decay mode: P
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 34
+    click type: n1
+    click level: 22
+    eq freq: 28
+    eq gain: 3
+    dist amount: 50
+    dist type: dr
+    reverb amount: 28
+    delay amount: 0
+    pan: 0
+    level: 22
+    mono group: "off"
+  3:  # gated clap: wide band noise, gate decay
+    noise filter type: B2
+    noise filter freq: 32
+    noise filter res: 5
+    noise dyn filter: 0
+    noise decay: 18
+    noise decay mode: G
+    noise level: 46
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: n2
+    click level: 16
+    eq freq: 25
+    eq gain: 0
+    dist amount: 38
+    dist type: SA
+    reverb amount: 24
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  4:  # hat: tight dry tick
+    noise filter type: H2
+    noise filter freq: 44
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 36
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: H1
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist amount: 15
+    dist type: dr
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 42
+    mono group: "off"
+  5:  # gated tom: pitched drop with gate noise
+    noise filter type: L1
+    noise filter freq: 22
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 14
+    noise decay mode: G
+    noise level: 18
+    tone wave: d3
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 48
+    tone decay: 14
+    tone decay mode: P
+    tone bend amount: 14
+    tone bend time: 12
+    tone level: 44
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 38
+    dist type: dr
+    reverb amount: 26
+    delay amount: 0
+    pan: 0
+    level: 25
+    mono group: "off"
+  6:  # noise burst: white noise stab, gated
+    noise filter type: H3
+    noise filter freq: 26
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 20
+    noise decay mode: G
+    noise level: 50
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 44
+    dist type: SA
+    reverb amount: 30
+    delay amount: 10
+    pan: 0
+    level: 45
+    mono group: "off"
+kit:
+  reverb type: ha
+  reverb color: -4
+  delay rate: 60
+  delay feedback: 3

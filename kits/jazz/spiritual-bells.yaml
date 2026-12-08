@@ -1,0 +1,186 @@
+# Jazz kit: jazz spiritual bells gongs. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: jazz spiritual bells gongs
+style: jazz
+slot: E35
+tempo_bpm: 70
+channels:
+  1:  # gong: big low tam-tam, long swell tail
+    noise filter type: L1
+    noise filter freq: 22
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 36
+    noise decay mode: E1
+    noise level: 12
+    tone wave: C3
+    tone spectra: 70
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 50
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 36
+    click type: n1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 26
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  2:  # frame drum: low deep palm hit, earthy
+    noise filter type: L2
+    noise filter freq: 16
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 6
+    noise decay mode: E1
+    noise level: 6
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 46
+    tone decay: 22
+    tone decay mode: E1
+    tone bend amount: 8
+    tone bend time: 10
+    tone level: 40
+    click type: n3
+    click level: 5
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 16
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # temple bell: pure tuned bell, long ring
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P3
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 84
+    tone decay: 44
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 36
+    click type: H1
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 24
+    delay amount: 6
+    pan: 0
+    level: 32
+    mono group: "off"
+  4:  # chimes: bright FM wind chime shimmer
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F1
+    tone spectra: 45
+    tone freq: 22
+    tone dyn filter: 0
+    tone pitch: 100
+    tone decay: 40
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 26
+    click type: H2
+    click level: 4
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 28
+    delay amount: 10
+    pan: 0
+    level: 28
+    mono group: "off"
+  5:  # rattle: gourd shaker, soft and loose
+    noise filter type: H1
+    noise filter freq: 38
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 12
+    noise decay mode: E2
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: n1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 12
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  6:  # floor tom: deep ritual tom with slow bend
+    noise filter type: L2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d3
+    tone spectra: 0
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 42
+    tone decay: 34
+    tone decay mode: E1
+    tone bend amount: 9
+    tone bend time: 14
+    tone level: 40
+    click type: n1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 20
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+kit:
+  reverb type: st
+  reverb color: -1
+  delay rate: 40
+  delay feedback: 4

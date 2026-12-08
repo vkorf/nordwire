@@ -1,0 +1,185 @@
+# Noise rock kit: ring mod trash. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: ring mod trash
+style: noise-rock
+tempo_bpm: 120
+channels:
+  1:  # kick: bending skin, a hint of ring mod
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 31
+    tone decay: 20
+    tone decay mode: E2
+    tone bend amount: 16
+    tone bend time: 7
+    tone level: 44
+    click type: P1
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 14
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # snare: ring-modulated noise
+    noise filter type: B2
+    noise filter freq: 30
+    noise filter res: 6
+    noise dyn filter: 0
+    noise decay: 14
+    noise decay mode: E1
+    noise level: 36
+    tone wave: r1
+    tone spectra: 50
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 64
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 40
+    click type: n2
+    click level: 12
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 30
+    reverb amount: 16
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # clang hat: short inharmonic hit
+    noise filter type: H2
+    noise filter freq: 44
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 26
+    tone wave: r2
+    tone spectra: 70
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 100
+    tone decay: 3
+    tone decay mode: E3
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 26
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 20
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "on"
+  4:  # bent bar: metal that bends up
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: r2
+    tone spectra: 55
+    tone freq: 30
+    tone dyn filter: 0
+    tone pitch: 72
+    tone decay: 20
+    tone decay mode: E1
+    tone bend amount: -6
+    tone bend time: 20
+    tone level: 32
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 26
+    reverb amount: 20
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  5:  # detuned crash
+    noise filter type: H1
+    noise filter freq: 32
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 28
+    noise decay mode: E1
+    noise level: 20
+    tone wave: C2
+    tone spectra: 85
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 78
+    tone decay: 34
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 28
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 18
+    reverb amount: 18
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  6:  # short scream: resonant FM shriek
+    noise filter type: B1
+    noise filter freq: 40
+    noise filter res: 20
+    noise dyn filter: 9
+    noise decay: 6
+    noise decay mode: E3
+    noise level: 26
+    tone wave: F4
+    tone spectra: 77
+    tone freq: 40
+    tone dyn filter: 0
+    tone pitch: 90
+    tone decay: 6
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 24
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: rn
+    dist amount: 24
+    reverb amount: 0
+    delay amount: 14
+    pan: 0
+    level: 28
+    mono group: "off"
+kit:
+  reverb type: r2
+  reverb color: 1
+  delay rate: 74
+  delay feedback: 5

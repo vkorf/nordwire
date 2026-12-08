@@ -1,0 +1,186 @@
+# Industrial kit: scrap metal. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: scrap metal
+style: industrial
+slot: E2
+tempo_bpm: 96
+channels:
+  1:  # scrap kick: boomy sheet-metal thud
+    noise filter type: L1
+    noise filter freq: 16
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 6
+    noise decay mode: E1
+    noise level: 14
+    tone wave: d5
+    tone spectra: 30
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 38
+    tone decay: 20
+    tone decay mode: E2
+    tone bend amount: 14
+    tone bend time: 9
+    tone level: 48
+    click type: C1
+    click level: 18
+    eq freq: 25
+    eq gain: 0
+    dist amount: 44
+    dist type: dr
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  2:  # sheet metal hit: struck plate, bright and ringing
+    noise filter type: B2
+    noise filter freq: 36
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E1
+    noise level: 34
+    tone wave: C3
+    tone spectra: 62
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 70
+    tone decay: 26
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 50
+    click type: H1
+    click level: 34
+    eq freq: 36
+    eq gain: 4
+    dist amount: 31
+    dist type: rn
+    reverb amount: 18
+    delay amount: 6
+    pan: 0
+    level: 50
+    mono group: "off"
+  3:  # clanging pipe: tuned metal ring
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 55
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 76
+    tone decay: 30
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 42
+    click type: P3
+    click level: 24
+    eq freq: 25
+    eq gain: 0
+    dist amount: 25
+    dist type: dr
+    reverb amount: 20
+    delay amount: 14
+    pan: 0
+    level: 24
+    mono group: "off"
+  4:  # rattle: short scraping noise burst
+    noise filter type: B1
+    noise filter freq: 40
+    noise filter res: 9
+    noise dyn filter: 0
+    noise decay: 7
+    noise decay mode: E3
+    noise level: 42
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: n3
+    click level: 22
+    eq freq: 25
+    eq gain: 0
+    dist amount: 38
+    dist type: SA
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 46
+    mono group: "off"
+  5:  # junk tom: dull oil drum
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: H3
+    tone spectra: 40
+    tone freq: 28
+    tone dyn filter: 0
+    tone pitch: 52
+    tone decay: 18
+    tone decay mode: E1
+    tone bend amount: 8
+    tone bend time: 12
+    tone level: 42
+    click type: P1
+    click level: 16
+    eq freq: 25
+    eq gain: 0
+    dist amount: 36
+    dist type: dr
+    reverb amount: 22
+    delay amount: 8
+    pan: 0
+    level: 24
+    mono group: "off"
+  6:  # scrape: long dragging FM metal wash
+    noise filter type: H2
+    noise filter freq: 30
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 24
+    noise decay mode: E1
+    noise level: 20
+    tone wave: F2
+    tone spectra: 70
+    tone freq: 40
+    tone dyn filter: 0
+    tone pitch: 88
+    tone decay: 36
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 26
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 41
+    dist type: rn
+    reverb amount: 32
+    delay amount: 24
+    pan: 0
+    level: 50
+    mono group: "off"
+kit:
+  reverb type: r2
+  reverb color: -1
+  delay rate: 52
+  delay feedback: 7

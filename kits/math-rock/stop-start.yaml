@@ -1,0 +1,185 @@
+# Math rock kit: stop start. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: stop start
+style: math-rock
+tempo_bpm: 160
+channels:
+  1:  # kick: short analog thud
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 40
+    tone decay: 8
+    tone decay mode: P
+    tone bend amount: 12
+    tone bend time: 3
+    tone level: 44
+    click type: P2
+    click level: 18
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # snare: snappy, very short
+    noise filter type: B2
+    noise filter freq: 38
+    noise filter res: 6
+    noise dyn filter: 0
+    noise decay: 7
+    noise decay mode: E3
+    noise level: 38
+    tone wave: t1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 66
+    tone decay: 5
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 32
+    click type: n2
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 4
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # hat: tight, chokes the crash
+    noise filter type: H3
+    noise filter freq: 44
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 2
+    noise decay mode: E3
+    noise level: 32
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H3
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "on"
+  4:  # crash: cut short by the hat
+    noise filter type: H2
+    noise filter freq: 36
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 20
+    noise decay mode: E2
+    noise level: 26
+    tone wave: C2
+    tone spectra: 64
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 88
+    tone decay: 24
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 28
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "on"
+  5:  # high tom: short skin
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d5
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 62
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 4
+    tone bend time: 4
+    tone level: 38
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  6:  # woodblock: dry accent
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 84
+    tone decay: 3
+    tone decay mode: E3
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P3
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+kit:
+  reverb type: ti
+  reverb color: 2
+  delay rate: 76
+  delay feedback: 1

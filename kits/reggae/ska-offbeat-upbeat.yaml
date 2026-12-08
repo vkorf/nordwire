@@ -1,0 +1,186 @@
+# Reggae kit: ska offbeat upbeat. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: ska offbeat upbeat
+style: reggae
+slot: E49
+tempo_bpm: 160
+channels:
+  1:  # kick: dry fast kick on every beat, punchy
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 44
+    tone decay: 12
+    tone decay mode: E2
+    tone bend amount: 14
+    tone bend time: 5
+    tone level: 48
+    click type: P1
+    click level: 18
+    eq freq: 11
+    eq gain: 2
+    dist type: dr
+    dist amount: 0
+    reverb amount: 1
+    delay amount: 0
+    pan: 0
+    level: 46
+    mono group: "off"
+  2:  # snare: bright cracking snare, short room
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 40
+    tone wave: A3
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 8
+    tone decay mode: E2
+    tone bend amount: 6
+    tone bend time: 5
+    tone level: 34
+    click type: n2
+    click level: 18
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 46
+    mono group: "off"
+  3:  # closed hat: fast tick hat
+    noise filter type: H2
+    noise filter freq: 43
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 36
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 15
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: H2
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: -4
+    level: 33
+    mono group: "off"
+  4:  # open hat: offbeat open hat, bright
+    noise filter type: H3
+    noise filter freq: 42
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 14
+    noise decay mode: E2
+    noise level: 34
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 15
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 4
+    delay amount: 0
+    pan: 4
+    level: 32
+    mono group: "off"
+  5:  # rack tom: tight high tom for fills
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d2
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 66
+    tone decay: 11
+    tone decay mode: E2
+    tone bend amount: 8
+    tone bend time: 5
+    tone level: 42
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 6
+    delay amount: 0
+    pan: -5
+    level: 40
+    mono group: "off"
+  6:  # woodblock: dry click, a ska accent
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 86
+    tone decay: 3
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 36
+    click type: P3
+    click level: 20
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 3
+    delay amount: 0
+    pan: 6
+    level: 36
+    mono group: "off"
+kit:
+  reverb type: r1
+  reverb color: 0
+  delay rate: 55
+  delay feedback: 2

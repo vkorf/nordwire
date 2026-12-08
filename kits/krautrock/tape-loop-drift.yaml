@@ -1,0 +1,185 @@
+# Krautrock kit: tape loop drift. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: tape loop drift
+style: krautrock
+tempo_bpm: 96
+channels:
+  1:  # kick: loose skin, warm
+    noise filter type: L1
+    noise filter freq: 12
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E1
+    noise level: 8
+    tone wave: d6
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 37
+    tone decay: 20
+    tone decay mode: E1
+    tone bend amount: 6
+    tone bend time: 10
+    tone level: 42
+    click type: n1
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 12
+    delay amount: 6
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # snare: slack and driven, tape echo
+    noise filter type: B1
+    noise filter freq: 28
+    noise filter res: 3
+    noise dyn filter: 0
+    noise decay: 15
+    noise decay mode: E1
+    noise level: 30
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 56
+    tone decay: 12
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 12
+    reverb amount: 18
+    delay amount: 14
+    pan: 0
+    level: 38
+    mono group: "off"
+  3:  # shaker: soft linear hiss
+    noise filter type: B2
+    noise filter freq: 44
+    noise filter res: 3
+    noise dyn filter: 0
+    noise decay: 7
+    noise decay mode: L
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 10
+    pan: 0
+    level: 30
+    mono group: "off"
+  4:  # cowbell: dull, echoing
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P3
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 76
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P2
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 14
+    delay amount: 20
+    pan: 0
+    level: 30
+    mono group: "off"
+  5:  # hand drum: slapped skin
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d7
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 52
+    tone decay: 14
+    tone decay mode: E1
+    tone bend amount: 4
+    tone bend time: 6
+    tone level: 38
+    click type: n2
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 16
+    delay amount: 16
+    pan: 0
+    level: 34
+    mono group: "off"
+  6:  # woodblock: dry knock into the loop
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 72
+    tone decay: 4
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P3
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 24
+    pan: 0
+    level: 30
+    mono group: "off"
+kit:
+  reverb type: p4
+  reverb color: -4
+  delay rate: 30
+  delay feedback: 12

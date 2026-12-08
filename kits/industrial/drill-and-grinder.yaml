@@ -1,0 +1,186 @@
+# Industrial kit: drill and grinder. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: drill and grinder
+style: industrial
+slot: E7
+tempo_bpm: 110
+channels:
+  1:  # piston kick: tight low thump, noise puff
+    noise filter type: L1
+    noise filter freq: 14
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 14
+    tone wave: A2
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 38
+    tone decay: 14
+    tone decay mode: E2
+    tone bend amount: 15
+    tone bend time: 7
+    tone level: 48
+    click type: P1
+    click level: 16
+    eq freq: 25
+    eq gain: 0
+    dist amount: 49
+    dist type: dr
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+  2:  # drill: buzzing high FM, short burst
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F3
+    tone spectra: 85
+    tone freq: 46
+    tone dyn filter: 0
+    tone pitch: 90
+    tone decay: 18
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 36
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 46
+    dist type: rn
+    reverb amount: 8
+    delay amount: 10
+    pan: -4
+    level: 41
+    mono group: "off"
+  3:  # grinder: sparks of noise through resonant filter
+    noise filter type: B2
+    noise filter freq: 38
+    noise filter res: 12
+    noise dyn filter: 4
+    noise decay: 22
+    noise decay mode: E1
+    noise level: 42
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 50
+    dist type: dr
+    reverb amount: 10
+    delay amount: 0
+    pan: 4
+    level: 43
+    mono group: "off"
+  4:  # impact wrench: stuttering snare-ish crack
+    noise filter type: H2
+    noise filter freq: 34
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E1
+    noise level: 49
+    tone wave: d2
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 58
+    tone decay: 7
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 37
+    click type: n2
+    click level: 25
+    eq freq: 25
+    eq gain: 0
+    dist amount: 49
+    dist type: SA
+    reverb amount: 12
+    delay amount: 6
+    pan: 0
+    level: 50
+    mono group: "off"
+  5:  # rivet: sharp metal tick
+    noise filter type: H3
+    noise filter freq: 42
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 18
+    tone wave: t1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 84
+    tone decay: 4
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 34
+    click type: H3
+    click level: 30
+    eq freq: 25
+    eq gain: 0
+    dist amount: 28
+    dist type: dr
+    reverb amount: 0
+    delay amount: 8
+    pan: 6
+    level: 30
+    mono group: "off"
+  6:  # compressor: hissing air release
+    noise filter type: H1
+    noise filter freq: 28
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 26
+    noise decay mode: L
+    noise level: 34
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 23
+    dist type: dr
+    reverb amount: 16
+    delay amount: 12
+    pan: -6
+    level: 17
+    mono group: "off"
+kit:
+  reverb type: r1
+  reverb color: 0
+  delay rate: 66
+  delay feedback: 6

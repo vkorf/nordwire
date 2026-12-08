@@ -1,0 +1,59 @@
+# Nord Drum 3P parameters by CC, with the range the Nord shows on its display.
+# Source: CC numbers from the manual's MIDI CC list, ranges and meanings from the manual chapter
+# "Using the Nord Drum 3P".
+# This file is the single source; data/nord_drum_3p/params.json is generated from it by
+# scripts/export_params.py (a test keeps the two equal).
+#
+# scope: channel = acts on the focused channel (CC 70 sets focus); kit = whole drum kit.
+# display: [min, max] for numbers, or a list of the names the display shows, in order.
+# The CC value for a display position is ceil(index * 127 / (positions - 1)): that is how the Nord
+# itself sends CC 70 (channel focus 1-6 = 0, 26, 51, 77, 102, 127, measured 2026-12-07).
+# verified: true only when checked on the device by sound or by reading what the Nord sends.
+
+# Decay modes: the display shows E1, E2, E3, L, G (or P), then the dynamic decay numbers 0-50.
+# The CC mapping below spreads over six steps, the five modes and "dyn" for the dynamic decay range,
+# because that is what the kits were built and heard with (E2 = CC 26). Which CC values reach each
+# dynamic decay number is not verified, so "dyn" stands for the whole range.
+
+params:
+  # Noise part: white noise through a velocity-modulated multimode filter
+  noise filter type:  {cc: 15, scope: channel, display: [L1, L2, B1, B2, H1, H2, H3], about: "L = low pass 12/24 dB, B = band pass 6/12 dB, H = high pass 12/24 dB, H3 high pass high cut"}
+  noise filter freq:  {cc: 14, scope: channel, display: [0, 50], about: "noise filter cutoff"}
+  noise filter res:   {cc: 17, scope: channel, display: [0, 20], about: "noise filter resonance"}
+  noise dyn filter:   {cc: 16, scope: channel, display: [-9, 9], about: "velocity amount on the filter envelope; negative closes"}
+  noise decay:        {cc: 21, scope: channel, display: [0, 50], about: "noise length"}
+  noise decay mode:   {cc: 20, scope: channel, display: [E1, E2, E3, L, G, dyn], about: "E exponential, L linear, G gate, dyn = dynamic decay (decay at zero velocity), number not selectable yet"}
+  noise level:        {cc: 18, scope: channel, display: [0, 50], about: "noise part volume"}
+
+  # Tone part: the body of the sound
+  tone wave:          {cc: 46, scope: channel, display: [A1, A2, A3, A4, A5, A6, t1, t2, F1, F2, F3, F4, H1, H2, H3, H4, H5, H6, d1, d2, d3, d4, d5, d6, d7, P1, P2, P3, P4, C1, C2, C3, r1, r2], about: "A analog, t T-bridge, F FM, H harmonic resonance, d drum head, P tuned percussion, C cymbal, r ring mod. List order not verified"}
+  tone spectra:       {cc: 30, scope: channel, display: [0, 99], about: "stretches the wave's spectral parts; FM modulator frequency"}
+  tone freq:          {cc: 52, scope: channel, display: [0, 50], about: "harmonic content (FM amount on F waves)"}
+  tone dyn filter:    {cc: 53, scope: channel, display: [0, 9], about: "velocity amount on Freq. Range read from a garbled manual line, not verified"}
+  tone pitch:         {cc: 31, scope: channel, display: [0, 127], about: "pitch in semitones as a MIDI note number (69 = A440). CC 63 is the half-step LSB"}
+  tone decay:         {cc: 50, scope: channel, display: [0, 50], about: "tone length"}
+  tone decay mode:    {cc: 49, scope: channel, display: [E1, E2, E3, L, P, dyn], about: "E exponential, L linear, P punch, dyn = dynamic decay, number not selectable yet"}
+  tone bend amount:   {cc: 54, scope: channel, display: [-9, 50], about: "pitch bend by velocity; positive bends down. Range not verified"}
+  tone bend time:     {cc: 55, scope: channel, display: [0, 50], about: "how fast the bend reaches the pitch"}
+  tone level:         {cc: 19, scope: channel, display: [0, 50], about: "tone part volume"}
+
+  # Click part: transient at the start of the hit
+  click type:         {cc: 57, scope: channel, display: [n1, n2, n3, P1, P2, P3, H1, H2, H3, C1, C2, C3], about: "n noise, P pulse, H high-passed pulse, C chirpy"}
+  click level:        {cc: 56, scope: channel, display: [0, 50], about: "click volume"}
+
+  # EQ, mix and effect sends per channel
+  eq freq:            {cc: 25, scope: channel, display: [0, 50], about: "EQ band frequency (no effect when gain is 0)"}
+  eq gain:            {cc: 26, scope: channel, display: [-9, 9], about: "boost or cut up to 24 dB"}
+  dist amount:        {cc: 23, scope: channel, display: [0, 50], about: "distortion amount"}
+  dist type:          {cc: 24, scope: channel, display: [dr, SA, rn], about: "dr tube drive, SA sample-rate reduction, rn ring mod"}
+  reverb amount:      {cc: 48, scope: channel, display: [0, 50], about: "wet/dry: 25 = 50/50, 50 = only wet", verified: true}
+  delay amount:       {cc: 47, scope: channel, display: [0, 50], about: "delay wet level"}
+  pan:                {cc: 10, scope: channel, display: [-9, 9], about: "L9 .. C .. r9"}
+  level:              {cc: 7, scope: channel, display: [0, 50], about: "channel level (CH LEVEL)"}
+  mono group:         {cc: 59, scope: channel, display: ["off", "on"], about: "channels in one group choke each other"}
+
+  # Kit-wide effects
+  reverb type:        {cc: 12, scope: kit, display: [ti, r1, r2, p1, p2, p3, p4, st, ha], about: "tiled room, room 1-2, plate 1-4, stage, hall", verified: true}
+  reverb color:       {cc: 13, scope: kit, display: [-9, 9], about: "negative cuts highs, positive cuts lows"}
+  delay rate:         {cc: 44, scope: kit, display: [0, 99], about: "0 = 1.15 s .. 99 = 10 ms"}
+  delay feedback:     {cc: 45, scope: kit, display: [0, 20], about: "number of repeats"}

@@ -1,0 +1,185 @@
+# Noise rock kit: blown speaker. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: blown speaker
+style: noise-rock
+tempo_bpm: 150
+channels:
+  1:  # kick: skin through a tube drive
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d6
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 34
+    tone decay: 16
+    tone decay mode: P
+    tone bend amount: 12
+    tone bend time: 5
+    tone level: 46
+    click type: P2
+    click level: 20
+    eq freq: 8
+    eq gain: 3
+    dist type: dr
+    dist amount: 42
+    reverb amount: 6
+    delay amount: 0
+    pan: 0
+    level: 38
+    mono group: "off"
+  2:  # snare: overdriven noise crack
+    noise filter type: B2
+    noise filter freq: 34
+    noise filter res: 4
+    noise dyn filter: 0
+    noise decay: 18
+    noise decay mode: E1
+    noise level: 44
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 30
+    click type: n3
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 46
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  3:  # trash hat: driven, dense metal
+    noise filter type: H2
+    noise filter freq: 40
+    noise filter res: 6
+    noise dyn filter: 0
+    noise decay: 6
+    noise decay mode: E2
+    noise level: 32
+    tone wave: C3
+    tone spectra: 80
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 96
+    tone decay: 5
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 20
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 30
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 30
+    mono group: "off"
+  4:  # crash: distorted wash
+    noise filter type: H1
+    noise filter freq: 34
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 30
+    noise decay mode: E1
+    noise level: 26
+    tone wave: C1
+    tone spectra: 70
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 82
+    tone decay: 36
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 28
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 36
+    reverb amount: 14
+    delay amount: 0
+    pan: 0
+    level: 32
+    mono group: "off"
+  5:  # floor tom: fuzzed low skin
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d5
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 42
+    tone decay: 22
+    tone decay mode: E1
+    tone bend amount: 6
+    tone bend time: 8
+    tone level: 44
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 38
+    reverb amount: 10
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  6:  # feedback squeal: resonant whistle
+    noise filter type: B2
+    noise filter freq: 46
+    noise filter res: 19
+    noise dyn filter: 0
+    noise decay: 20
+    noise decay mode: L
+    noise level: 24
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 98
+    tone decay: 20
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 14
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 30
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 24
+    mono group: "off"
+kit:
+  reverb type: st
+  reverb color: -1
+  delay rate: 70
+  delay feedback: 3

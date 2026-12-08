@@ -1,0 +1,199 @@
+{
+ "name": "slow break",
+ "style": "trip-hop",
+ "tempo": 88,
+ "length": 32,
+ "notes": "Slow, heavy break: pad 1 kick with a late push, pad 2 snare on 2 and 4, pad 3 eighths, pads 4 and 5 ghosts, pad 6 an accent on the first beat.",
+ "hits": [
+  {
+   "step": 0,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 0,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 0,
+   "pad": 6,
+   "velocity": 120
+  },
+  {
+   "step": 2,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 2,
+   "pad": 4,
+   "velocity": 50
+  },
+  {
+   "step": 4,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 4,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 6,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 7,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 7,
+   "pad": 5,
+   "velocity": 50
+  },
+  {
+   "step": 8,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 8,
+   "pad": 4,
+   "velocity": 50
+  },
+  {
+   "step": 10,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 10,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 12,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 12,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 14,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 16,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 16,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 18,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 18,
+   "pad": 5,
+   "velocity": 50
+  },
+  {
+   "step": 20,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 20,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 22,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 22,
+   "pad": 4,
+   "velocity": 50
+  },
+  {
+   "step": 23,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 24,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 24,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 5,
+   "velocity": 50
+  },
+  {
+   "step": 28,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 28,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 28,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 28,
+   "pad": 4,
+   "velocity": 50
+  },
+  {
+   "step": 30,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 31,
+   "pad": 2,
+   "velocity": 50
+  },
+  {
+   "step": 31,
+   "pad": 3,
+   "velocity": 96
+  }
+ ]
+}

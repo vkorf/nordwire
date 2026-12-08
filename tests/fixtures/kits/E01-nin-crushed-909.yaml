@@ -1,0 +1,184 @@
+# Industrial kit E1: industrial crushed 909. Built over a loaded kit; nothing is stored until STORE KIT.
+name: industrial crushed 909
+slot: E1
+tempo_bpm: 118
+channels:
+  1:  # kick: hard 909 thump, pulse click, heavy tube drive
+    noise filter type: H1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 36
+    tone decay: 18
+    tone decay mode: E2
+    tone bend amount: 18
+    tone bend time: 6
+    tone level: 50
+    click type: P2
+    click level: 22
+    eq freq: 8
+    eq gain: 3
+    dist amount: 50
+    dist type: dr
+    reverb amount: 2
+    delay amount: 0
+    pan: 0
+    level: 31
+    mono group: "off"
+  2:  # snare: noise burst crushed by sample-rate reduction
+    noise filter type: B2
+    noise filter freq: 28
+    noise filter res: 4
+    noise dyn filter: 0
+    noise decay: 16
+    noise decay mode: E1
+    noise level: 50
+    tone wave: d2
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 55
+    tone decay: 9
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 50
+    click type: n1
+    click level: 50
+    eq freq: 30
+    eq gain: 3
+    dist amount: 50
+    dist type: SA
+    reverb amount: 10
+    delay amount: 4
+    pan: 0
+    level: 50
+    mono group: "off"
+  3:  # clap: tight band-passed noise, bitcrushed
+    noise filter type: B1
+    noise filter freq: 34
+    noise filter res: 7
+    noise dyn filter: 0
+    noise decay: 12
+    noise decay mode: E1
+    noise level: 50
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: n2
+    click level: 27
+    eq freq: 25
+    eq gain: 0
+    dist amount: 50
+    dist type: SA
+    reverb amount: 14
+    delay amount: 8
+    pan: 0
+    level: 49
+    mono group: "off"
+  4:  # closed hat: dry high-passed noise, harsh
+    noise filter type: H2
+    noise filter freq: 42
+    noise filter res: 3
+    noise dyn filter: 0
+    noise decay: 4
+    noise decay mode: E3
+    noise level: 38
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 10
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: H2
+    click level: 10
+    eq freq: 44
+    eq gain: 3
+    dist amount: 31
+    dist type: dr
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 35
+    mono group: "off"
+  5:  # open hat: longer metal noise with ring
+    noise filter type: H3
+    noise filter freq: 38
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 17
+    noise decay mode: E1
+    noise level: 34
+    tone wave: C1
+    tone spectra: 70
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 84
+    tone decay: 14
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 14
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist amount: 33
+    dist type: rn
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 41
+    mono group: "off"
+  6:  # tom: low detuned drum head, driven
+    noise filter type: L2
+    noise filter freq: 14
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 6
+    tone wave: d4
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 45
+    tone decay: 22
+    tone decay mode: E2
+    tone bend amount: 12
+    tone bend time: 14
+    tone level: 44
+    click type: P1
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist amount: 49
+    dist type: dr
+    reverb amount: 14
+    delay amount: 6
+    pan: 0
+    level: 24
+    mono group: "off"
+kit:
+  reverb type: p2
+  reverb color: -2
+  delay rate: 70
+  delay feedback: 5

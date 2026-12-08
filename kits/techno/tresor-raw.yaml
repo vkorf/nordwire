@@ -1,0 +1,186 @@
+# Techno kit: tresor raw. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: tresor raw
+style: techno
+slot: E12
+tempo_bpm: 138
+channels:
+  1:  # kick: punchy 909-ish, hard click, driven
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 40
+    tone decay: 18
+    tone decay mode: E2
+    tone bend amount: 28
+    tone bend time: 5
+    tone level: 50
+    click type: P2
+    click level: 22
+    eq freq: 14
+    eq gain: 2
+    dist type: dr
+    dist amount: 30
+    reverb amount: 3
+    delay amount: 0
+    pan: 0
+    level: 49
+    mono group: "off"
+  2:  # clap: dry crunchy noise, room tail
+    noise filter type: B1
+    noise filter freq: 32
+    noise filter res: 8
+    noise dyn filter: 0
+    noise decay: 11
+    noise decay mode: E1
+    noise level: 46
+    tone wave: t2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 58
+    tone decay: 4
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 10
+    click type: n2
+    click level: 16
+    eq freq: 34
+    eq gain: 3
+    dist type: SA
+    dist amount: 18
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 48
+    mono group: "off"
+  3:  # closed hat: bright 909 tick
+    noise filter type: H2
+    noise filter freq: 46
+    noise filter res: 4
+    noise dyn filter: 0
+    noise decay: 2
+    noise decay mode: E3
+    noise level: 47
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H1
+    click level: 17
+    eq freq: 46
+    eq gain: 3
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: -3
+    level: 50
+    mono group: "on"
+  4:  # open hat: sizzling noise, choked by closed hat
+    noise filter type: H1
+    noise filter freq: 40
+    noise filter res: 3
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E2
+    noise level: 36
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: H3
+    click level: 4
+    eq freq: 44
+    eq gain: 2
+    dist type: dr
+    dist amount: 0
+    reverb amount: 4
+    delay amount: 0
+    pan: 3
+    level: 34
+    mono group: "on"
+  5:  # acid tom: pitched drum head with bend
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 50
+    tone decay: 14
+    tone decay mode: E2
+    tone bend amount: 20
+    tone bend time: 12
+    tone level: 44
+    click type: P1
+    click level: 8
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 16
+    reverb amount: 8
+    delay amount: 0
+    pan: -5
+    level: 35
+    mono group: "off"
+  6:  # rim and metal ping: tuned percussion
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 30
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 84
+    tone decay: 6
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 36
+    click type: C2
+    click level: 12
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 10
+    reverb amount: 8
+    delay amount: 14
+    pan: 5
+    level: 34
+    mono group: "off"
+kit:
+  reverb type: r2
+  reverb color: 1
+  delay rate: 52
+  delay feedback: 5

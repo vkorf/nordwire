@@ -1,0 +1,185 @@
+# IDM kit: broken clockwork. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: broken clockwork
+style: idm
+tempo_bpm: 132
+channels:
+  1:  # kick: short punch
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: d4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 40
+    tone decay: 8
+    tone decay mode: P
+    tone bend amount: 10
+    tone bend time: 3
+    tone level: 42
+    click type: P2
+    click level: 16
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  2:  # snare: dry noise and a wooden knock
+    noise filter type: H1
+    noise filter freq: 38
+    noise filter res: 4
+    noise dyn filter: 0
+    noise decay: 8
+    noise decay mode: E3
+    noise level: 34
+    tone wave: P2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 67
+    tone decay: 4
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 26
+    click type: C2
+    click level: 12
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  3:  # escapement tick: tiny metal
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P4
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 108
+    tone decay: 1
+    tone decay mode: E3
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 32
+    click type: H3
+    click level: 12
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  4:  # gear knock: woodblock into the delay
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 79
+    tone decay: 3
+    tone decay mode: E3
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 18
+    pan: 0
+    level: 30
+    mono group: "off"
+  5:  # spring: FM boing with a bend
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F2
+    tone spectra: 70
+    tone freq: 26
+    tone dyn filter: 0
+    tone pitch: 72
+    tone decay: 6
+    tone decay mode: E2
+    tone bend amount: 20
+    tone bend time: 14
+    tone level: 30
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 10
+    delay amount: 20
+    pan: 0
+    level: 30
+    mono group: "off"
+  6:  # chime: small FM bell
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F1
+    tone spectra: 34
+    tone freq: 16
+    tone dyn filter: 0
+    tone pitch: 91
+    tone decay: 18
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 28
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 20
+    delay amount: 22
+    pan: 0
+    level: 26
+    mono group: "off"
+kit:
+  reverb type: p1
+  reverb color: 1
+  delay rate: 62
+  delay feedback: 6

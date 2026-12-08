@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.ag/
+.claude/
+.env
+.DS_Store
+recordings/
+nordwire.yaml
+*.wav

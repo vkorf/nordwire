@@ -1,0 +1,50 @@
+{
+ "A1": {
+  "result": {
+   "kit": "A1",
+   "bank_lsb": 0,
+   "program": 0
+  },
+  "messages": [
+   "B9 00 00",
+   "B9 20 00",
+   "C9 00"
+  ]
+ },
+ "E1": {
+  "result": {
+   "kit": "E1",
+   "bank_lsb": 4,
+   "program": 0
+  },
+  "messages": [
+   "B9 00 00",
+   "B9 20 04",
+   "C9 00"
+  ]
+ },
+ "E10": {
+  "result": {
+   "kit": "E10",
+   "bank_lsb": 4,
+   "program": 9
+  },
+  "messages": [
+   "B9 00 00",
+   "B9 20 04",
+   "C9 09"
+  ]
+ },
+ "H50": {
+  "result": {
+   "kit": "H50",
+   "bank_lsb": 7,
+   "program": 49
+  },
+  "messages": [
+   "B9 00 00",
+   "B9 20 07",
+   "C9 31"
+  ]
+ }
+}

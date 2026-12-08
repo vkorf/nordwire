@@ -1,0 +1,185 @@
+# IDM kit: glitch grains. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: glitch grains
+style: idm
+tempo_bpm: 100
+channels:
+  1:  # sub kick: sine with a fast drop
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 28
+    tone decay: 14
+    tone decay mode: E2
+    tone bend amount: 22
+    tone bend time: 4
+    tone level: 46
+    click type: C1
+    click level: 10
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 42
+    mono group: "off"
+  2:  # snap: crushed noise and click
+    noise filter type: B2
+    noise filter freq: 40
+    noise filter res: 8
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E3
+    noise level: 38
+    tone wave: t2
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 70
+    tone decay: 3
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 22
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 40
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 36
+    mono group: "off"
+  3:  # micro tick: chirp and air
+    noise filter type: H3
+    noise filter freq: 46
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 1
+    noise decay mode: E3
+    noise level: 20
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 110
+    tone decay: 0
+    tone decay mode: E3
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 20
+    click type: C3
+    click level: 30
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  4:  # comb blip: FM grain into a 10 ms delay
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 5
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F1
+    tone spectra: 22
+    tone freq: 30
+    tone dyn filter: 0
+    tone pitch: 84
+    tone decay: 2
+    tone decay mode: E3
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 34
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 30
+    pan: 0
+    level: 30
+    mono group: "off"
+  5:  # bit zap: resonant filter snap, crushed
+    noise filter type: L1
+    noise filter freq: 20
+    noise filter res: 18
+    noise dyn filter: 9
+    noise decay: 4
+    noise decay mode: E3
+    noise level: 30
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 34
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 28
+    mono group: "off"
+  6:  # click burst: chirp and gated noise
+    noise filter type: B1
+    noise filter freq: 46
+    noise filter res: 4
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: G
+    noise level: 20
+    tone wave: A1
+    tone spectra: 0
+    tone freq: 0
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 10
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 0
+    tone level: 0
+    click type: C2
+    click level: 36
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 0
+    delay amount: 24
+    pan: 0
+    level: 28
+    mono group: "off"
+kit:
+  reverb type: r1
+  reverb color: 0
+  delay rate: 94
+  delay feedback: 9

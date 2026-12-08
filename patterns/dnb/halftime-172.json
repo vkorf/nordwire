@@ -1,0 +1,259 @@
+{
+ "name": "halftime",
+ "style": "dnb",
+ "tempo": 172,
+ "length": 32,
+ "notes": "Halftime: pad 2 snare on beat 3 only, pad 1 kick syncopated, pad 3 sixteenth hats, pads 4 to 6 growl, sweep and stab.",
+ "hits": [
+  {
+   "step": 0,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 0,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 0,
+   "pad": 5,
+   "velocity": 120
+  },
+  {
+   "step": 1,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 2,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 2,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 3,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 4,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 5,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 6,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 6,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 7,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 8,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 8,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 9,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 10,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 10,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 10,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 11,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 12,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 13,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 14,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 14,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 15,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 16,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 16,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 17,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 18,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 18,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 19,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 19,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 20,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 21,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 22,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 22,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 23,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 24,
+   "pad": 2,
+   "velocity": 120
+  },
+  {
+   "step": 24,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 25,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 26,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 26,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 27,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 28,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 28,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 29,
+   "pad": 3,
+   "velocity": 50
+  },
+  {
+   "step": 29,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 30,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 30,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 30,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 31,
+   "pad": 3,
+   "velocity": 50
+  }
+ ]
+}

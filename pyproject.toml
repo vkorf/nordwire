@@ -1,0 +1,68 @@
+[project]
+name = "nordwire"
+version = "0.1.0"
+description = "The Nord Drum 3P, from code: kits as text files, a sequencer, audition and pad balance, a kit library, Python library, CLI and MCP server"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+keywords = ["nord-drum", "nord-drum-3p", "clavia", "drum-synth", "midi", "mcp", "mcp-server", "sequencer", "drum-kit", "sysex", "synthesizer", "ai-music"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Sound/Audio :: MIDI",
+]
+dependencies = [
+    "mido>=1.3",
+    "python-rtmidi>=1.5",
+    "pyyaml>=6.0",
+    "mcp>=2.3,<3",
+]
+
+[project.optional-dependencies]
+audio = [
+    "numpy>=2.0",
+    "sounddevice>=0.5",
+    "soundfile>=0.12",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "numpy>=2.0", "soundfile>=0.12"]
+
+[project.urls]
+Homepage = "https://nordwire.korf.us"
+Repository = "https://github.com/vkorf/nordwire"
+Issues = "https://github.com/vkorf/nordwire/issues"
+Changelog = "https://github.com/vkorf/nordwire/blob/main/CHANGELOG.md"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+nordwire = "nordwire.cli:main"
+nordwire-mcp = "nordwire.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+# The wheel carries the parameter table, schemas, kits (no MP3 previews) and the kit design guide under
+# nordwire/_data/, so an install from a wheel works outside a clone (see src/nordwire/resources.py).
+only-include = ["src/nordwire", "data/nord_drum_3p", "schema", "kits", "docs/KIT_DESIGN.md"]
+exclude = ["*.mp3"]
+
+[tool.hatch.build.targets.wheel.sources]
+"src" = ""
+"data" = "nordwire/_data/data"
+"schema" = "nordwire/_data/schema"
+"kits" = "nordwire/_data/kits"
+"docs" = "nordwire/_data/docs"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

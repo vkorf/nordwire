@@ -1,0 +1,299 @@
+{
+ "name": "bell twelve",
+ "style": "afrobeat",
+ "tempo": 100,
+ "length": 24,
+ "notes": "Two bars of 12 steps (a 12/8 feel): pad 3 plays the standard bell pattern, pad 4 the low bell, pad 1 kick, pads 2 and 5 congas, pad 6 shaker on every step.",
+ "hits": [
+  {
+   "step": 0,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 0,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 0,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 1,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 1,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 2,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 2,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 3,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 3,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 4,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 4,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 5,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 5,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 6,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 6,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 6,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 6,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 7,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 7,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 8,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 9,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 9,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 9,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 9,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 10,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 11,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 11,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 12,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 12,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 12,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 12,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 13,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 13,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 14,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 14,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 15,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 15,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 16,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 16,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 17,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 17,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 18,
+   "pad": 1,
+   "velocity": 120
+  },
+  {
+   "step": 18,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 18,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 18,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 19,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 19,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 20,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 21,
+   "pad": 1,
+   "velocity": 96
+  },
+  {
+   "step": 21,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 21,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 21,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 21,
+   "pad": 6,
+   "velocity": 50
+  },
+  {
+   "step": 22,
+   "pad": 5,
+   "velocity": 96
+  },
+  {
+   "step": 22,
+   "pad": 6,
+   "velocity": 96
+  },
+  {
+   "step": 23,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 23,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 23,
+   "pad": 6,
+   "velocity": 50
+  }
+ ]
+}

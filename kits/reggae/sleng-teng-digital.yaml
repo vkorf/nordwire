@@ -1,0 +1,186 @@
+# Reggae kit: sleng teng digital. Display values per Nord channel 1-6, then kit-wide effects.
+# Applying it edits the kit loaded on the Nord; STORE KIT on the Nord keeps it in a slot.
+name: sleng teng digital
+style: reggae
+slot: E46
+tempo_bpm: 100
+channels:
+  1:  # digital kick: tight bit-reduced 808 thump
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 36
+    tone decay: 22
+    tone decay mode: E2
+    tone bend amount: 20
+    tone bend time: 6
+    tone level: 50
+    click type: P1
+    click level: 12
+    eq freq: 8
+    eq gain: 3
+    dist type: SA
+    dist amount: 10
+    reverb amount: 2
+    delay amount: 0
+    pan: 0
+    level: 47
+    mono group: "off"
+  2:  # digital snare: crushed clap-snare, hard and dry
+    noise filter type: H1
+    noise filter freq: 27
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 11
+    noise decay mode: E1
+    noise level: 42
+    tone wave: A4
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 62
+    tone decay: 7
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 26
+    click type: n3
+    click level: 16
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 22
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 46
+    mono group: "off"
+  3:  # hat: tinny sample-rate-reduced hat
+    noise filter type: H3
+    noise filter freq: 45
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 3
+    noise decay mode: E3
+    noise level: 34
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 60
+    tone decay: 15
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 0
+    click type: H2
+    click level: 6
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 14
+    reverb amount: 0
+    delay amount: 0
+    pan: 0
+    level: 31
+    mono group: "off"
+  4:  # cowbell: FM cowbell-ish ping
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: F1
+    tone spectra: 60
+    tone freq: 30
+    tone dyn filter: 0
+    tone pitch: 76
+    tone decay: 8
+    tone decay mode: E1
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 36
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 8
+    reverb amount: 6
+    delay amount: 6
+    pan: 0
+    level: 34
+    mono group: "off"
+  5:  # 808 tom: pitched sine tom with long glide
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: A1
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 52
+    tone decay: 26
+    tone decay mode: E2
+    tone bend amount: 24
+    tone bend time: 14
+    tone level: 44
+    click type: P1
+    click level: 0
+    eq freq: 25
+    eq gain: 0
+    dist type: dr
+    dist amount: 0
+    reverb amount: 8
+    delay amount: 0
+    pan: 0
+    level: 40
+    mono group: "off"
+  6:  # clave: short bright blip for the riddim
+    noise filter type: L1
+    noise filter freq: 25
+    noise filter res: 0
+    noise dyn filter: 0
+    noise decay: 10
+    noise decay mode: E1
+    noise level: 0
+    tone wave: P3
+    tone spectra: 40
+    tone freq: 20
+    tone dyn filter: 0
+    tone pitch: 88
+    tone decay: 3
+    tone decay mode: E2
+    tone bend amount: 0
+    tone bend time: 10
+    tone level: 36
+    click type: P3
+    click level: 14
+    eq freq: 25
+    eq gain: 0
+    dist type: SA
+    dist amount: 6
+    reverb amount: 4
+    delay amount: 0
+    pan: 0
+    level: 34
+    mono group: "off"
+kit:
+  reverb type: r1
+  reverb color: 1
+  delay rate: 50
+  delay feedback: 4

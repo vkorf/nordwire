@@ -1,0 +1,90 @@
+{
+ "name": "swing ride",
+ "style": "jazz",
+ "tempo": 140,
+ "length": 16,
+ "notes": "Pad 3 ride: ding, ding-da, ding, the swung eighths pushed 4 ticks (triplet feel). Pad 4 hi-hat foot on 2 and 4, pad 1 feathered kick on every beat, pad 2 snare comping with ghosts that play half the time.",
+ "hits": [
+  {
+   "step": 0,
+   "pad": 1,
+   "velocity": 50
+  },
+  {
+   "step": 0,
+   "pad": 3,
+   "velocity": 120
+  },
+  {
+   "step": 4,
+   "pad": 1,
+   "velocity": 50
+  },
+  {
+   "step": 4,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 4,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 6,
+   "pad": 2,
+   "velocity": 45,
+   "probability": 0.5,
+   "micro": 4
+  },
+  {
+   "step": 6,
+   "pad": 3,
+   "velocity": 96,
+   "micro": 4
+  },
+  {
+   "step": 8,
+   "pad": 1,
+   "velocity": 50
+  },
+  {
+   "step": 8,
+   "pad": 3,
+   "velocity": 120
+  },
+  {
+   "step": 11,
+   "pad": 2,
+   "velocity": 96
+  },
+  {
+   "step": 12,
+   "pad": 1,
+   "velocity": 50
+  },
+  {
+   "step": 12,
+   "pad": 3,
+   "velocity": 96
+  },
+  {
+   "step": 12,
+   "pad": 4,
+   "velocity": 96
+  },
+  {
+   "step": 14,
+   "pad": 2,
+   "velocity": 45,
+   "probability": 0.5,
+   "micro": 4
+  },
+  {
+   "step": 14,
+   "pad": 3,
+   "velocity": 96,
+   "micro": 4
+  }
+ ]
+}
