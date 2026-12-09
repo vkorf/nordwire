@@ -8,6 +8,7 @@
   <img alt="MCP" src="https://img.shields.io/badge/MCP-server-0a5cff?style=flat-square&labelColor=141414">
   <img alt="kits" src="https://img.shields.io/badge/kits-83-ffe600?style=flat-square&labelColor=141414">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-ffffe0?style=flat-square&labelColor=141414">
+  <a href="https://glama.ai/mcp/servers/vkorf/nordwire"><img alt="nordwire MCP server on Glama" src="https://glama.ai/mcp/servers/vkorf/nordwire/badges/score.svg"></a>
 </p>
 
 <p align="center"><b>The Nord Drum 3P, from code.</b></p>
