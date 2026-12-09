@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- README: Glama listing and badge in the MCP server section.
+
 ## 0.1.1 (2026-12-08)
 
 - **On PyPI.** `uv tool install nordwire` or `pip install nordwire`; kits, schemas and the parameter table come

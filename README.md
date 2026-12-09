@@ -238,6 +238,13 @@ From a clone instead: `"command": "uv"`, `"args": ["--directory", "/path/to/nord
 If the app cannot find `uvx` or `uv`, put its full path in `command` (`which uv` on macOS and Linux, `where uv` on
 Windows).
 
+### Glama
+
+nordwire is listed on [Glama](https://glama.ai/mcp/servers/vkorf/nordwire). There you can browse its tools and quality
+score, and try the server online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
+[![nordwire MCP server](https://glama.ai/mcp/servers/vkorf/nordwire/badges/card.svg)](https://glama.ai/mcp/servers/vkorf/nordwire)
+
 ### Other MCP clients
 
 Any client that launches stdio servers works: `uvx nordwire mcp`, `uv --directory /path/to/nordwire run nordwire-mcp`, or the
