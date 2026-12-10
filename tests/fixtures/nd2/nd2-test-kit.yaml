@@ -1,0 +1,27 @@
+# Nord Drum 2 test kit: values that exercise measured wave CCs, the pitch LSB, lists and signed ranges.
+name: nd2 test kit
+device: nord-drum-2
+channels:
+  1:  # kick
+    tone wave: A1
+    tone pitch: 36
+    tone punch: PUP
+    tone decay type: E
+    tone decay: 20
+    tone bend amount: 18
+    mix: 20
+    click type: P2
+    click level: 12
+    level: 50
+  2:  # snare
+    tone wave: d9
+    noise filter type: bP6
+    noise filter env: -12
+    noise atk mode: CLP3
+    noise decay lo: "off"
+    eq freq: 1000
+    eq gain: -6
+    dist type: Srr
+    echo feedback: rep2
+    pan: -20
+    level: 44

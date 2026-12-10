@@ -42,3 +42,16 @@ test('an unknown parameter is refused', () => {
   const kit = parseKit('name: x\nkit:\n  wobble: 1\n');
   assert.throws(() => kitMessages(kit, table, NORD_CHANNEL), KitError);
 });
+
+const nd2Table = paramTable(repoJson('data/nord_drum_2/params.json'));
+
+test('a Nord Drum 2 kit sends the same messages as the Python library', () => {
+  const kit = parseKit(repoText('tests/fixtures/nd2/nd2-test-kit.yaml'));
+  const expected = repoJson('tests/fixtures/nd2/nd2-test-kit.messages.json').messages;
+  assert.deepEqual(kitMessages(kit, nd2Table, NORD_CHANNEL).map(toHex), expected);
+});
+
+test('a kit names its device, a 3P kit by default', () => {
+  assert.deepEqual([parseKit('name: x\n').device, parseKit('name: x\ndevice: nord-drum-2\n').device],
+    ['nord-drum-3p', 'nord-drum-2']);
+});

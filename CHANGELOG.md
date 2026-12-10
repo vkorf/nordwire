@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Nord Drum 2 parameter table (not checked on hardware).** `data/nord_drum_2/params.yaml` from the ND2 manual's
+  CC list, with value lists, EQ frequencies and measured wave CC values from the librarian and mosaic projects.
+  A kit says `device: nord-drum-2` (a kit without it is a 3P kit, as before); `load_device_params`,
+  `kit_schema(params, device)` and `schema/kit.nord-drum-2.schema.json` follow the device. A parameter can carry
+  measured `cc_values` and a `send_first` message (the ND2 takes tone pitch only after CC 63). The web player
+  reads `device` and sends ND2 kits byte for byte as the Python side does. Guide: `docs/ND2.md`.
 - **Library kits play at full volume.** Every kit's loudest pad now sits at `level: 50`, the others lifted by the
   same amount, so the pads keep their balance. Most were 8 to 10 dB below full level, some 16 dB.
   `nordwire.kit.full_volume_levels` does the same for any kit, and a test keeps the library there.

@@ -1,13 +1,13 @@
-"""Write the generated files from data/nord_drum_3p/params.yaml: params.json and schema/kit.schema.json.
+"""Write the generated files from each device's data/<device>/params.yaml: its params.json and kit schema.
 
-Run after editing params.yaml:  uv run python scripts/export_params.py
+Run after editing a params.yaml:  uv run python scripts/export_params.py
 """
 
 import json
 from pathlib import Path
 
-from nordwire.kit import KIT_SCHEMA_JSON, kit_schema
-from nordwire.params import PARAMS_JSON, load_params, params_document
+from nordwire.kit import kit_schema, kit_schema_json
+from nordwire.params import DEVICES, device_data_dir, load_device_params, params_document
 
 
 def write_json(path: Path, data: dict) -> None:
@@ -17,9 +17,10 @@ def write_json(path: Path, data: dict) -> None:
 
 
 def main() -> None:
-    params = load_params()
-    write_json(PARAMS_JSON, params_document(params))
-    write_json(KIT_SCHEMA_JSON, kit_schema(params))
+    for device in DEVICES:
+        params = load_device_params(device)
+        write_json(device_data_dir(device) / "params.json", params_document(params, device))
+        write_json(kit_schema_json(device), kit_schema(params, device))
 
 
 if __name__ == "__main__":

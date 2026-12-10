@@ -12,12 +12,17 @@ import mido
 import yaml
 
 from nordwire import messages
-from nordwire.params import (CHANNEL_FOCUS_CC, CHANNELS, NordParam, NordParamError, focus_value,
-                             parse_kit_address)
+from nordwire.params import (CHANNEL_FOCUS_CC, CHANNELS, DEFAULT_DEVICE, DEVICES, NordParam, NordParamError,
+                             focus_value, parse_kit_address)
 from nordwire.resources import ROOT
 
 KIT_SCHEMA_JSON = ROOT / "schema" / "kit.schema.json"
-KIT_KEYS = ("name", "slot", "tempo_bpm", "style", "notes", "channels", "kit")
+
+
+def kit_schema_json(device: str) -> Path:
+    """schema/kit.schema.json for the 3P, schema/kit.<device>.schema.json for any other device."""
+    return KIT_SCHEMA_JSON if device == DEFAULT_DEVICE else ROOT / "schema" / f"kit.{device}.schema.json"
+KIT_KEYS = ("name", "device", "slot", "tempo_bpm", "style", "notes", "channels", "kit")
 
 DisplayValue = int | str
 
@@ -35,6 +40,7 @@ class Kit:
     tempo_bpm: float | None = None
     style: str | None = None
     notes: str | None = None
+    device: str = DEFAULT_DEVICE
 
 
 def kit_from_data(data: dict) -> Kit:
@@ -48,7 +54,8 @@ def kit_from_data(data: dict) -> Kit:
         raise KitError("a kit needs a name")
     return Kit(name=str(data["name"]), channels=_channels(data.get("channels") or {}),
                kit_wide=_values("kit", data.get("kit") or {}), slot=data.get("slot"),
-               tempo_bpm=data.get("tempo_bpm"), style=data.get("style"), notes=data.get("notes"))
+               tempo_bpm=data.get("tempo_bpm"), style=data.get("style"), notes=data.get("notes"),
+               device=data.get("device") or DEFAULT_DEVICE)
 
 
 def _channels(raw) -> dict[int, dict[str, DisplayValue]]:
@@ -66,7 +73,8 @@ def _values(where: str, raw) -> dict[str, DisplayValue]:
 
 
 def kit_to_data(kit: Kit) -> dict:
-    data = {"name": kit.name, "slot": kit.slot, "tempo_bpm": kit.tempo_bpm, "style": kit.style, "notes": kit.notes,
+    device = None if kit.device == DEFAULT_DEVICE else kit.device
+    data = {"name": kit.name, "device": device, "slot": kit.slot, "tempo_bpm": kit.tempo_bpm, "style": kit.style, "notes": kit.notes,
             "channels": kit.channels, "kit": kit.kit_wide}
     return {key: value for key, value in data.items() if value not in (None, {})}
 
@@ -96,6 +104,8 @@ def _value_problem(where: str, name: str, value, params: dict[str, NordParam], s
 
 def _header_problems(kit: Kit) -> list[str]:
     problems = []
+    if kit.device not in DEVICES:
+        problems.append(f"device: '{kit.device}' is not a known device (known: {', '.join(DEVICES)})")
     if kit.slot is not None:
         try:
             parse_kit_address(kit.slot)
@@ -127,7 +137,8 @@ def param_messages(param: NordParam, display_value: DisplayValue, nord_channel: 
         return [messages.control_change(midi_channel, param.cc, value)]
     if nord_channel is None:
         raise NordParamError(f"{param.name} is a channel parameter: give a channel 1-6")
-    return [messages.control_change(midi_channel, CHANNEL_FOCUS_CC, focus_value(nord_channel)),
+    first = [messages.control_change(midi_channel, *param.send_first)] if param.send_first else []
+    return [messages.control_change(midi_channel, CHANNEL_FOCUS_CC, focus_value(nord_channel)), *first,
             messages.control_change(midi_channel, param.cc, value)]
 
 
@@ -203,18 +214,20 @@ def _values_schema(params: dict[str, NordParam], scope: str) -> dict:
             "properties": {name: _value_schema(param) for name, param in params.items() if param.scope == scope}}
 
 
-def kit_schema(params: dict[str, NordParam]) -> dict:
+def kit_schema(params: dict[str, NordParam], device: str = DEFAULT_DEVICE) -> dict:
     """JSON schema of the kit file format, with every parameter's allowed display values."""
+    device_schema = {"device": {"const": device, "description": f"this kit is for the {DEVICES[device]}"}}
     return {
         "$schema": "https://json-schema.org/draft/2020-12/schema",
-        "title": "Nord Drum 3P kit",
+        "title": f"{DEVICES[device]} kit",
         "description": "Display values per Nord channel 1-6 and kit-wide values. Applying a kit edits the kit "
                        "loaded on the Nord; STORE KIT on the device keeps it in a slot.",
         "type": "object",
-        "required": ["name", "channels"],
+        "required": ["name", "channels"] if device == DEFAULT_DEVICE else ["name", "device", "channels"],
         "additionalProperties": False,
         "properties": {
             "name": {"type": "string"},
+            **device_schema,
             "slot": {"type": "string", "pattern": "^[A-Ha-h]0*([1-9]|[1-4][0-9]|50)$",
                      "description": "kit address the kit is meant for, A1 .. H50"},
             "tempo_bpm": {"type": "number", "exclusiveMinimum": 0},

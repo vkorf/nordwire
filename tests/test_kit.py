@@ -1,9 +1,9 @@
 import pytest
 import yaml
 
-from nordwire.kit import (Kit, KitError, full_volume_levels, kit_from_data, kit_messages, load_kit, param_messages,
-                          save_kit, select_messages, validate, with_values)
-from nordwire.params import NordParamError
+from nordwire.kit import (Kit, KitError, full_volume_levels, kit_from_data, kit_messages, kit_to_data, load_kit,
+                          param_messages, save_kit, select_messages, validate, with_values)
+from nordwire.params import NordParamError, load_device_params
 
 NORD_CHANNEL = 10
 
@@ -155,3 +155,30 @@ def test_full_volume_keeps_the_gap_between_channels(params):
 def test_full_volume_skips_channels_without_a_level(params):
     kit = small_kit(channels={1: {"level": 34}, 2: {"pan": 0}})
     assert list(full_volume_levels(kit, params)) == [1]
+
+
+def test_a_kit_without_a_device_is_a_3p_kit():
+    assert kit_from_data({"name": "test", "channels": {}}).device == "nord-drum-3p"
+
+
+def test_a_kit_reads_its_device():
+    assert kit_from_data({"name": "test", "device": "nord-drum-2", "channels": {}}).device == "nord-drum-2"
+
+
+def test_an_unknown_device_is_a_problem(params):
+    assert validate(small_kit(device="nord-drum-9"), params) == [
+        "device: 'nord-drum-9' is not a known device (known: nord-drum-3p, nord-drum-2)"]
+
+
+def test_a_3p_kit_is_written_without_a_device_line():
+    assert "device" not in kit_to_data(small_kit())
+
+
+def test_an_nd2_kit_is_written_with_its_device_after_the_name():
+    assert list(kit_to_data(small_kit(device="nord-drum-2")))[:2] == ["name", "device"]
+
+
+def test_nd2_pitch_sends_the_half_step_lsb_first():
+    nd2 = load_device_params("nord-drum-2")
+    kit = Kit(name="x", device="nord-drum-2", channels={2: {"tone pitch": 60}})
+    assert as_hex(kit_messages(kit, nd2, NORD_CHANNEL)) == ["B9 46 1A", "B9 3F 00", "B9 1F 3C"]

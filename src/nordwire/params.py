@@ -1,4 +1,8 @@
-"""Nord Drum 3P parameters by their display values, channel focus, and kit addresses (A1 .. H50)."""
+"""Nord Drum parameters by their display values, channel focus, and kit addresses (A1 .. H50).
+
+Each device (the Nord Drum 3P, the Nord Drum 2) has its own table in data/<device>/params.yaml; both share the
+channel focus, the pad notes and the kit addresses.
+"""
 
 import math
 import re
@@ -9,6 +13,16 @@ import yaml
 
 from nordwire.messages import BANK_SELECT_LSB_CC, BANK_SELECT_MSB_CC
 from nordwire.resources import ROOT
+
+DEVICES = {"nord-drum-3p": "Nord Drum 3P", "nord-drum-2": "Nord Drum 2"}
+DEFAULT_DEVICE = "nord-drum-3p"
+
+
+def device_data_dir(device: str) -> Path:
+    if device not in DEVICES:
+        raise NordParamError(f"'{device}' is not a known device (known: {', '.join(DEVICES)})")
+    return ROOT / "data" / device.replace("-", "_")
+
 
 DATA_DIR = ROOT / "data" / "nord_drum_3p"
 PARAMS_YAML = DATA_DIR / "params.yaml"
@@ -21,7 +35,7 @@ KITS_PER_BANK = 50
 SCOPES = ("channel", "kit")
 
 # Parameters are grouped by the first word of their name; these words belong to a wider part.
-PART_OF_WORD = {"reverb": "fx", "delay": "fx", "pan": "mix", "level": "mix", "mono": "mix"}
+PART_OF_WORD = {"reverb": "fx", "delay": "fx", "echo": "fx", "pan": "mix", "level": "mix", "mono": "mix", "mute": "mix"}
 
 class NordParamError(ValueError):
     pass
@@ -86,6 +100,9 @@ class NordParam:
     positions: tuple[str, ...]
     about: str = ""
     verified: bool = False
+    cc_values: tuple[int, ...] | None = None   # measured CC value per position, when they are not evenly spread
+    send_first: tuple[int, int] | None = None  # (cc, value) the device needs just before this parameter
+
 
     @property
     def part(self) -> str:
@@ -109,10 +126,13 @@ class NordParam:
         if not self.accepts(display_value):
             raise NordParamError(f"{self.name}: '{display_value}' is not a display value (allowed: {self.allowed})")
         index = [p.lower() for p in self.positions].index(_display_text(display_value))
-        return cc_for_position(index, len(self.positions))
+        return self.cc_values[index] if self.cc_values else cc_for_position(index, len(self.positions))
 
     def display_for(self, cc_value: int) -> int | str:
         """The display value a received CC value shows: numbers as int, names as text."""
+        if self.cc_values:
+            nearest = min(range(len(self.cc_values)), key=lambda index: abs(self.cc_values[index] - cc_value))
+            return self.display_values[nearest]
         return self.display_values[position_for_cc(cc_value, len(self.positions))]
 
 
@@ -127,13 +147,23 @@ def _positions(display: list) -> tuple[str, ...]:
 def _param(name: str, spec: dict) -> NordParam:
     if spec["scope"] not in SCOPES:
         raise NordParamError(f"{name}: scope must be one of {SCOPES}, got '{spec['scope']}'")
-    return NordParam(name=name, cc=spec["cc"], scope=spec["scope"], positions=_positions(spec["display"]),
-                     about=spec.get("about", ""), verified=spec.get("verified", False))
+    positions = _positions(spec["display"])
+    cc_values = tuple(spec["cc_values"]) if "cc_values" in spec else None
+    if cc_values is not None and len(cc_values) != len(positions):
+        raise NordParamError(f"{name}: {len(cc_values)} cc_values for {len(positions)} display values")
+    send_first = (spec["send_first"]["cc"], spec["send_first"]["value"]) if "send_first" in spec else None
+    return NordParam(name=name, cc=spec["cc"], scope=spec["scope"], positions=positions,
+                     about=spec.get("about", ""), verified=spec.get("verified", False), cc_values=cc_values,
+                     send_first=send_first)
 
 
 def load_params(path: Path = PARAMS_YAML) -> dict[str, NordParam]:
     raw = yaml.safe_load(path.read_text())["params"]
     return {name: _param(name, spec) for name, spec in raw.items()}
+
+
+def load_device_params(device: str) -> dict[str, NordParam]:
+    return load_params(device_data_dir(device) / "params.yaml")
 
 
 def find_param(query: str, params: dict[str, NordParam] | None = None) -> NordParam:
@@ -157,18 +187,24 @@ def params_by_part(params: dict[str, NordParam]) -> dict[str, list[NordParam]]:
     return grouped
 
 
-def params_document(params: dict[str, NordParam]) -> dict:
+def _param_document(param: NordParam) -> dict:
+    document = {"name": param.name, "cc": param.cc, "scope": param.scope, "part": param.part,
+                "positions": list(param.positions), "about": param.about, "verified": param.verified}
+    if param.cc_values:
+        document["cc_values"] = list(param.cc_values)
+    if param.send_first:
+        document["send_first"] = {"cc": param.send_first[0], "value": param.send_first[1]}
+    return document
+
+
+def params_document(params: dict[str, NordParam], device: str = DEFAULT_DEVICE) -> dict:
     """The parameter table as plain data, the content of params.json."""
     return {
-        "device": "Nord Drum 3P",
+        "device": DEVICES[device],
         "channel_focus_cc": CHANNEL_FOCUS_CC,
         "focus_values": [focus_value(channel) for channel in CHANNELS],
         "bank_select_cc": {"msb": BANK_SELECT_MSB_CC, "lsb": BANK_SELECT_LSB_CC},
-        "params": [
-            {"name": p.name, "cc": p.cc, "scope": p.scope, "part": p.part, "positions": list(p.positions),
-             "about": p.about, "verified": p.verified}
-            for p in params.values()
-        ],
+        "params": [_param_document(p) for p in params.values()],
     }
 
 

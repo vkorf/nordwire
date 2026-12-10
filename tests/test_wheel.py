@@ -17,6 +17,7 @@ from nordwire import params, kit, pattern, resources
 from nordwire.cli import KIT_INDEX_JSON
 assert resources.ROOT == resources.BUNDLED_ROOT, resources.ROOT
 assert params.load_params()
+assert params.load_device_params('nord-drum-2')
 json.loads(kit.KIT_SCHEMA_JSON.read_text())
 json.loads(pattern.PATTERN_SCHEMA_JSON.read_text())
 print(len(json.loads(KIT_INDEX_JSON.read_text())))

@@ -12,6 +12,10 @@
     "name": {
       "type": "string"
     },
+    "device": {
+      "const": "nord-drum-3p",
+      "description": "this kit is for the Nord Drum 3P"
+    },
     "slot": {
       "type": "string",
       "pattern": "^[A-Ha-h]0*([1-9]|[1-4][0-9]|50)$",

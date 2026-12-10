@@ -83,7 +83,8 @@ export function parseYamlEntries(text) {
 
 // ---- Kits
 
-const KIT_KEYS = ['name', 'slot', 'tempo_bpm', 'style', 'notes', 'channels', 'kit'];
+export const DEFAULT_DEVICE = 'nord-drum-3p';
+const KIT_KEYS = ['name', 'device', 'slot', 'tempo_bpm', 'style', 'notes', 'channels', 'kit'];
 
 function asObject(entries) {
   return Array.isArray(entries) ? Object.fromEntries(entries) : {};
@@ -104,6 +105,7 @@ export function kitFromEntries(entries) {
   if (data.name === undefined) throw new KitError('a kit needs a name');
   return {
     name: String(data.name),
+    device: data.device ?? DEFAULT_DEVICE,
     slot: data.slot ?? null,
     tempoBpm: data.tempo_bpm ?? null,
     style: data.style ?? null,
@@ -117,7 +119,7 @@ export function parseKit(text) {
   return kitFromEntries(parseYamlEntries(text));
 }
 
-// ---- Parameters (data/nord_drum_3p/params.json)
+// ---- Parameters (data/<device>/params.json)
 
 export function ccForPosition(index, positions) {
   return Math.ceil((index * 127) / (positions - 1));
@@ -139,7 +141,7 @@ function positionIndex(param, displayValue) {
 export function ccValue(param, displayValue) {
   const index = positionIndex(param, displayValue);
   if (index < 0) throw new KitError(`${param.name}: '${displayValue}' is not a display value`);
-  return ccForPosition(index, param.positions.length);
+  return param.cc_values ? param.cc_values[index] : ccForPosition(index, param.positions.length);
 }
 
 function valueProblem(where, name, value, params, scope) {
@@ -176,7 +178,8 @@ export function controlChange(midiChannel, control, value) {
 function paramMessages(param, displayValue, nordChannel, midiChannel, table) {
   const set = controlChange(midiChannel, param.cc, ccValue(param, displayValue));
   if (param.scope === 'kit') return [set];
-  return [controlChange(midiChannel, table.focusCc, table.focusValues[nordChannel - 1]), set];
+  const first = param.send_first ? [controlChange(midiChannel, param.send_first.cc, param.send_first.value)] : [];
+  return [controlChange(midiChannel, table.focusCc, table.focusValues[nordChannel - 1]), ...first, set];
 }
 
 // Channels in file order, each value after a CC 70 focus on its Nord channel, then the kit-wide values.

@@ -75,7 +75,9 @@ Happy with what you hear? Press STORE KIT on the Nord. MIDI only edits the loade
   STORE KIT on the Nord (with Memory Protect off).
 - **It does not read the Nord's current values.** `learn` hears only the knobs you turn while it listens, and a
   SysEx dump is kept as an opaque file, not decoded into a kit.
-- **No firmware, samples or GUI editor.** Only the Nord Drum 3P is covered, not Nord Drum 1 or 2.
+- **No firmware, samples or GUI editor.** The Nord Drum 3P is covered in full. For the Nord Drum 2 there is a
+  parameter table and kit format (`device: nord-drum-2`, see [docs/ND2.md](docs/ND2.md)) that the web player can
+  send; it is not checked on an ND2 yet, and the CLI and MCP server still speak 3P only. No Nord Drum 1.
 - **No listening without an input cable.** In output-only mode `listen`, `learn` and SysEx `receive` stop with
   a clear error.
 
@@ -299,6 +301,7 @@ kit, start from [docs/KIT_DESIGN.md](docs/KIT_DESIGN.md).
 - [docs/SETTINGS.md](docs/SETTINGS.md): Nord settings nordwire relies on.
 - [docs/VERIFY.md](docs/VERIFY.md): a hardware checklist to confirm your setup works.
 - [docs/KIT_DESIGN.md](docs/KIT_DESIGN.md): how the parameters shape a sound, and how to build a kit in a style.
+- [docs/ND2.md](docs/ND2.md): Nord Drum 2 kits, and how they differ from 3P kits.
 - [docs/ECOSYSTEM.md](docs/ECOSYSTEM.md): nordwire with trigwire (Elektron Syntakt) and an AI agent.
 
 ## Hardware verification

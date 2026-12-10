@@ -1,7 +1,7 @@
 import pytest
 
-from nordwire.params import (NordParamError, cc_for_position, find_param, focus_value, params_by_part,
-                             parse_kit_address)
+from nordwire.params import (NordParamError, cc_for_position, find_param, focus_value, load_device_params,
+                             params_by_part, params_document, parse_kit_address)
 
 
 def test_focus_values_match_what_the_nord_sends():
@@ -109,3 +109,50 @@ def test_user_bank_h_is_the_eighth_bank():
 def test_bad_kit_address_is_rejected(text):
     with pytest.raises(NordParamError, match=text):
         parse_kit_address(text)
+
+
+def test_each_device_has_its_own_table():
+    assert load_device_params("nord-drum-2")["level"].cc == load_device_params("nord-drum-3p")["level"].cc == 7
+
+
+def test_the_nd2_table_has_no_reverb():
+    assert "reverb type" not in load_device_params("nord-drum-2")
+
+
+def test_an_unknown_device_has_no_table():
+    with pytest.raises(NordParamError, match="nord-drum-9"):
+        load_device_params("nord-drum-9")
+
+
+def test_the_params_document_names_its_device():
+    assert params_document(load_device_params("nord-drum-2"), "nord-drum-2")["device"] == "Nord Drum 2"
+
+
+@pytest.fixture(scope="module")
+def nd2():
+    return load_device_params("nord-drum-2")
+
+
+def nd2_receive_step(cc_value: int, positions: int) -> int:
+    """The step a Nord Drum 2 reads from a CC value: 0-127 in equal buckets (measured by the librarian project)."""
+    return cc_value * positions // 128
+
+
+def test_nd2_tone_waves_use_their_measured_cc_values(nd2):
+    assert [nd2["tone wave"].cc_value(wave) for wave in ("H1", "A1", "d9", "r2")] == [0, 75, 88, 127]
+
+
+def test_nd2_reads_back_a_measured_wave(nd2):
+    assert nd2["tone wave"].display_for(88) == "d9"
+
+
+@pytest.mark.parametrize("name", [name for name, spec in load_device_params("nord-drum-2").items()
+                                  if spec.cc_values is None])
+def test_every_nd2_value_lands_in_its_own_step(nd2, name):
+    param = nd2[name]
+    steps = [nd2_receive_step(param.cc_value(value), len(param.positions)) for value in param.display_values]
+    assert steps == list(range(len(param.positions)))
+
+
+def test_nd2_eq_frequencies_run_from_50_hz_to_12_khz(nd2):
+    assert (nd2["eq freq"].display_values[0], nd2["eq freq"].display_values[-1]) == (50, 12000)

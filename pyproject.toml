@@ -54,7 +54,7 @@ nordwire-mcp = "nordwire.mcp_server:main"
 [tool.hatch.build.targets.wheel]
 # The wheel carries the parameter table, schemas, kits (no MP3 previews) and the kit design guide under
 # nordwire/_data/, so an install from a wheel works outside a clone (see src/nordwire/resources.py).
-only-include = ["src/nordwire", "data/nord_drum_3p", "schema", "kits", "docs/KIT_DESIGN.md"]
+only-include = ["src/nordwire", "data/nord_drum_3p", "data/nord_drum_2", "schema", "kits", "docs/KIT_DESIGN.md", "docs/ND2.md"]
 exclude = ["*.mp3"]
 
 [tool.hatch.build.targets.wheel.sources]
