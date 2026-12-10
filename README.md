@@ -246,6 +246,12 @@ score, and try the server online with the [MCP Inspector](https://glama.ai/mcp/i
 
 [![nordwire MCP server](https://glama.ai/mcp/servers/vkorf/nordwire/badges/card.svg)](https://glama.ai/mcp/servers/vkorf/nordwire)
 
+### MCPRush
+
+nordwire is also listed on [MCPRush](https://mcprush.com/to/nordwire-mcp?ref=badge).
+
+[![nordwire MCP server on MCPRush](https://mcprush.com/badge/nordwire-mcp/card.svg)](https://mcprush.com/to/nordwire-mcp?ref=badge)
+
 ### Other MCP clients
 
 Any client that launches stdio servers works: `uvx nordwire mcp`, `uv --directory /path/to/nordwire run nordwire-mcp`, or the

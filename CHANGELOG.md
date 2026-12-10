@@ -3,6 +3,7 @@
 ## Unreleased
 
 - README: Glama listing and badge in the MCP server section, Glama score badge in the header row.
+- README: MCPRush listing and badge in the MCP server section.
 
 ## 0.1.1 (2026-12-08)
 
