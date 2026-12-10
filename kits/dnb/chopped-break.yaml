@@ -31,7 +31,7 @@ channels:
     reverb amount: 4
     delay amount: 0
     pan: 0
-    level: 40
+    level: 50
     mono group: "off"
   2:  # snare: bright break snare
     noise filter type: B2
@@ -60,7 +60,7 @@ channels:
     reverb amount: 10
     delay amount: 0
     pan: 0
-    level: 38
+    level: 48
     mono group: "off"
   3:  # ride: fast washy ping
     noise filter type: H2
@@ -89,7 +89,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: 0
-    level: 28
+    level: 38
     mono group: "off"
   4:  # ghost snare: soft and short
     noise filter type: B2
@@ -118,7 +118,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 30
+    level: 40
     mono group: "off"
   5:  # open hat
     noise filter type: H3
@@ -147,7 +147,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 28
+    level: 38
     mono group: "off"
   6:  # crash
     noise filter type: H1
@@ -176,7 +176,7 @@ channels:
     reverb amount: 16
     delay amount: 0
     pan: 0
-    level: 28
+    level: 38
     mono group: "off"
 kit:
   reverb type: r1

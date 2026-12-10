@@ -31,7 +31,7 @@ channels:
     reverb amount: 6
     delay amount: 0
     pan: 0
-    level: 40
+    level: 50
     mono group: "off"
   2:  # snare: dusty, crushed
     noise filter type: B1
@@ -60,7 +60,7 @@ channels:
     reverb amount: 10
     delay amount: 0
     pan: 0
-    level: 38
+    level: 48
     mono group: "off"
   3:  # hat: low-fi hiss
     noise filter type: H1
@@ -89,7 +89,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 28
+    level: 38
     mono group: "off"
   4:  # crackle: gated noise speck
     noise filter type: H3
@@ -118,7 +118,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 22
+    level: 32
     mono group: "off"
   5:  # rim: crushed knock
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 28
+    level: 38
     mono group: "off"
   6:  # vibes: soft mallet A
     noise filter type: L1
@@ -176,7 +176,7 @@ channels:
     reverb amount: 16
     delay amount: 0
     pan: 0
-    level: 26
+    level: 36
     mono group: "off"
 kit:
   reverb type: r2

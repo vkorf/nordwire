@@ -31,7 +31,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 40
+    level: 50
     mono group: "off"
   2:  # tin snare: crushed, ringing band
     noise filter type: B1
@@ -60,7 +60,7 @@ channels:
     reverb amount: 6
     delay amount: 0
     pan: 0
-    level: 36
+    level: 46
     mono group: "off"
   3:  # can hat: tiny tin hit
     noise filter type: H2
@@ -89,7 +89,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 30
+    level: 40
     mono group: "off"
   4:  # scrape: resonant rasp through the ring mod
     noise filter type: B2
@@ -118,7 +118,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 32
+    level: 42
     mono group: "off"
   5:  # honk: ring mod bleat, horn-like
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 0
     delay amount: 10
     pan: 0
-    level: 30
+    level: 40
     mono group: "off"
   6:  # cowbell: dented, crushed
     noise filter type: L1
@@ -176,7 +176,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 32
+    level: 42
     mono group: "off"
 kit:
   reverb type: ti

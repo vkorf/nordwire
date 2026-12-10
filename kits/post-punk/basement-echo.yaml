@@ -31,7 +31,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: 0
-    level: 42
+    level: 50
     mono group: "off"
   2:  # snare: dry, then a slapback echo
     noise filter type: B2
@@ -60,7 +60,7 @@ channels:
     reverb amount: 12
     delay amount: 26
     pan: 0
-    level: 38
+    level: 46
     mono group: "off"
   3:  # closed hat: soft tick with a touch of echo
     noise filter type: H1
@@ -89,7 +89,7 @@ channels:
     reverb amount: 0
     delay amount: 8
     pan: 0
-    level: 30
+    level: 38
     mono group: "off"
   4:  # rim: high knock, the echo carries it
     noise filter type: B2
@@ -118,7 +118,7 @@ channels:
     reverb amount: 10
     delay amount: 30
     pan: 0
-    level: 32
+    level: 40
     mono group: "off"
   5:  # low tom: echoing skin
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 16
     delay amount: 22
     pan: 0
-    level: 36
+    level: 44
     mono group: "off"
   6:  # shaker: linear hiss
     noise filter type: B1
@@ -176,7 +176,7 @@ channels:
     reverb amount: 0
     delay amount: 14
     pan: 0
-    level: 28
+    level: 36
     mono group: "off"
 kit:
   reverb type: r1

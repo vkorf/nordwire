@@ -31,7 +31,7 @@ channels:
     reverb amount: 26
     delay amount: 0
     pan: 0
-    level: 40
+    level: 50
     mono group: "off"
   2:  # kempul: hanging gong
     noise filter type: L1
@@ -60,7 +60,7 @@ channels:
     reverb amount: 20
     delay amount: 0
     pan: 0
-    level: 34
+    level: 44
     mono group: "off"
   3:  # bonang C sharp: struck kettle
     noise filter type: L1
@@ -89,7 +89,7 @@ channels:
     reverb amount: 16
     delay amount: 0
     pan: 0
-    level: 30
+    level: 40
     mono group: "off"
   4:  # bonang E: interlocks with C sharp
     noise filter type: L1
@@ -118,7 +118,7 @@ channels:
     reverb amount: 16
     delay amount: 0
     pan: 0
-    level: 30
+    level: 40
     mono group: "off"
   5:  # saron G sharp: metal bar
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 16
     delay amount: 0
     pan: 0
-    level: 30
+    level: 40
     mono group: "off"
   6:  # saron high C sharp
     noise filter type: L1
@@ -176,7 +176,7 @@ channels:
     reverb amount: 16
     delay amount: 0
     pan: 0
-    level: 28
+    level: 38
     mono group: "off"
 kit:
   reverb type: st

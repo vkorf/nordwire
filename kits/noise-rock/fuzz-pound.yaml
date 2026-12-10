@@ -31,7 +31,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: 0
-    level: 40
+    level: 50
     mono group: "off"
   2:  # snare: bitcrushed slab
     noise filter type: B1
@@ -60,7 +60,7 @@ channels:
     reverb amount: 18
     delay amount: 0
     pan: 0
-    level: 38
+    level: 48
     mono group: "off"
   3:  # hat: crushed hiss
     noise filter type: H1
@@ -89,7 +89,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 30
+    level: 40
     mono group: "off"
   4:  # fuzz tom: low skin in heavy drive
     noise filter type: L1
@@ -118,7 +118,7 @@ channels:
     reverb amount: 12
     delay amount: 0
     pan: 0
-    level: 34
+    level: 44
     mono group: "off"
   5:  # gong: crushed FM metal
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 24
     delay amount: 0
     pan: 0
-    level: 30
+    level: 40
     mono group: "off"
   6:  # static: gated noise burst
     noise filter type: L2
@@ -176,7 +176,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 26
+    level: 36
     mono group: "off"
 kit:
   reverb type: p1

@@ -31,7 +31,7 @@ channels:
     reverb amount: 4
     delay amount: 0
     pan: 0
-    level: 42
+    level: 50
     mono group: "off"
   2:  # snare: bright crack into a big plate
     noise filter type: B2
@@ -60,7 +60,7 @@ channels:
     reverb amount: 24
     delay amount: 6
     pan: 0
-    level: 40
+    level: 48
     mono group: "off"
   3:  # closed hat: shimmering, choked
     noise filter type: H3
@@ -89,7 +89,7 @@ channels:
     reverb amount: 6
     delay amount: 0
     pan: 0
-    level: 30
+    level: 38
     mono group: "on"
   4:  # open hat: washy, choked by the closed hat
     noise filter type: H3
@@ -118,7 +118,7 @@ channels:
     reverb amount: 10
     delay amount: 0
     pan: 0
-    level: 30
+    level: 38
     mono group: "on"
   5:  # crash: dense and long
     noise filter type: H1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 22
     delay amount: 0
     pan: 0
-    level: 30
+    level: 38
     mono group: "off"
   6:  # high tom: ringing skin
     noise filter type: L1
@@ -176,7 +176,7 @@ channels:
     reverb amount: 20
     delay amount: 0
     pan: 0
-    level: 36
+    level: 44
     mono group: "off"
 kit:
   reverb type: p3

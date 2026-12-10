@@ -31,7 +31,7 @@ channels:
     reverb amount: 6
     delay amount: 0
     pan: 0
-    level: 42
+    level: 50
     mono group: "off"
   2:  # snare: dry crack, small room
     noise filter type: B2
@@ -60,7 +60,7 @@ channels:
     reverb amount: 14
     delay amount: 0
     pan: 0
-    level: 40
+    level: 48
     mono group: "off"
   3:  # closed hat: tight tick
     noise filter type: H2
@@ -89,7 +89,7 @@ channels:
     reverb amount: 4
     delay amount: 0
     pan: 0
-    level: 32
+    level: 40
     mono group: "on"
   4:  # floor tom: low and long, the beat's engine
     noise filter type: L2
@@ -118,7 +118,7 @@ channels:
     reverb amount: 18
     delay amount: 0
     pan: 0
-    level: 42
+    level: 50
     mono group: "off"
   5:  # rack tom: answers the floor tom
     noise filter type: L2
@@ -147,7 +147,7 @@ channels:
     reverb amount: 16
     delay amount: 0
     pan: 0
-    level: 38
+    level: 46
     mono group: "off"
   6:  # cold rim: high knock into a short echo
     noise filter type: B2
@@ -176,7 +176,7 @@ channels:
     reverb amount: 20
     delay amount: 12
     pan: 0
-    level: 34
+    level: 42
     mono group: "off"
 kit:
   reverb type: r2

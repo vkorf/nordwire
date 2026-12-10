@@ -31,7 +31,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 42
+    level: 50
     mono group: "off"
   2:  # snap: high-passed noise and chirp
     noise filter type: H1
@@ -60,7 +60,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 34
+    level: 42
     mono group: "off"
   3:  # flutter hat: tick into a fast delay
     noise filter type: H2
@@ -89,7 +89,7 @@ channels:
     reverb amount: 0
     delay amount: 22
     pan: 0
-    level: 28
+    level: 36
     mono group: "off"
   4:  # chirp: falling blip
     noise filter type: L1
@@ -118,7 +118,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 28
+    level: 36
     mono group: "off"
   5:  # laser: falling sine
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 0
     delay amount: 16
     pan: 0
-    level: 28
+    level: 36
     mono group: "off"
   6:  # swell: resonant noise
     noise filter type: B1
@@ -176,7 +176,7 @@ channels:
     reverb amount: 0
     delay amount: 10
     pan: 0
-    level: 28
+    level: 36
     mono group: "off"
 kit:
   reverb type: p1

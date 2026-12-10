@@ -32,7 +32,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: 0
-    level: 40
+    level: 50
     mono group: "off"
   2:  # djembe tone: open head tone, bright
     noise filter type: B2
@@ -61,7 +61,7 @@ channels:
     reverb amount: 10
     delay amount: 0
     pan: -4
-    level: 38
+    level: 48
     mono group: "off"
   3:  # djembe bass: low open head
     noise filter type: L2
@@ -90,7 +90,7 @@ channels:
     reverb amount: 12
     delay amount: 0
     pan: -7
-    level: 38
+    level: 48
     mono group: "off"
   4:  # agogo bell: high double bell, clipped
     noise filter type: L2
@@ -119,7 +119,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: 6
-    level: 32
+    level: 42
     mono group: "off"
   5:  # shekere: beaded gourd shake, sizzling
     noise filter type: H2
@@ -148,7 +148,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: 8
-    level: 30
+    level: 40
     mono group: "off"
   6:  # talking tom: tuned tom with big pitch bend
     noise filter type: L2
@@ -177,7 +177,7 @@ channels:
     reverb amount: 14
     delay amount: 6
     pan: 2
-    level: 36
+    level: 46
     mono group: "off"
 kit:
   reverb type: r1

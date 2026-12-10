@@ -32,7 +32,7 @@ channels:
     reverb amount: 4
     delay amount: 0
     pan: 1
-    level: 34
+    level: 48
     mono group: "off"
   2:  # snare: dry cross-stick, woody tick
     noise filter type: B2
@@ -61,7 +61,7 @@ channels:
     reverb amount: 6
     delay amount: 0
     pan: -2
-    level: 36
+    level: 50
     mono group: "off"
   3:  # hi-hat: soft closed hat with light foot
     noise filter type: H1
@@ -90,7 +90,7 @@ channels:
     reverb amount: 3
     delay amount: 0
     pan: -6
-    level: 30
+    level: 44
     mono group: "on"
   4:  # ride: warm dark ride, medium decay, dry room
     noise filter type: H1
@@ -119,7 +119,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: 5
-    level: 34
+    level: 48
     mono group: "off"
   5:  # mounted tom: higher, short, tuned to the key
     noise filter type: L2
@@ -148,7 +148,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: -4
-    level: 34
+    level: 48
     mono group: "off"
   6:  # splash: small bright accent cymbal
     noise filter type: H2
@@ -177,7 +177,7 @@ channels:
     reverb amount: 10
     delay amount: 0
     pan: 7
-    level: 30
+    level: 44
     mono group: "off"
 kit:
   reverb type: ti

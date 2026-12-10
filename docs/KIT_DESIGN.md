@@ -72,6 +72,9 @@ use E3 with a short decay; gated snares use G. The `dyn` step is the dynamic dec
 
 ## Loudness and mono cables
 
+- Put the loudest pad at `level: 50` and set the others below it. Each `level` step is about 1 dB, so a kit
+  whose loudest pad sits at 34 plays 16 dB below full volume. `nordwire.kit.full_volume_levels`
+  lifts every channel by the same amount to get there.
 - Balance the pads with `balance_kit` (audio extra) instead of by ear: it measures each pad and sets `level` and
   the part levels.
 - Waves H6, d1, d3, C3 and r1 are much quieter alone. Add noise or click, or raise `tone level`.

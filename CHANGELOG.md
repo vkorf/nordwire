@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **Library kits play at full volume.** Every kit's loudest pad now sits at `level: 50`, the others lifted by the
+  same amount, so the pads keep their balance. Most were 8 to 10 dB below full level, some 16 dB.
+  `nordwire.kit.full_volume_levels` does the same for any kit, and a test keeps the library there.
 - README: Glama listing and badge in the MCP server section, Glama score badge in the header row.
 - README: MCPRush listing and badge in the MCP server section.
 

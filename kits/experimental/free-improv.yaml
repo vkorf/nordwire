@@ -31,7 +31,7 @@ channels:
     reverb amount: 18
     delay amount: 0
     pan: 0
-    level: 38
+    level: 50
     mono group: "off"
   2:  # snare scrape: resonant rasp
     noise filter type: B2
@@ -60,7 +60,7 @@ channels:
     reverb amount: 20
     delay amount: 0
     pan: 0
-    level: 34
+    level: 46
     mono group: "off"
   3:  # bowed metal: long dense cymbal
     noise filter type: H1
@@ -89,7 +89,7 @@ channels:
     reverb amount: 28
     delay amount: 0
     pan: 0
-    level: 30
+    level: 42
     mono group: "off"
   4:  # pebbles: gated grit
     noise filter type: H2
@@ -118,7 +118,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 28
+    level: 40
     mono group: "off"
   5:  # wood: dry block
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 18
     delay amount: 0
     pan: 0
-    level: 30
+    level: 42
     mono group: "off"
   6:  # cymbal edge: thin, scraped
     noise filter type: H3
@@ -176,7 +176,7 @@ channels:
     reverb amount: 24
     delay amount: 0
     pan: 0
-    level: 28
+    level: 40
     mono group: "off"
 kit:
   reverb type: st

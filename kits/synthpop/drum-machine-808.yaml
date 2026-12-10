@@ -32,7 +32,7 @@ channels:
     reverb amount: 2
     delay amount: 0
     pan: 0
-    level: 48
+    level: 50
     mono group: "off"
   2:  # 808 snare: two tones plus filtered noise
     noise filter type: H1
@@ -61,7 +61,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: 0
-    level: 44
+    level: 46
     mono group: "off"
   3:  # 808 clap: noise with a fast re-trigger feel, band-pass
     noise filter type: B2
@@ -90,7 +90,7 @@ channels:
     reverb amount: 10
     delay amount: 3
     pan: 3
-    level: 38
+    level: 40
     mono group: "off"
   4:  # 808 cowbell: two square-ish tones
     noise filter type: L1
@@ -119,7 +119,7 @@ channels:
     reverb amount: 6
     delay amount: 6
     pan: -5
-    level: 36
+    level: 38
     mono group: "off"
   5:  # 808 hat: metallic cymbal model, short
     noise filter type: H2
@@ -148,7 +148,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: -2
-    level: 32
+    level: 34
     mono group: "off"
   6:  # 808 conga: tuned head, drops slightly
     noise filter type: L1
@@ -177,7 +177,7 @@ channels:
     reverb amount: 6
     delay amount: 0
     pan: 5
-    level: 38
+    level: 40
     mono group: "off"
 kit:
   reverb type: r2

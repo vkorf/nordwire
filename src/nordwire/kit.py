@@ -158,6 +158,18 @@ def _yaml_scalar(value: DisplayValue) -> str:
     return text
 
 
+CHANNEL_LEVEL = "level"
+
+
+def full_volume_levels(kit: Kit, params: dict[str, NordParam]) -> dict[int, dict[str, int]]:
+    """Every channel level raised by one amount so the loudest channel sits at the top of the range.
+    The pads keep their balance, and the kit plays at full volume."""
+    top = params[CHANNEL_LEVEL].display_values[-1]
+    levels = {ch: int(values[CHANNEL_LEVEL]) for ch, values in kit.channels.items() if CHANNEL_LEVEL in values}
+    lift = top - max(levels.values(), default=top)
+    return {ch: {CHANNEL_LEVEL: level + lift} for ch, level in levels.items()}
+
+
 CHANNEL_HEADER = re.compile(r"^  (\d+):")
 TOP_LEVEL_LINE = re.compile(r"^[^\s#]")
 VALUE_LINE = re.compile(r"^(    )([a-z][a-z ]*): ([^#\n]*?)(\s*#.*)?$")

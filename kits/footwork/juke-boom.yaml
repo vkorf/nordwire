@@ -31,7 +31,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 42
+    level: 50
     mono group: "off"
   2:  # clap: band noise
     noise filter type: B1
@@ -60,7 +60,7 @@ channels:
     reverb amount: 10
     delay amount: 0
     pan: 0
-    level: 38
+    level: 46
     mono group: "off"
   3:  # hat: short tick
     noise filter type: H2
@@ -89,7 +89,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 30
+    level: 38
     mono group: "off"
   4:  # rim: high click
     noise filter type: L1
@@ -118,7 +118,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 30
+    level: 38
     mono group: "off"
   5:  # low tom: sine tom
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 34
+    level: 42
     mono group: "off"
   6:  # cowbell
     noise filter type: L1
@@ -176,7 +176,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 30
+    level: 38
     mono group: "off"
 kit:
   reverb type: r1

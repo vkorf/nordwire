@@ -1,8 +1,8 @@
 import pytest
 import yaml
 
-from nordwire.kit import (Kit, KitError, kit_from_data, kit_messages, load_kit, param_messages, save_kit,
-                          select_messages, validate, with_values)
+from nordwire.kit import (Kit, KitError, full_volume_levels, kit_from_data, kit_messages, load_kit, param_messages,
+                          save_kit, select_messages, validate, with_values)
 from nordwire.params import NordParamError
 
 NORD_CHANNEL = 10
@@ -140,3 +140,18 @@ def test_with_values_quotes_text_yaml_would_misread():
 
 def test_with_values_leaves_kit_wide_lines_alone():
     assert with_values(TEXT, 2, {"reverb type": "ha"}) == TEXT
+
+
+def test_full_volume_puts_the_loudest_channel_at_the_top(params):
+    kit = small_kit(channels={1: {"level": 34}, 2: {"level": 28}})
+    assert full_volume_levels(kit, params)[1] == {"level": 50}
+
+
+def test_full_volume_keeps_the_gap_between_channels(params):
+    kit = small_kit(channels={1: {"level": 34}, 2: {"level": 28}})
+    assert full_volume_levels(kit, params)[2] == {"level": 44}
+
+
+def test_full_volume_skips_channels_without_a_level(params):
+    kit = small_kit(channels={1: {"level": 34}, 2: {"pan": 0}})
+    assert list(full_volume_levels(kit, params)) == [1]

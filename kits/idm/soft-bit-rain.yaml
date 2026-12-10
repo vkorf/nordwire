@@ -31,7 +31,7 @@ channels:
     reverb amount: 10
     delay amount: 0
     pan: 0
-    level: 40
+    level: 50
     mono group: "off"
   2:  # rain snare: grainy noise, slightly crushed
     noise filter type: B1
@@ -60,7 +60,7 @@ channels:
     reverb amount: 22
     delay amount: 12
     pan: 0
-    level: 34
+    level: 44
     mono group: "off"
   3:  # drops: tiny sine and air
     noise filter type: H3
@@ -89,7 +89,7 @@ channels:
     reverb amount: 14
     delay amount: 20
     pan: 0
-    level: 26
+    level: 36
     mono group: "off"
   4:  # bell G: soft FM
     noise filter type: L1
@@ -118,7 +118,7 @@ channels:
     reverb amount: 26
     delay amount: 18
     pan: 0
-    level: 28
+    level: 38
     mono group: "off"
   5:  # bell D: a fifth up
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 26
     delay amount: 18
     pan: 0
-    level: 26
+    level: 36
     mono group: "off"
   6:  # hiss swell: low-passed noise
     noise filter type: L2
@@ -176,7 +176,7 @@ channels:
     reverb amount: 30
     delay amount: 0
     pan: 0
-    level: 26
+    level: 36
     mono group: "off"
 kit:
   reverb type: ha

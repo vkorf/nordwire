@@ -31,7 +31,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 40
+    level: 50
     mono group: "off"
   2:  # snare: dry noise and a wooden knock
     noise filter type: H1
@@ -60,7 +60,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: 0
-    level: 36
+    level: 46
     mono group: "off"
   3:  # escapement tick: tiny metal
     noise filter type: L1
@@ -89,7 +89,7 @@ channels:
     reverb amount: 0
     delay amount: 0
     pan: 0
-    level: 28
+    level: 38
     mono group: "off"
   4:  # gear knock: woodblock into the delay
     noise filter type: L1
@@ -118,7 +118,7 @@ channels:
     reverb amount: 0
     delay amount: 18
     pan: 0
-    level: 30
+    level: 40
     mono group: "off"
   5:  # spring: FM boing with a bend
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 10
     delay amount: 20
     pan: 0
-    level: 30
+    level: 40
     mono group: "off"
   6:  # chime: small FM bell
     noise filter type: L1
@@ -176,7 +176,7 @@ channels:
     reverb amount: 20
     delay amount: 22
     pan: 0
-    level: 26
+    level: 36
     mono group: "off"
 kit:
   reverb type: p1

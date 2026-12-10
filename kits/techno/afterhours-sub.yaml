@@ -32,7 +32,7 @@ channels:
     reverb amount: 16
     delay amount: 0
     pan: 0
-    level: 48
+    level: 50
     mono group: "off"
   2:  # snare-tick: dry rim-like crack, little tail
     noise filter type: B2
@@ -61,7 +61,7 @@ channels:
     reverb amount: 12
     delay amount: 8
     pan: 0
-    level: 38
+    level: 40
     mono group: "off"
   3:  # closed hat: soft muted hat
     noise filter type: H1
@@ -90,7 +90,7 @@ channels:
     reverb amount: 4
     delay amount: 0
     pan: -4
-    level: 30
+    level: 32
     mono group: "on"
   4:  # open hat: long hiss into the room
     noise filter type: H2
@@ -119,7 +119,7 @@ channels:
     reverb amount: 12
     delay amount: 0
     pan: 4
-    level: 30
+    level: 32
     mono group: "on"
   5:  # rumble tom: low drum head, long rolling tail
     noise filter type: L1
@@ -148,7 +148,7 @@ channels:
     reverb amount: 30
     delay amount: 0
     pan: -3
-    level: 38
+    level: 40
     mono group: "off"
   6:  # stab: low FM chord hit with feedback delay
     noise filter type: L1
@@ -177,7 +177,7 @@ channels:
     reverb amount: 26
     delay amount: 32
     pan: 5
-    level: 33
+    level: 35
     mono group: "off"
 kit:
   reverb type: ha

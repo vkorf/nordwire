@@ -32,7 +32,7 @@ channels:
     reverb amount: 22
     delay amount: 0
     pan: -1
-    level: 36
+    level: 50
     mono group: "off"
   2:  # snare scrape: loose-wire rattle, uneven, rim touch
     noise filter type: B2
@@ -61,7 +61,7 @@ channels:
     reverb amount: 18
     delay amount: 0
     pan: 3
-    level: 34
+    level: 48
     mono group: "off"
   3:  # bowed cymbal: sustained shimmer, almost a drone
     noise filter type: H3
@@ -90,7 +90,7 @@ channels:
     reverb amount: 30
     delay amount: 8
     pan: -5
-    level: 30
+    level: 44
     mono group: "off"
   4:  # scraped metal: small cymbal edge, scattered
     noise filter type: H2
@@ -119,7 +119,7 @@ channels:
     reverb amount: 24
     delay amount: 14
     pan: 6
-    level: 30
+    level: 44
     mono group: "off"
   5:  # rack tom: tuned tom with big bend, singing
     noise filter type: L2
@@ -148,7 +148,7 @@ channels:
     reverb amount: 26
     delay amount: 0
     pan: -3
-    level: 34
+    level: 48
     mono group: "off"
   6:  # air tone: soft FM glass tone, glassy halo
     noise filter type: L2
@@ -177,7 +177,7 @@ channels:
     reverb amount: 34
     delay amount: 18
     pan: 2
-    level: 24
+    level: 38
     mono group: "off"
 kit:
   reverb type: ha

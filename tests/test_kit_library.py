@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-from nordwire.kit import load_kit, validate
+from nordwire.kit import full_volume_levels, load_kit, validate
 
 KITS_DIR = Path(__file__).resolve().parents[1] / "kits"
 INDEX = json.loads((KITS_DIR / "index.json").read_text())
@@ -29,6 +29,13 @@ def entry_id(entry: dict) -> str:
 @pytest.mark.parametrize("path", KIT_FILES, ids=relative)
 def test_kit_is_valid(path, params):
     assert validate(load_kit(path), params) == []
+
+
+@pytest.mark.parametrize("path", KIT_FILES, ids=relative)
+def test_kit_plays_at_full_volume(path, params):
+    kit = load_kit(path)
+    levels = {ch: {"level": values["level"]} for ch, values in kit.channels.items() if "level" in values}
+    assert full_volume_levels(kit, params) == levels
 
 
 @pytest.mark.parametrize("path", KIT_FILES, ids=relative)

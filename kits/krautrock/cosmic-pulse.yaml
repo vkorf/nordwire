@@ -31,7 +31,7 @@ channels:
     reverb amount: 10
     delay amount: 0
     pan: 0
-    level: 42
+    level: 50
     mono group: "off"
   2:  # snare: filter sweep noise
     noise filter type: L2
@@ -60,7 +60,7 @@ channels:
     reverb amount: 20
     delay amount: 10
     pan: 0
-    level: 36
+    level: 44
     mono group: "off"
   3:  # tick: sine blip and air
     noise filter type: H3
@@ -89,7 +89,7 @@ channels:
     reverb amount: 0
     delay amount: 12
     pan: 0
-    level: 28
+    level: 36
     mono group: "off"
   4:  # sequencer blip: bright analog, delayed
     noise filter type: L1
@@ -118,7 +118,7 @@ channels:
     reverb amount: 16
     delay amount: 30
     pan: 0
-    level: 30
+    level: 38
     mono group: "off"
   5:  # syndrum zap: long falling sweep
     noise filter type: L1
@@ -147,7 +147,7 @@ channels:
     reverb amount: 22
     delay amount: 16
     pan: 0
-    level: 32
+    level: 40
     mono group: "off"
   6:  # drone: resonant hiss and hollow tone
     noise filter type: B1
@@ -176,7 +176,7 @@ channels:
     reverb amount: 30
     delay amount: 0
     pan: 0
-    level: 30
+    level: 38
     mono group: "off"
 kit:
   reverb type: ha

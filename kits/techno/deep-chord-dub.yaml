@@ -32,7 +32,7 @@ channels:
     reverb amount: 12
     delay amount: 0
     pan: 0
-    level: 42
+    level: 50
     mono group: "off"
   2:  # snare brush: soft noise hit with plate
     noise filter type: B1
@@ -61,7 +61,7 @@ channels:
     reverb amount: 22
     delay amount: 10
     pan: 0
-    level: 37
+    level: 45
     mono group: "off"
   3:  # closed hat: loose airy hat
     noise filter type: H1
@@ -90,7 +90,7 @@ channels:
     reverb amount: 8
     delay amount: 0
     pan: -4
-    level: 35
+    level: 43
     mono group: "on"
   4:  # minor chord stab: harmonic resonance, long delay
     noise filter type: L1
@@ -119,7 +119,7 @@ channels:
     reverb amount: 26
     delay amount: 38
     pan: -6
-    level: 30
+    level: 38
     mono group: "off"
   5:  # chord stab 2: a minor third above, opposite side
     noise filter type: L1
@@ -148,7 +148,7 @@ channels:
     reverb amount: 26
     delay amount: 38
     pan: 6
-    level: 32
+    level: 40
     mono group: "off"
   6:  # bass pad: low sine swell, plate drenched
     noise filter type: L1
@@ -177,7 +177,7 @@ channels:
     reverb amount: 30
     delay amount: 10
     pan: 0
-    level: 36
+    level: 44
     mono group: "off"
 kit:
   reverb type: p3
