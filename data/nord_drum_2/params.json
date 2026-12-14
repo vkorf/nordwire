@@ -500,7 +500,7 @@
         "C3"
       ],
       "about": "A analog, r ring mod, t T-bridge, F FM, H harmonic resonance, P tuned percussion, d drum head, C cymbal. CC values measured by the librarian project (OS 3.0x): not in display order",
-      "verified": false,
+      "verified": true,
       "cc_values": [
         75,
         85,
@@ -1650,7 +1650,7 @@
         "rin"
       ],
       "about": "tube drive, sample-rate reduction, ring mod",
-      "verified": false
+      "verified": true
     },
     {
       "name": "echo amount",

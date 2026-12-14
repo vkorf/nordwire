@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Nord Drum 2: first check on hardware (OS 3.00, 2026-12-14).** An ND2 owner recorded CC 46 for all 38 waves
+  and CC 24 for the three dist types: both match the table, and `tone wave` and `dist type` are now
+  `verified: true`. A kit sent from the web page triggered all six channels, and tone wave, tone decay and mix
+  showed on the display as sent. The table is for OS 3.0x only: OS 2.24 has 33 waves in 35 slots (other CC
+  values for every wave) and two dist types, noted in `docs/ND2.md`. The echo BPM encoding, measured on
+  OS 2.24, is written down in the table's header; nordwire does not send it yet.
 - **Nord Drum 2 parameter table (not checked on hardware).** `data/nord_drum_2/params.yaml` from the ND2 manual's
   CC list, with value lists, EQ frequencies and measured wave CC values from the librarian and mosaic projects.
   A kit says `device: nord-drum-2` (a kit without it is a 3P kit, as before); `load_device_params`,

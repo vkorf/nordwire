@@ -5,9 +5,16 @@ Tone and Click) but not its parameters. A 3P kit does not work on an ND2. The ta
 `data/nord_drum_2/params.yaml`, the schema `schema/kit.nord-drum-2.schema.json`. Every value is a display value,
 the number or name the ND2 shows.
 
-**Not checked on an ND2 yet.** The CC numbers come from the ND2 manual; the value lists and the measured wave CC
-values come from two open-source ND2 projects that agree with each other (librarian and mosaic). If something
-sounds wrong on your ND2, open an issue.
+**Partly checked on an ND2.** The CC numbers come from the ND2 manual; the value lists and the measured wave CC
+values come from two open-source ND2 projects that agree with each other (librarian and mosaic). An ND2 owner
+checked this on a Nord Drum 2 with OS 3.00 (2026-12-14): the Nord sends the table's CC value for all 38 waves
+and for the three dist types, a kit sent from the web page triggered all six channels, and tone wave, tone decay
+and mix showed on the display as sent (`mix: 18` reads `2.20`: noise 2, tone 20). The other parameters are not
+checked yet. If something sounds wrong on your ND2, open an issue.
+
+**OS 3.0x only.** On OS 2.24 the ND2 has 33 waves (no A5, A6, r1, r2, t1) and two dist types, and every wave
+has another CC value (A1 is 86 there, 75 on OS 3), so a kit sent to an OS 2.24 unit gets the wrong waves.
+Update the Nord to OS 3 first.
 
 ## The kit file
 

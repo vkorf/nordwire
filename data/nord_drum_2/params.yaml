@@ -1,6 +1,9 @@
 # Nord Drum 2 parameters by CC, with the range the Nord shows on its display.
 # Source: the CC list in the Nord Drum 2 User Manual OS v3.0x (Edition F, chapter 5 MIDI), ranges and value names
-# from its chapter 3 Reference. Not checked on a Nord Drum 2 yet: every entry is verified: false.
+# from its chapter 3 Reference. verified: true marks what an ND2 owner checked on a Nord Drum 2 with OS 3.00
+# (2026-12-14): tone wave (CC 46 recorded from the Nord for all 38 waves) and dist type (the Nord sends 0, 64,
+# 127). A kit sent from the web page triggered all six channels, and tone wave, tone decay, tone decay type and
+# mix showed on the display as sent. Every other entry is verified: false.
 #
 # Same rules as data/nord_drum_3p/params.yaml: scope channel acts on the focused channel (CC 70, the same focus
 # values as the 3P); the CC value for a display position is ceil(index * 127 / (positions - 1)), unless cc_values
@@ -9,8 +12,15 @@
 # Value lists, EQ frequencies and the wave CC values come from librarian and github.com/subvertnormality/mosaic,
 # which agree; the half-step rule for pitch from github.com/pdicorpo/sextant.
 #
-# Left out: echo BPM (CC 29 MSB, CC 61 LSB, 30-1000 BPM, encoding not documented), the tone pitch half step
-# (CC 63), bank select. The ND2 has no reverb and no kit-wide effects: every parameter is a channel parameter.
+# OS 2.24 differs: 33 waves (no A5, A6, r1, r2, t1) in 35 slots instead of 40, so every wave CC value is another
+# one (A1 86, C1 79, d9 101, F1 105, C3 127, measured), and dist type has two values (dr 0, sr 127). This table
+# is for OS 3.0x only.
+#
+# Left out: echo BPM, the tone pitch half step (CC 63), bank select. Echo BPM as the Nord sends it on OS 2.24
+# (measured by the same owner, not rechecked on OS 3): a 14 bit value = step * 16, CC 61 = value & 127 first,
+# then CC 29 = value >> 7. Steps 0-470 are 30-500 BPM by 1, 471-520 are 502-600 by 2, 521-540 are 605-700 by 5,
+# 541-570 are 710-1000 by 10 (120 BPM = step 90 = 1440: CC 61 = 32, CC 29 = 11).
+# The ND2 has no reverb and no kit-wide effects: every parameter is a channel parameter.
 
 device: Nord Drum 2
 
@@ -29,7 +39,7 @@ params:
   # Tone part: the body of the sound
   tone wave:          {cc: 46, scope: channel, display: [A1, A2, A3, A4, A5, A6, r1, r2, t1, F1, F2, F3, F4, F5, F6, H1, H2, H3, H4, H5, H6, H7, P1, P2, P3, P4, d1, d2, d3, d4, d5, d6, d7, d8, d9, C1, C2, C3],
                        cc_values: [75, 85, 79, 82, 118, 121, 124, 127, 114, 92, 95, 98, 101, 105, 108, 0, 4, 7, 10, 14, 17, 20, 49, 53, 56, 59, 23, 27, 30, 33, 36, 40, 43, 46, 88, 69, 72, 111],
-                       about: "A analog, r ring mod, t T-bridge, F FM, H harmonic resonance, P tuned percussion, d drum head, C cymbal. CC values measured by the librarian project (OS 3.0x): not in display order"}
+                       about: "A analog, r ring mod, t T-bridge, F FM, H harmonic resonance, P tuned percussion, d drum head, C cymbal. CC values measured by the librarian project (OS 3.0x): not in display order", verified: true}
   tone spectra:       {cc: 30, scope: channel, display: [0, 99], about: "stretches the wave's spectral parts; FM modulator frequency"}
   tone timbre:        {cc: 52, scope: channel, display: [0, 50], about: "harmonic content; FM amount on F waves, oscillator mix on t1; no effect on A1"}
   tone timbre env:    {cc: 53, scope: channel, display: [0, 50], about: "velocity envelope amount on the timbre; no effect on A1"}
@@ -51,7 +61,7 @@ params:
   eq freq:            {cc: 25, scope: channel, display: [50, 70, 80, 100, 120, 150, 170, 200, 230, 260, 300, 330, 380, 420, 470, 520, 580, 640, 710, 780, 860, 950, 1000, 1100, 1300, 1400, 1500, 1700, 1800, 2000, 2200, 2400, 2600, 2800, 3100, 3300, 3700, 4000, 4300, 4700, 5100, 5600, 6100, 6600, 7200, 7900, 8600, 9300, 10000, 11000, 12000], about: "EQ band frequency in Hz (the display shows kHz from 1.0 up). No effect when gain is 0"}
   eq gain:            {cc: 26, scope: channel, display: [-24, 24], about: "boost or cut in dB"}
   dist amount:        {cc: 23, scope: channel, display: [0, 50], about: "distortion amount"}
-  dist type:          {cc: 24, scope: channel, display: [driv, Srr, rin], about: "tube drive, sample-rate reduction, ring mod"}
+  dist type:          {cc: 24, scope: channel, display: [driv, Srr, rin], about: "tube drive, sample-rate reduction, ring mod", verified: true}
   echo amount:        {cc: 28, scope: channel, display: [0, 20], about: "echo level; 0 turns the echo off"}
   echo feedback:      {cc: 27, scope: channel, display: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, rep1, rep2, rep3, rep4, rep5, rep6, rep7, rep8, rep9], about: "more repeats with higher values; rep1-9 a fixed number of repeats"}
   pan:                {cc: 10, scope: channel, display: [-20, 20], about: "L20 .. C .. R20"}

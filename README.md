@@ -77,7 +77,8 @@ Happy with what you hear? Press STORE KIT on the Nord. MIDI only edits the loade
   SysEx dump is kept as an opaque file, not decoded into a kit.
 - **No firmware, samples or GUI editor.** The Nord Drum 3P is covered in full. For the Nord Drum 2 there is a
   parameter table and kit format (`device: nord-drum-2`, see [docs/ND2.md](docs/ND2.md)) that the web player can
-  send; it is not checked on an ND2 yet, and the CLI and MCP server still speak 3P only. No Nord Drum 1.
+  send; waves, dist type and one sent kit are checked on an ND2 with OS 3.00, the rest is not, and the CLI and
+  MCP server still speak 3P only. No Nord Drum 1.
 - **No listening without an input cable.** In output-only mode `listen`, `learn` and SysEx `receive` stop with
   a clear error.
 
